@@ -1,0 +1,13 @@
+{
+  "mode": "quick",
+  "shape": "starburst",
+  "particle_shape": "spark",
+  "motion": "expand_fall",
+  "duration_ticks": 18,
+  "turn_delay_ticks": 3,
+  "particle_count": 12,
+  "dynamic_colors": false,
+  "size": 2.40,
+  "opacity": 0.85,
+  "fps": 15
+}

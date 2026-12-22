@@ -1,0 +1,273 @@
+{
+  filename: "afinidades",
+  title: "Las cuatro afinidades",
+  icon: "ars_nouveau:source_gem",
+  id: "5BA10000000000A7",
+  group: "",
+  order_index: 2,
+  default_hide_dependency_lines: false,
+  default_quest_shape: "circle",
+  progression_mode: "flexible",
+  quests: [
+    {
+      id: "5BA100000000008C",
+      title: "El laboratorio abierto",
+      x: -4.0d,
+      y: 0.0d,
+      description: [
+        "La aprendiz de Inés colecciona cosas que parecen imposibles. Prueba estos proyectos en cualquier momento.",
+        "",
+        "&6Las cuatro estaciones son opcionales. Busca los objetos por mod en JEI con @ars_elemental o @hexerei.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000008D",
+          type: "checkmark",
+          title: "Abrir el taller"
+        }
+      ],
+      icon: "minecraft:amethyst_shard",
+      rewards: [
+        {
+          id: "5BA100000000008E",
+          type: "item",
+          item: "minecraft:lapis_lazuli",
+          count: 4
+        }
+      ]
+    },
+    {
+      id: "5BA100000000008F",
+      title: "Aire • Esencia",
+      x: -1.0d,
+      y: -3.0d,
+      description: [
+        "Imagina un puente que solo existe mientras saltas.",
+        "",
+        "&6Consigue la esencia correspondiente de Ars Nouveau. Revisa la cámara de imbuición.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000090",
+          type: "item",
+          item: "ars_nouveau:air_essence"
+        }
+      ],
+      dependencies: [
+        "5BA100000000008C"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000091",
+          type: "item",
+          item: "ars_nouveau:source_gem",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000092",
+      title: "Aire • Afinidad",
+      x: 2.0d,
+      y: -3.0d,
+      description: [
+        "El taller reconoce tu afinidad. Ya puedes buscar combinaciones que refuercen tu elemento.",
+        "",
+        "&6Crea el foco menor correspondiente de Ars Elemental. Consulta en JEI su siguiente mejora.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000093",
+          type: "item",
+          item: "ars_elemental:lesser_air_focus"
+        }
+      ],
+      dependencies: [
+        "5BA100000000008F"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000094",
+          type: "item",
+          item: "minecraft:experience_bottle",
+          count: 8
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000095",
+      title: "Agua • Esencia",
+      x: -1.0d,
+      y: -1.0d,
+      description: [
+        "Ensaya un conjuro junto al río que se tragó el pueblo.",
+        "",
+        "&6Consigue la esencia correspondiente de Ars Nouveau. Revisa la cámara de imbuición.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000096",
+          type: "item",
+          item: "ars_nouveau:water_essence"
+        }
+      ],
+      dependencies: [
+        "5BA100000000008C"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000097",
+          type: "item",
+          item: "ars_nouveau:source_gem",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000098",
+      title: "Agua • Afinidad",
+      x: 2.0d,
+      y: -1.0d,
+      description: [
+        "El taller reconoce tu afinidad. Ya puedes buscar combinaciones que refuercen tu elemento.",
+        "",
+        "&6Crea el foco menor correspondiente de Ars Elemental. Consulta en JEI su siguiente mejora.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000099",
+          type: "item",
+          item: "ars_elemental:lesser_water_focus"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000095"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000009A",
+          type: "item",
+          item: "minecraft:experience_bottle",
+          count: 8
+        }
+      ]
+    },
+    {
+      id: "5BA100000000009B",
+      title: "Tierra • Esencia",
+      x: -1.0d,
+      y: 1.0d,
+      description: [
+        "Graba el primer glifo del nuevo campanario.",
+        "",
+        "&6Consigue la esencia correspondiente de Ars Nouveau. Revisa la cámara de imbuición.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000009C",
+          type: "item",
+          item: "ars_nouveau:earth_essence"
+        }
+      ],
+      dependencies: [
+        "5BA100000000008C"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000009D",
+          type: "item",
+          item: "ars_nouveau:source_gem",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA100000000009E",
+      title: "Tierra • Afinidad",
+      x: 2.0d,
+      y: 1.0d,
+      description: [
+        "El taller reconoce tu afinidad. Ya puedes buscar combinaciones que refuercen tu elemento.",
+        "",
+        "&6Crea el foco menor correspondiente de Ars Elemental. Consulta en JEI su siguiente mejora.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000009F",
+          type: "item",
+          item: "ars_elemental:lesser_earth_focus"
+        }
+      ],
+      dependencies: [
+        "5BA100000000009B"
+      ],
+      rewards: [
+        {
+          id: "5BA10000000000A0",
+          type: "item",
+          item: "minecraft:experience_bottle",
+          count: 8
+        }
+      ]
+    },
+    {
+      id: "5BA10000000000A1",
+      title: "Fuego • Esencia",
+      x: -1.0d,
+      y: 3.0d,
+      description: [
+        "Una chimenea puede tener tanto poder como una torre.",
+        "",
+        "&6Consigue la esencia correspondiente de Ars Nouveau. Revisa la cámara de imbuición.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA10000000000A2",
+          type: "item",
+          item: "ars_nouveau:fire_essence"
+        }
+      ],
+      dependencies: [
+        "5BA100000000008C"
+      ],
+      rewards: [
+        {
+          id: "5BA10000000000A3",
+          type: "item",
+          item: "ars_nouveau:source_gem",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA10000000000A4",
+      title: "Fuego • Afinidad",
+      x: 2.0d,
+      y: 3.0d,
+      description: [
+        "El taller reconoce tu afinidad. Ya puedes buscar combinaciones que refuercen tu elemento.",
+        "",
+        "&6Crea el foco menor correspondiente de Ars Elemental. Consulta en JEI su siguiente mejora.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA10000000000A5",
+          type: "item",
+          item: "ars_elemental:lesser_fire_focus"
+        }
+      ],
+      dependencies: [
+        "5BA10000000000A1"
+      ],
+      rewards: [
+        {
+          id: "5BA10000000000A6",
+          type: "item",
+          item: "minecraft:experience_bottle",
+          count: 8
+        }
+      ]
+    }
+  ],
+  quest_links: []
+}

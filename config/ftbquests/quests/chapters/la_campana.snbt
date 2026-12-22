@@ -1,0 +1,1079 @@
+{
+  filename: "la_campana",
+  title: "La campana hundida",
+  icon: "minecraft:bell",
+  id: "5BA1000000000073",
+  group: "",
+  order_index: 0,
+  default_hide_dependency_lines: false,
+  default_quest_shape: "circle",
+  progression_mode: "flexible",
+  quests: [
+    {
+      id: "5BA1000000000001",
+      title: "La séptima campanada",
+      x: -5.0d,
+      y: 0.0d,
+      description: [
+        "El pueblo desapareció al séptimo toque. En la orilla queda una carta seca. «Si oyes mi voz bajo el agua, por favor, no tires de la cuerda». Firma Inés, la campanera.",
+        "",
+        "&6Abre cualquiera de las seis rutas. Basta una para llegar a un desenlace. Los objetos se conservan. Busca las recetas con R en JEI.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000002",
+          type: "checkmark",
+          title: "Aceptar la carta de Inés"
+        }
+      ],
+      icon: "minecraft:bell",
+      rewards: [
+        {
+          id: "5BA1000000000003",
+          type: "item",
+          item: "ars_nouveau:worn_notebook",
+          count: 1
+        },
+        {
+          id: "5BA1000000000004",
+          type: "item",
+          item: "minecraft:bread",
+          count: 5
+        },
+        {
+          id: "5BA1000000000005",
+          type: "item",
+          item: "minecraft:book",
+          count: 1
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000006",
+      title: "El alfabeto del agua",
+      x: -3.0d,
+      y: -5.0d,
+      description: [
+        "Las primeras letras de la carta flotan al mojarlas. Una se posa sobre tu mano.",
+        "",
+        "&6Fabrica el libro de principiante de Ars Nouveau y combina una forma con un efecto.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000007",
+          type: "item",
+          item: "ars_nouveau:novice_spell_book"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000001"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000008",
+          type: "item",
+          item: "minecraft:amethyst_shard",
+          count: 6
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000009",
+      title: "Vidrio que late",
+      x: -1.5d,
+      y: -5.0d,
+      description: [
+        "En el cristal oyes un latido que tarda siete segundos en repetirse.",
+        "",
+        "&6Prepara una cámara de imbuición. Consulta sus usos con U en JEI.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000000A",
+          type: "item",
+          item: "ars_nouveau:imbuement_chamber"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000006"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000000B",
+          type: "item",
+          item: "minecraft:lapis_lazuli",
+          count: 8
+        }
+      ]
+    },
+    {
+      id: "5BA100000000000C",
+      title: "La palabra prestada",
+      x: 0.0d,
+      y: -5.0d,
+      description: [
+        "Un margen del cuaderno dice «respirar». Alguien practicaba bajo el río.",
+        "",
+        "&6Crea la mesa de escriba y aprende otro glifo. Prueba un hechizo de luz para las ruinas.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000000D",
+          type: "item",
+          item: "ars_nouveau:scribes_table"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000009"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000000E",
+          type: "item",
+          item: "ars_nouveau:source_gem",
+          count: 4
+        }
+      ]
+    },
+    {
+      id: "5BA100000000000F",
+      title: "Jardín de maná",
+      x: 1.5d,
+      y: -5.0d,
+      description: [
+        "En los huertos abandonados las plantas crecen al ritmo del campanario.",
+        "",
+        "&6Conecta tus cultivos con la magia de Fuente. Coloca un frasco de Fuente cerca.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000010",
+          type: "item",
+          item: "ars_nouveau:agronomic_sourcelink"
+        }
+      ],
+      dependencies: [
+        "5BA100000000000C"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000011",
+          type: "item",
+          item: "ars_nouveau:source_jar",
+          count: 1
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000012",
+      title: "El nombre del río",
+      x: 3.0d,
+      y: -5.0d,
+      description: [
+        "Inés grabó el nombre del río en el bronce. Ahora también puedes escribir sobre la materia.",
+        "",
+        "&6Construye el aparato de encantamiento y consulta los focos de Ars Elemental.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000013",
+          type: "item",
+          item: "ars_nouveau:enchanting_apparatus"
+        }
+      ],
+      dependencies: [
+        "5BA100000000000F"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000014",
+          type: "item",
+          item: "minecraft:diamond",
+          count: 2
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000015",
+      title: "Los escribas sin torre",
+      x: -3.0d,
+      y: -3.0d,
+      description: [
+        "Un mercader ofrece polvo azul en un frasco de tinta. Jurarías que dentro llueve.",
+        "",
+        "&6Busca esencia arcana de Iron’s Spells entre el botín de exploración.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000016",
+          type: "item",
+          item: "irons_spellbooks:arcane_essence"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000001"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000017",
+          type: "item",
+          item: "minecraft:copper_ingot",
+          count: 5
+        },
+        {
+          id: "5BA1000000000018",
+          type: "item",
+          item: "minecraft:paper",
+          count: 6
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000019",
+      title: "Tinta sin dueño",
+      x: -1.5d,
+      y: -3.0d,
+      description: [
+        "Cada pergamino lleva la misma firma, aunque cambie la letra.",
+        "",
+        "&6Guarda un pergamino de cualquier escuela. Usa JEI para encontrar sus estaciones.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000001A",
+          type: "item",
+          item: "irons_spellbooks:scroll"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000015"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000001B",
+          type: "item",
+          item: "irons_spellbooks:common_ink",
+          count: 1
+        }
+      ]
+    },
+    {
+      id: "5BA100000000001C",
+      title: "El banco del copista",
+      x: 0.0d,
+      y: -3.0d,
+      description: [
+        "Los aprendices del pueblo copiaron la voz de Inés en hojas de cobre.",
+        "",
+        "&6Consigue la mesa de inscripción. Equipa un libro de Iron’s y guarda en él un conjuro.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000001D",
+          type: "item",
+          item: "irons_spellbooks:inscription_table"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000019"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000001E",
+          type: "item",
+          item: "minecraft:leather",
+          count: 3
+        },
+        {
+          id: "5BA100000000001F",
+          type: "item",
+          item: "minecraft:book",
+          count: 1
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000020",
+      title: "La fragua del trueno",
+      x: 1.5d,
+      y: -3.0d,
+      description: [
+        "Un herrero dibujó relámpagos con la punta del martillo. Le pagaron por callar.",
+        "",
+        "&6Fabrica la forja de pergaminos. Practica tus conjuros para progresar en los árboles de magia.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000021",
+          type: "item",
+          item: "irons_spellbooks:scroll_forge"
+        }
+      ],
+      dependencies: [
+        "5BA100000000001C"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000022",
+          type: "item",
+          item: "irons_spellbooks:arcane_essence",
+          count: 4
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000023",
+      title: "Caligrafía de plata",
+      x: 3.0d,
+      y: -3.0d,
+      description: [
+        "El lingote vibra. La última nota de la campana aún vive dentro del metal.",
+        "",
+        "&6Consigue un lingote arcano y elige la escuela que quieres dominar.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000024",
+          type: "item",
+          item: "irons_spellbooks:arcane_ingot"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000020"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000025",
+          type: "item",
+          item: "irons_spellbooks:rare_ink",
+          count: 1
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000026",
+      title: "El registro de Berk",
+      x: -3.0d,
+      y: -1.0d,
+      description: [
+        "Alguien dibujó un dragón sobre la torre. Hay tres huellas pequeñas junto a la firma.",
+        "",
+        "&6Consigue el libro de dragones de Berk. Consulta qué necesita la especie que encuentres.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000027",
+          type: "item",
+          item: "dragonsofberk:book_of_dragons"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000001"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000028",
+          type: "item",
+          item: "minecraft:cod",
+          count: 6
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000029",
+      title: "Equipaje de jinete",
+      x: -1.5d,
+      y: -1.0d,
+      description: [
+        "La silla de Inés sigue en el establo. Una de las correas huele a sal.",
+        "",
+        "&6Encuentra una montura. Prepara también un refugio amplio para tu compañero.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000002A",
+          type: "item",
+          item: "minecraft:saddle"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000026"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000002B",
+          type: "item",
+          item: "minecraft:salmon",
+          count: 6
+        },
+        {
+          id: "5BA100000000002C",
+          type: "item",
+          item: "minecraft:lead",
+          count: 1
+        }
+      ]
+    },
+    {
+      id: "5BA100000000002D",
+      title: "Una brújula de musgo",
+      x: 0.0d,
+      y: -1.0d,
+      description: [
+        "Un mapa marca valles donde la bruma deja pasar el sol.",
+        "",
+        "&6Fabrica la brújula de la naturaleza para localizar biomas. Marca un lugar seguro en el mapa.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000002E",
+          type: "item",
+          item: "naturescompass:naturescompass"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000029"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000002F",
+          type: "item",
+          item: "minecraft:amethyst_shard",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000030",
+      title: "Hierro de Gronckle",
+      x: 1.5d,
+      y: -1.0d,
+      description: [
+        "El metal de Berk tiene las mismas burbujas que la campana. Alguien la hizo para que flotara.",
+        "",
+        "&6Busca el hierro de Gronckle en JEI y consulta el libro de dragones.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000031",
+          type: "item",
+          item: "dragonsofberk:gronckle_iron"
+        }
+      ],
+      dependencies: [
+        "5BA100000000002D"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000032",
+          type: "item",
+          item: "minecraft:gold_ingot",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000033",
+      title: "Carta desde las nubes",
+      x: 3.0d,
+      y: -1.0d,
+      description: [
+        "Las casas vistas desde arriba forman un círculo. En el centro falta una sola teja.",
+        "",
+        "&6Consigue el bastón de dragones de Berk y úsalo con tu compañero.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000034",
+          type: "item",
+          item: "dragonsofberk:dragon_staff"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000030"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000035",
+          type: "item",
+          item: "minecraft:golden_carrot",
+          count: 8
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000036",
+      title: "Los huesos del valle",
+      x: -3.0d,
+      y: 1.0d,
+      description: [
+        "La costilla asoma en la arena. En ella hay muescas de una cuerda enorme.",
+        "",
+        "&6Busca restos de dragón de Ice and Fire. Puedes recolectar huesos de esqueletos sin desafiar a uno vivo.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000037",
+          type: "item",
+          item: "iceandfire:dragonbone"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000001"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000038",
+          type: "item",
+          item: "iceandfire:manuscript",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000039",
+      title: "Tinta de escamas",
+      x: -1.5d,
+      y: 1.0d,
+      description: [
+        "El dibujo muestra una torre atada al lomo de un dragón. ¿Y si el pueblo se elevó?",
+        "",
+        "&6Consigue el bestiario de Ice and Fire y amplíalo con manuscritos.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000003A",
+          type: "item",
+          item: "iceandfire:bestiary"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000036"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000003B",
+          type: "item",
+          item: "minecraft:iron_ingot",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA100000000003C",
+      title: "Canción de descenso",
+      x: 0.0d,
+      y: 1.0d,
+      description: [
+        "Al tocar la flauta cae una teja roja del cielo. Todavía está caliente.",
+        "",
+        "&6Fabrica la flauta con huesos de dragón y hierro. Pruébala lejos de tu casa.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000003D",
+          type: "item",
+          item: "iceandfire:dragon_flute"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000039"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000003E",
+          type: "item",
+          item: "minecraft:beef",
+          count: 6
+        }
+      ]
+    },
+    {
+      id: "5BA100000000003F",
+      title: "Raciones de gigante",
+      x: 1.5d,
+      y: 1.0d,
+      description: [
+        "Las cuentas del granero demuestran que Inés alimentó a una cría durante meses.",
+        "",
+        "&6Prepara comida de dragón. Conserva una reserva para cuando nazca tu cría.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000040",
+          type: "item",
+          item: "iceandfire:dragon_meal"
+        }
+      ],
+      dependencies: [
+        "5BA100000000003C"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000041",
+          type: "item",
+          item: "minecraft:bone",
+          count: 6
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000042",
+      title: "Una casa en el bolsillo",
+      x: 3.0d,
+      y: 1.0d,
+      description: [
+        "El cuerno devuelve un eco de risas. La campanera conocía una manera de llevarse a los suyos.",
+        "",
+        "&6Crea un cuerno de dragón. Reserva un espacio despejado para liberar a tu montura.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000043",
+          type: "item",
+          item: "iceandfire:dragon_horn"
+        }
+      ],
+      dependencies: [
+        "5BA100000000003F"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000044",
+          type: "item",
+          item: "minecraft:diamond",
+          count: 2
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000045",
+      title: "La botica del sauce",
+      x: -3.0d,
+      y: 3.0d,
+      description: [
+        "El humo de salvia dibuja una puerta sobre el agua. Al acercarte desaparece.",
+        "",
+        "&6Recolecta salvia de Hexerei. Busca un pantano con la brújula de la naturaleza.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000046",
+          type: "item",
+          item: "hexerei:sage"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000001"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000047",
+          type: "item",
+          item: "minecraft:glass_bottle",
+          count: 4
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000048",
+      title: "Agua quieta",
+      x: -1.5d,
+      y: 3.0d,
+      description: [
+        "La boticaria dejó una receta grabada en el fondo de un caldero.",
+        "",
+        "&6Prepara el caldero de mezcla. Revisa las recetas de Hexerei en JEI.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000049",
+          type: "item",
+          item: "hexerei:mixing_cauldron"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000045"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000004A",
+          type: "item",
+          item: "minecraft:leather",
+          count: 2
+        },
+        {
+          id: "5BA100000000004B",
+          type: "item",
+          item: "minecraft:string",
+          count: 4
+        }
+      ]
+    },
+    {
+      id: "5BA100000000004C",
+      title: "La página que falta",
+      x: 0.0d,
+      y: 3.0d,
+      description: [
+        "Un capítulo entero se borró con té. Solo queda una mancha con forma de llave.",
+        "",
+        "&6Consigue el Libro de las Sombras y consulta las escobas y sus accesorios.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000004D",
+          type: "item",
+          item: "hexerei:book_of_shadows"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000048"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000004E",
+          type: "item",
+          item: "minecraft:ender_pearl",
+          count: 1
+        }
+      ]
+    },
+    {
+      id: "5BA100000000004F",
+      title: "Un cristal sin sol",
+      x: 1.5d,
+      y: 3.0d,
+      description: [
+        "La llave era violeta. Bajo tierra brilla cada vez que alguien pronuncia el nombre de Inés.",
+        "",
+        "&6Extrae un cristal arcano de Forbidden & Arcanus. Distingue el cristal de la esencia de Iron’s.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000050",
+          type: "item",
+          item: "forbidden_arcanus:arcane_crystal"
+        }
+      ],
+      dependencies: [
+        "5BA100000000004C"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000051",
+          type: "item",
+          item: "minecraft:amethyst_shard",
+          count: 5
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000052",
+      title: "La puerta del pantano",
+      x: 3.0d,
+      y: 3.0d,
+      description: [
+        "Una runa conserva la memoria de una cena. Afuera llovía y todos estaban juntos.",
+        "",
+        "&6Consigue una runa de Forbidden & Arcanus. Consulta en JEI sus usos en el taller.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000053",
+          type: "item",
+          item: "forbidden_arcanus:rune"
+        }
+      ],
+      dependencies: [
+        "5BA100000000004F"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000054",
+          type: "item",
+          item: "minecraft:ender_pearl",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000055",
+      title: "Mesa para siete",
+      x: -3.0d,
+      y: 5.0d,
+      description: [
+        "En la posada hay siete platos limpios. Los vecinos guardaban sitio para los viajeros.",
+        "",
+        "&6Fabrica un cuchillo de sílex de Farmer’s Delight. Usa una tabla de cortar para preparar ingredientes.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000056",
+          type: "item",
+          item: "farmersdelight:flint_knife"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000001"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000057",
+          type: "item",
+          item: "minecraft:iron_ingot",
+          count: 3
+        },
+        {
+          id: "5BA1000000000058",
+          type: "item",
+          item: "minecraft:bowl",
+          count: 4
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000059",
+      title: "La olla de cobre",
+      x: -1.5d,
+      y: 5.0d,
+      description: [
+        "La posadera oía voces en el vapor. Cada una le pedía su plato favorito.",
+        "",
+        "&6Consigue la olla de Farmer’s Delight y colócala sobre una fuente de calor.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000005A",
+          type: "item",
+          item: "farmersdelight:cooking_pot"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000055"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000005B",
+          type: "item",
+          item: "minecraft:chicken",
+          count: 3
+        },
+        {
+          id: "5BA100000000005C",
+          type: "item",
+          item: "minecraft:carrot",
+          count: 4
+        }
+      ]
+    },
+    {
+      id: "5BA100000000005D",
+      title: "Un caldo para Inés",
+      x: 0.0d,
+      y: 5.0d,
+      description: [
+        "En el fondo del tazón se lee «Vuelvo antes de que se enfríe».",
+        "",
+        "&6Cocina sopa de pollo. Prueba alimentos distintos para ganar corazones con Spice of Life.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000005E",
+          type: "item",
+          item: "farmersdelight:chicken_soup"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000059"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000005F",
+          type: "item",
+          item: "minecraft:honey_bottle",
+          count: 2
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000060",
+      title: "El último servicio",
+      x: 1.5d,
+      y: 5.0d,
+      description: [
+        "Las tazas vibran antes de que hierva el agua. El pueblo está cerca.",
+        "",
+        "&6Prepara una tetera de Farmer’s Respite y busca las hojas para el té.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000061",
+          type: "item",
+          item: "farmersrespite:kettle"
+        }
+      ],
+      dependencies: [
+        "5BA100000000005D"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000062",
+          type: "item",
+          item: "minecraft:sugar",
+          count: 4
+        },
+        {
+          id: "5BA1000000000063",
+          type: "item",
+          item: "minecraft:glass_bottle",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000064",
+      title: "Una mesa más larga",
+      x: 3.0d,
+      y: 5.0d,
+      description: [
+        "El aroma cruza el río. Alguien golpea la puerta siete veces y pregunta si queda sitio.",
+        "",
+        "&6Prepara el festín de calabaza rellena. Guarda el bloque entero hasta que se registre.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000065",
+          type: "item",
+          item: "farmersdelight:stuffed_pumpkin_block"
+        }
+      ],
+      dependencies: [
+        "5BA1000000000060"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000066",
+          type: "item",
+          item: "minecraft:golden_apple",
+          count: 2
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000067",
+      title: "El archivo de las voces",
+      x: 5.0d,
+      y: -4.0d,
+      description: [
+        "Inscribes el último sonido en un libro. Al abrirlo, todos oyen la plaza en día de mercado. Inés pide que lo prestes.",
+        "",
+        "&6Has reunido la magia de los escribas. Levanta una biblioteca y firma el registro. Puedes descubrir también los demás finales.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000068",
+          type: "checkmark",
+          title: "Firmar este desenlace"
+        }
+      ],
+      icon: "minecraft:enchanted_book",
+      dependencies: [
+        "5BA1000000000012",
+        "5BA1000000000023"
+      ],
+      dependency_requirement: "one_completed",
+      rewards: [
+        {
+          id: "5BA1000000000069",
+          type: "item",
+          item: "minecraft:enchanting_table",
+          count: 1
+        },
+        {
+          id: "5BA100000000006A",
+          type: "item",
+          item: "minecraft:bookshelf",
+          count: 6
+        }
+      ]
+    },
+    {
+      id: "5BA100000000006B",
+      title: "Una aldea en el cielo",
+      x: 5.0d,
+      y: 0.0d,
+      description: [
+        "Un dragón baja con la campana al cuello. Del otro lado de la bruma se encienden los faroles de cien ventanas.",
+        "",
+        "&6Has seguido las pistas de los jinetes. Elige una altura para el nuevo refugio y confirma tu decisión. Puedes descubrir también los demás finales.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000006C",
+          type: "checkmark",
+          title: "Firmar este desenlace"
+        }
+      ],
+      icon: "minecraft:feather",
+      dependencies: [
+        "5BA1000000000033",
+        "5BA1000000000042"
+      ],
+      dependency_requirement: "one_completed",
+      rewards: [
+        {
+          id: "5BA100000000006D",
+          type: "item",
+          item: "waystones:waystone",
+          count: 1
+        },
+        {
+          id: "5BA100000000006E",
+          type: "item",
+          item: "minecraft:lantern",
+          count: 8
+        }
+      ]
+    },
+    {
+      id: "5BA100000000006F",
+      title: "La noche de las siete sillas",
+      x: 5.0d,
+      y: 4.0d,
+      description: [
+        "Sirves la cena. Una silla cruje y después otra. Inés es la última en sentarse. Esta vez la campana llama a comer.",
+        "",
+        "&6Has recuperado los recuerdos del pueblo. Abre tu posada a los viajeros y confirma tu decisión. Puedes descubrir también los demás finales.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000070",
+          type: "checkmark",
+          title: "Firmar este desenlace"
+        }
+      ],
+      icon: "minecraft:campfire",
+      dependencies: [
+        "5BA1000000000052",
+        "5BA1000000000064"
+      ],
+      dependency_requirement: "one_completed",
+      rewards: [
+        {
+          id: "5BA1000000000071",
+          type: "item",
+          item: "minecraft:bell",
+          count: 1
+        },
+        {
+          id: "5BA1000000000072",
+          type: "item",
+          item: "minecraft:emerald",
+          count: 8
+        }
+      ]
+    }
+  ],
+  quest_links: []
+}

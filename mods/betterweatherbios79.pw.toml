@@ -1,0 +1,13 @@
+name = "BetterWeather"
+filename = "betterweather-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wLiYuI6Z/versions/Ibi8qsQr/betterweather-1.1.5.jar"
+hash-format = "sha1"
+hash = "03cdb084c03a9230dfc27c3bec437150d119469f"
+
+[update]
+[update.modrinth]
+mod-id = "wLiYuI6Z"
+version = "Ibi8qsQr"

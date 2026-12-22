@@ -1,0 +1,5374 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/Hexerei-client.toml"
+hash = "70d41a3e3d638cfd61783d99f01d38e4867b01495c005bfdb8255115aa75feb8"
+preserve = true
+
+[[files]]
+file = "config/Hexerei-common.toml"
+hash = "3c02f6c557fe221194e526bb26dda5c00887e935ae78520fd9b49c2c49020a6d"
+preserve = true
+
+[[files]]
+file = "config/MouseTweaks.cfg"
+hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+preserve = true
+
+[[files]]
+file = "config/aiimprovements-common.toml"
+hash = "08a9f7c6f63bd35d49b15fa5bccd8cdf667f21af0c9a8cb2ab5998eb598ee7c3"
+preserve = true
+
+[[files]]
+file = "config/alexscaves-client.toml"
+hash = "4c146ba6e12b1bdc2259f9bb8ee48ffc20719b8c506726e1c736eccc99c94758"
+preserve = true
+
+[[files]]
+file = "config/alexscaves-general.toml"
+hash = "232e6e03c16b2d664ffbca9014dc72da2ff952b514d514087288fda1237dbaed"
+preserve = true
+
+[[files]]
+file = "config/alexscaves_biome_generation/abyssal_chasm.json"
+hash = "d286a521c5fd852ef189e15f02952d3e6f529efbb67fe769d88d45183279c3b9"
+preserve = true
+
+[[files]]
+file = "config/alexscaves_biome_generation/candy_cavity.json"
+hash = "02120d68d535ce346b1d66d42a039a0683ee4432b8537d70fbb2f1bf59c4d364"
+preserve = true
+
+[[files]]
+file = "config/alexscaves_biome_generation/forlorn_hollows.json"
+hash = "5eea375f709ff5d7096b51fdc32b671952e1d2aed9f48c9bd9bc8e50ec2cb7f7"
+preserve = true
+
+[[files]]
+file = "config/alexscaves_biome_generation/magnetic_caves.json"
+hash = "cf811ff0e46881d7993eb4910d9891ff6472554b613d3b3940deb0c6f1e0a779"
+preserve = true
+
+[[files]]
+file = "config/alexscaves_biome_generation/primordial_caves.json"
+hash = "f0e2da7cf5d77abef1bd270cb7c288e3f57c001005fe41e11d545d948b06474d"
+preserve = true
+
+[[files]]
+file = "config/alexscaves_biome_generation/toxic_caves.json"
+hash = "d6d7d5becfd20cca48dabcb838021694740bd874fba80a259b05d37bcc720a43"
+preserve = true
+
+[[files]]
+file = "config/ambientsounds-client.json"
+hash = "c98f572839ace55b0792042fa4b984311e7d876abdaccfc8a4694f5bebad766c"
+preserve = true
+
+[[files]]
+file = "config/appleskin-client.toml"
+hash = "b477c8c493b28366a6b282f29f46c9415e3a4a2a23fff6e09331644c435dfd48"
+preserve = true
+
+[[files]]
+file = "config/ars_additions-common.toml"
+hash = "0f9e3d26d08ece8e030a4007ca2bcdea1cc59902b11adfc494e2bc72bad85c40"
+preserve = true
+
+[[files]]
+file = "config/ars_additions-server.toml"
+hash = "99d620393487af3e1e79640c2a1ff63a7bd2c863983cc2df0b62b729860a8965"
+preserve = true
+
+[[files]]
+file = "config/ars_additions/glyph_mark.toml"
+hash = "1d1463dc67f41260e86af49efb83aff38cd84a46693e097f9cec09c3010b1891"
+preserve = true
+
+[[files]]
+file = "config/ars_additions/glyph_recall.toml"
+hash = "14af58551488cb7eab8a886be3d272c69ecbbe19dfa81d878d19ec3666780971"
+preserve = true
+
+[[files]]
+file = "config/ars_additions/glyph_retaliate.toml"
+hash = "12d23893eeba2114ce9c47f8131015dab42d0e9ad2fc507535ee50f15617acf0"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental-client.toml"
+hash = "4bd9d2578bae09e521a0de15abe903988ec9243f5f87607ca7bc26cf8fa289eb"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental-common.toml"
+hash = "9c9e8b4fc6bb8fb2f057c54365854726ae302f19e204d5222da226c143f6965c"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_aerial_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_aquatic_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_arc_projectile.toml"
+hash = "2936a2acfa92d67e5e5bc7f0fbc4a7d6278b872e17e919777a01f055fd64efd1"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_bubble_shield.toml"
+hash = "6a82d0871294965b37ce95eb9d1d261bf60941f2e43c6dbfbeba7cccae0ae244"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_charm.toml"
+hash = "be624c15e8e96b3ef03b28789c29a10b1cf807b8de3b32939d505f435ed99bb7"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_conjure_terrain.toml"
+hash = "851b3b13af08760619433c068b54a898653cdf0ad9be9cb0948da1793ec506ec"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_discharge.toml"
+hash = "e4e4bd90a15ae27a1add4b995d54a270d7770c49c60d7889f2d7d51c372224f2"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_envenom.toml"
+hash = "c92d63f93ea349505edd4819e699d781823368d5d86bf732a8d06ebeeb22fbe2"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_fiery_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_homing_projectile.toml"
+hash = "81afebad66dcb8d0563d4d11c9e91bbf8af26f0e84dd8849613c206cb71c2a1e"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_insect_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_life_link.toml"
+hash = "be911ca90e6dfffef4a2e33a65f1fb6184b3a0ec06aa1cbfd42d311c1aa71f67"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_not_aerial_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_not_aquatic_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_not_fiery_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_not_insect_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_not_summon_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_not_undead_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_phantom_grasp.toml"
+hash = "1e422d3ab2f0ba0b150e662dcd4b15c62d8a29a107a5a0771d7cb056cf972010"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_poison_spores.toml"
+hash = "5738ce62d02458cbcb3499c3714b7ee16333de00a887638ef7780d996f4c889b"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_propagator_arc.toml"
+hash = "8c779d1dbc1026d2b7884b53ef33e9bf2d3b34db57a952441f30d053861f6e5c"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_propagator_homing.toml"
+hash = "209cfaa9866d6cd84ec4a3c0059b32be23c485c5aa092b11bb0e2ab044d6b116"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_spark.toml"
+hash = "2b5ac75aaa3bb91b4ba43127d43202daafb5d7e560944a885560e936c3dc60a4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_spike.toml"
+hash = "3878c2b16d74655af48a9ecdb41ffb91db78f6e9e5931699047cef72107e151e"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_summon_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_undead_filter.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_elemental/glyph_watery_grave.toml"
+hash = "40ea0d3527a978b0f45c0202cd591add79b7050e034605ccc6ea678b8f307a3e"
+preserve = true
+
+[[files]]
+file = "config/ars_instrumentum-client.toml"
+hash = "f2f8cd685cf4496d9a9c8b471c7f484126c690b2777a64f4526a0deee343d33c"
+preserve = true
+
+[[files]]
+file = "config/ars_n_spells-client.toml"
+hash = "f9bca8059550f61aca21a1df647932a18c97c2ff66e9cd62813fa00cd6c985c7"
+preserve = true
+
+[[files]]
+file = "config/ars_n_spells/retained_glyph_catalogs/alshanex_familiars@f983eae2c90b219c.json"
+hash = "f983eae2c90b219cf824977f0a7119deddb164d51157d3981ab91fb41bf6f824"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau-client.toml"
+hash = "240343ce50d099b12dac2f16f787631af07488829bc0fe5d59ca364c8cb5bf48"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "057319b3e47540397d68af85904fc79d64492fbb992fb9bd153a9aa86c1ca198"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau-server.toml"
+hash = "8114e030f41c90caf3a94ba086a1e2a0349d1704e95760b751ecf2c19f2301c5"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/burst.toml"
+hash = "ab9c0668a4e18f21f0c40cbcf60d7629082edf3c65d9d098b6826e9b8cdd750b"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_accelerate.toml"
+hash = "52088c7f85bfe74de6b1626dfc4a13cd66c841ee3824899e1a21a19cae130349"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_amplify.toml"
+hash = "04148b51f823c2eba0ebd59621029dcb0652c2fe51372982cc408029217724ad"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_animate_block.toml"
+hash = "f8bcd050ca15e4cbeab90c16365e177d275c6a988f8586b8a50cb5ac76103b69"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_aoe.toml"
+hash = "f0d73aea27bbdcf2f74f1710192c3817c6ff64b9c0a2732d55a690d52dc55df4"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_blink.toml"
+hash = "27036cc3eda610ad1d0748ddfb9096ed137efcd62c38de082513ffc8f1bb98a7"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_bounce.toml"
+hash = "30c5c4728ac879e44a34a8c9c2b7b69f756e3d47311a69fc69c539ad59775334"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_break.toml"
+hash = "bb1bdff49f9c9c3b7868fedddd6dc0587e7997a4739bca654e9be2fc17821ce4"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_cold_snap.toml"
+hash = "6fc3332105a62c079607bf5b60c9f214fb4ebdf5cd927dad278724b5a4ed1927"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_conjure_water.toml"
+hash = "4712bdfe6651bda49ddaea74679e1099a500964b3221ed37cdda3f6751f11309"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_craft.toml"
+hash = "da87677cf58a2bcf988f9ba7f53a16a69c90f9c3410e3f9e91f8cc5835df42ba"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_crush.toml"
+hash = "151868db5c3052524934efa4263fde8d9ab05f04c288d9ee1a17c3e0bd4c4e3b"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_cut.toml"
+hash = "ea0b2bb20d0af4d5c1fec7dc81e739d5f8ce2e8ff899c9454e597d25f358ca69"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_dampen.toml"
+hash = "1ea4b1f69ba10b222bd2fbbfab419814a92a53a3552c4d59fb4f23817b426c3e"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_decelerate.toml"
+hash = "7f58a4bcf1709eb2c7f79b7cdaa0ece892d341dfdaa781c26ac1b951510c45cc"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_delay.toml"
+hash = "34ecb52d4bce80ae1629b17d2f35da6e9816b0d2134ff1cf29f9b72ca6b6bcd3"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_dispel.toml"
+hash = "978214f42431cd238adc4e732695e23beaf46a07b5d50f66ea92de38f3e38458"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_duration_down.toml"
+hash = "f06aac76746bc3c8fc5833a96301e08a7e6d7e873532a6e419530e49e01add10"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_ender_inventory.toml"
+hash = "3a1400095fb2b321c66b892ea7dd94244799243db9d490fd9cddf18ed1738417"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_evaporate.toml"
+hash = "da87677cf58a2bcf988f9ba7f53a16a69c90f9c3410e3f9e91f8cc5835df42ba"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_exchange.toml"
+hash = "3a1400095fb2b321c66b892ea7dd94244799243db9d490fd9cddf18ed1738417"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_explosion.toml"
+hash = "2672fc425d16af7a3c2caf48e99eb79d39da6d13d56f05b765e72d6c0d6ffc43"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_extend_time.toml"
+hash = "52088c7f85bfe74de6b1626dfc4a13cd66c841ee3824899e1a21a19cae130349"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_extract.toml"
+hash = "570801a5ea7437d915a11866ba24a81043436ec7244a64a259f2da0f61602268"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_fangs.toml"
+hash = "3e7bd498be4f9a17787bc2a315e3816da60d552fd181b1ca4d1109280ec3cdb4"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_fell.toml"
+hash = "e77cf7c9b790b2b3b1d2ceb93381270bd71d8067306f917eb93d10d88790b207"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_firework.toml"
+hash = "855caef5eb8da7a171d06dd11d145f8e4c20cbd742dc6ff6eb03e252bd599821"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_flare.toml"
+hash = "f4703831699479c14466c1553aebc001257080322c39aea5a36a180c2edb1369"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_fortune.toml"
+hash = "335f371cab1c999bb7ac50a1203fdda843201766d3d5175117d73720d822136e"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_freeze.toml"
+hash = "7f51de085bd646c15990582256ba9fbbee72b7ba03ccf3b6e84d5b7862c07929"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_glide.toml"
+hash = "1147e5a83ddfca838ca50fea3a866fb5ab5f4294f16b030495d2e29050396e2b"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_gravity.toml"
+hash = "3e48f1291aa847518e858f3cde4ddaefcdf6eac3a7b1f9e6e95993c91a4e8bf5"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_grow.toml"
+hash = "b2c9014df9d1d87246d465839f6ba19c59ce400a1b83e19212b35b0b88b6a0f7"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_gust.toml"
+hash = "fcbadd937327eb9ea9545d2251d34b744f37f7156cf3a85dbd7a10899258e1f5"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_harm.toml"
+hash = "eedfd9803434311271c4a35d5be371f0f77ee7ddf3362e0f0a3752351e9717dc"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_harvest.toml"
+hash = "a00b12536e97c3b601004c8f750d37c01165d16b5d86edd753daa43f040cd6e6"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_heal.toml"
+hash = "b8994d01e1539bfd3a8cb092654deff8b9c68869d7d33b8094d154fcb479b284"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_hex.toml"
+hash = "6f12843a50141377f8ab5cd8f3f14d5f9d0d3044fd182047ef014fdb9ba4925e"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_ignite.toml"
+hash = "23deef7ab7dcf1bceac31fdd3280e02f9c367e4e72e41dff0ce8ddf77f268f75"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_infuse.toml"
+hash = "e67196fd1af79cf7952eeaa60d2a6153f3e76165b66e97fc66958242faa0db1c"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_intangible.toml"
+hash = "dd1c00ff4bdca3fac774e833ed14be62ceb7381eb883ac5675aac89ca2fa0142"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_interact.toml"
+hash = "a00b12536e97c3b601004c8f750d37c01165d16b5d86edd753daa43f040cd6e6"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_invisibility.toml"
+hash = "e8ef01d916404a9ef0c60144fc14724899a0dcd4f4a8d3e470bac06a39816d87"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_launch.toml"
+hash = "dbf57b752c1f4386e95fe17a16b058159f09e84f4a143e513c67ed1d764ac2e7"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_leap.toml"
+hash = "6f1bede090a76b6380bc766049dc2705d514a0cb6a6d90c2a2a822742d449029"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_light.toml"
+hash = "7486d427238f29b56ebacc349f6a1edba6897fa1e7ee91bd2ab0a103b648dfa2"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_lightning.toml"
+hash = "62bb6751c4be50667aa177c4f4da47b0f6bbd19ad0d98353b03ef3bf1eb6f1d8"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_linger.toml"
+hash = "54c3fe8c776d11071278d112fc1266c2d2aa1d4e9254adeb3980d4e45cfd6017"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_name.toml"
+hash = "355d669ae971bafb031818ba96458e9e06e2f5f1a843d34e1882807641b04f05"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_orbit.toml"
+hash = "3929d1f3121d8b4a25b0074e682f20b93d769b9889b7eed98591ecd776b7dc1d"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_phantom_block.toml"
+hash = "870df44b677276589055f4e3c10507520e8025a1152f7cb5e2af22c30936ebb6"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_pickup.toml"
+hash = "a00b12536e97c3b601004c8f750d37c01165d16b5d86edd753daa43f040cd6e6"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_pierce.toml"
+hash = "868c9e906cf57c2ec6cd6f73166ab964477085f5a2a0fb0e5c186bdb3ea90bcf"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_place_block.toml"
+hash = "a00b12536e97c3b601004c8f750d37c01165d16b5d86edd753daa43f040cd6e6"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_projectile.toml"
+hash = "6cb5b952c5e32b4cd7e2288df16d533c66c113fb3d43bdeb986222d67e959032"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_pull.toml"
+hash = "0704548f042742ff78f550d70f88d76afb5e64b4f243d15153332b47a10b29b3"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_randomize.toml"
+hash = "2efadf2172adbeb679709475a32017267109863b037c730b0690a400346c700b"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_redstone_signal.toml"
+hash = "c8e6f726b377cef6d69cc00540c6aecc694eb151f49cc7be1971681b7762800e"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_rotate.toml"
+hash = "a00b12536e97c3b601004c8f750d37c01165d16b5d86edd753daa43f040cd6e6"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_rune.toml"
+hash = "978214f42431cd238adc4e732695e23beaf46a07b5d50f66ea92de38f3e38458"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_self.toml"
+hash = "205e733e8f8cab59ff046bf1f0bed986e862fec88ad9c22a9f53a7759f601875"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_sense_magic.toml"
+hash = "2af508f4de3a4138febe5be13074c5dce6374b1829e06338f98a452dc2c0f910"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_sensitive.toml"
+hash = "dbd275201e22845b9e6ed3b7b874ed0c9259ad755b394f31d84c3b1c71c3b6aa"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_slowfall.toml"
+hash = "e8ef01d916404a9ef0c60144fc14724899a0dcd4f4a8d3e470bac06a39816d87"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_smelt.toml"
+hash = "04473ed9790f5f826f8097f3cbd5a9e2ae14f3f041ec52490666869832ee931e"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_snare.toml"
+hash = "cfae464122aa1f4175a3ec94137f05e1adaa19af3ea70921c5bc000ac97da980"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_split.toml"
+hash = "a7395212cd9029c1f8ed6bccbbe9836445476f469e8e40af1999c09a19486b92"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_summon_decoy.toml"
+hash = "6125773f89b9e0381c4bcefd996215777ada37031aa1c61269fa35594a7294f3"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_summon_steed.toml"
+hash = "4ff5f67515cc5e46fc241c2d12707db4872b99e0894a43b7e3472153b64c20b7"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_summon_undead.toml"
+hash = "a91b18c078a3f030756ec73ff847089b7137e3b3bcd75b9f6878fa73a903c782"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_summon_vex.toml"
+hash = "a91b18c078a3f030756ec73ff847089b7137e3b3bcd75b9f6878fa73a903c782"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_summon_wolves.toml"
+hash = "c6d0a464799d05dc8b746e977f94772fa30ea1586e97ae5c30375144176d370d"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_toss.toml"
+hash = "a00b12536e97c3b601004c8f750d37c01165d16b5d86edd753daa43f040cd6e6"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_touch.toml"
+hash = "653abbdb27e1223f42f67617c575335990007ecf5c47abb293b86227b41923f6"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_underfoot.toml"
+hash = "9119854cd822782a1f9c05f1e0f060484ff21fe8af2d5cd1cda189b2bed877ef"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_wall.toml"
+hash = "ab161ccc4cbc88df70b140d19ebfb8eef4c2ec0f9ea0428d119c0e3d96b84146"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_wind_shear.toml"
+hash = "47ea4f8ecd77e64f460e238c97cd0658129ae013f5cd57e42e6959791ece3c56"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/glyph_wither.toml"
+hash = "6f12843a50141377f8ab5cd8f3f14d5f9d0d3044fd182047ef014fdb9ba4925e"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/reset.toml"
+hash = "7a9ab213f4738c55f96488d9fa5a90ee87344f2dcfc571a403c6f26b5fc19aa4"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/rewind.toml"
+hash = "764fe0b016c5d56b0fb58dcb98be0c15830d00a21aab26b76909f7b8ac55bfe5"
+preserve = true
+
+[[files]]
+file = "config/ars_nouveau/wololo.toml"
+hash = "978214f42431cd238adc4e732695e23beaf46a07b5d50f66ea92de38f3e38458"
+preserve = true
+
+[[files]]
+file = "config/artifacts/client.json5"
+hash = "dfae4a12bf924a5e12380032ff257ec535c6b003fef539a3893adb05c0a69c56"
+preserve = true
+
+[[files]]
+file = "config/artifacts/common.json5"
+hash = "736bec8c910558091bb749ac7adb013822a253a02f1f70637eb193952768d2b1"
+preserve = true
+
+[[files]]
+file = "config/battlearts_api-common.toml"
+hash = "bb48bc653d85b286436a9ac43e2958b41958434c8caf2e8b7a80171262cf20b6"
+preserve = true
+
+[[files]]
+file = "config/better_mob_combat_reimagined-client.toml"
+hash = "22f56cc510f237305d07865a9547cf8d83498dfeb2a1ca138d5f1ed0dba70239"
+preserve = true
+
+[[files]]
+file = "config/betteradvancements-client.toml"
+hash = "98337a5460d92f32a1bd1e3e388b86f7fa6ecc1a6cf88bc247a62903509feb7f"
+preserve = true
+
+[[files]]
+file = "config/bettercombat/client.json5"
+hash = "8b11818b19f97decfcb119cce4038bfe28e83fbf3d2173a5472df678fce1a842"
+preserve = true
+
+[[files]]
+file = "config/bettercombat/fallback_compatibility.json"
+hash = "754feb4474a3f4d9fe6bd08f38c248fd5a796ed51f38d7d5704680250f3a34ca"
+preserve = true
+
+[[files]]
+file = "config/bettercombat/server.json5"
+hash = "fab9c677d0c4dbed7cd56896cd1d94f247d23e20fc8233134a0d631e65c178b6"
+preserve = true
+
+[[files]]
+file = "config/betterdungeons-forge-1_20.toml"
+hash = "946ce267d09bcedf40defb277de8b64ee72b37118230d47b20eabf55aa32f91a"
+preserve = true
+
+[[files]]
+file = "config/bettermineshafts-forge-1_20.toml"
+hash = "016afc8af06af822bdaa07681699b3c068ec26274116b30b359d5ff03ef9ce11"
+preserve = true
+
+[[files]]
+file = "config/betterstrongholds-forge-1_20.toml"
+hash = "2e9c9d71e1f2ebcc7065fa6bb09f9b3b97e4cf0bb78067182faf56d1fc14886d"
+preserve = true
+
+[[files]]
+file = "config/betterstrongholds/README.txt"
+hash = "13c5f6bd52bf778533a100453d8b295802f923109e0a2951446a00674113700b"
+preserve = true
+
+[[files]]
+file = "config/betterstrongholds/forge-1_20/README.txt"
+hash = "5aad271e60a03218eb5207dd78df8d1d36c676f212bf823701e33646010d2f19"
+preserve = true
+
+[[files]]
+file = "config/betterstrongholds/forge-1_20/armorstands.json"
+hash = "3edfd9b703f8b9e2ad5b95ccb8bac9296929a0870262be24bf566c00f56a3714"
+preserve = true
+
+[[files]]
+file = "config/betterstrongholds/forge-1_20/itemframes.json"
+hash = "71e1ffd8e5f988a4a7d2efaedd541a82562a0280a3af3c8365eafdf63d69ca58"
+preserve = true
+
+[[files]]
+file = "config/betterstrongholds/forge-1_20/ores.json"
+hash = "aa037a1c1537e1ec29b598d792250fea4e4c8ebd0f29acc2d1aba08aa3d4083c"
+preserve = true
+
+[[files]]
+file = "config/betterstrongholds/forge-1_20/rareblocks.json"
+hash = "89a9e8ca3be505dbf6d91ee5d287f79ba5c93699a074da4bcf3b7ad9303c5f9d"
+preserve = true
+
+[[files]]
+file = "config/betterthirdperson-common.toml"
+hash = "3843f47cb52faddf9bc4d8dd08a4d7e30061e671128d99412ca6a6c27bd1485b"
+preserve = true
+
+[[files]]
+file = "config/betterweather-client.toml"
+hash = "59e740b151d1ccab4eb10959e6509be0080ec609443c6fd635d1c8c80393525e"
+preserve = true
+
+[[files]]
+file = "config/betterweather-common.toml"
+hash = "c42f5def578a3b51f3db0553c2e59fde2ab3cd37034147886e969c81cde2f2d6"
+preserve = true
+
+[[files]]
+file = "config/brewinandchewin-client.toml"
+hash = "0aa704651b261b27ffa35c8b16adbf0edc74d34f51004bb157f2618c0f1154fb"
+preserve = true
+
+[[files]]
+file = "config/brewinandchewin-common.toml"
+hash = "8ebeb27f31aa49b530e2689679ca8096887847d7e4d93a87d9d50143f5957f77"
+preserve = true
+
+[[files]]
+file = "config/carryon-client.toml"
+hash = "eb247bd22d2ae144c4cb1a2f24862e6aeb1467167d36112258ad36b6da0597db"
+preserve = true
+
+[[files]]
+file = "config/carryon-common.toml"
+hash = "9c31f7f00ebe4025a6a11ee6257fe672b57866f7ec6206f97656b6cdf095b0b1"
+preserve = true
+
+[[files]]
+file = "config/cataclysm-client.toml"
+hash = "5e86c85e31fac2d0427f506c5569dac3dc2d5e1f1c4a51d249f373feac89e642"
+preserve = true
+
+[[files]]
+file = "config/cataclysm-common.toml"
+hash = "ff05ff6bd50062f7f2519f16c50adece732127ccb61a12017b17638a334b5226"
+preserve = true
+
+[[files]]
+file = "config/cataclysm_compat-common.toml"
+hash = "710768652fdf6f7a36dc68b2d5f42cb3d99d2601a97f243a452792a5cbec841d"
+preserve = true
+
+[[files]]
+file = "config/chat_heads.json5"
+hash = "e198750061411cf7fca624e38b894ca104ca2cf2c2940da0409ce4240dcc2503"
+preserve = true
+
+[[files]]
+file = "config/cinematic-client.toml"
+hash = "158ef8bc55f5eb3061fc44ee2446de1ece2c0e646315be990743f0e7d4328865"
+preserve = true
+
+[[files]]
+file = "config/citadel-common.toml"
+hash = "4a10b3f5567b7a8f4f344a6c07e7b2437e70d4ecb127f9246477cb6fe7a3fdc9"
+preserve = true
+
+[[files]]
+file = "config/combatroll/client.json5"
+hash = "e9714f119c3862a898e53eab1a4ba6220a2194a5bdf0aea86623042d6cbf57e3"
+preserve = true
+
+[[files]]
+file = "config/combatroll/enchantments.json"
+hash = "b807ca9ebe5ca5e45c8367b08cb97a08aa73181b66da4ab7c9f92e02200ca01e"
+preserve = true
+
+[[files]]
+file = "config/combatroll/hud_config.json"
+hash = "dd256182183eda6d42d798798371b748908d54658805ca2b1886bae27c7b4d4c"
+preserve = true
+
+[[files]]
+file = "config/combatroll/server.json5"
+hash = "bdd3363568f27ff0fd34a2bae6364b71d3a7abf61bd8501b3b94463bf1ecd0ba"
+preserve = true
+
+[[files]]
+file = "config/comforts-server.toml"
+hash = "24702276d0b1d6f7b5e94b4b34cbc5bd426c524a31bc005231324fc1b7976438"
+preserve = true
+
+[[files]]
+file = "config/cookingforblockheads-common.toml"
+hash = "e47daa4f9c1d08b1401767e1f5b44cf2ed1284d737338a1133dfde43ded8a9af"
+preserve = true
+
+[[files]]
+file = "config/craftingtweaks-common.toml"
+hash = "7ac94e5c0a1bfbe7611666c05491a2da0009940cfa6e7886d6a4f6051f672c09"
+preserve = true
+
+[[files]]
+file = "config/cristellib/minecraftED.json5"
+hash = "8e01cc9b7e46f74fd60ce36d3459628b8198cb988051ae52f14cda36ef0fd869"
+preserve = true
+
+[[files]]
+file = "config/cristellib/minecraftP.json5"
+hash = "8fe09b83f2fe6bf9d547e99b8d883aef42bf3d9e2e6f5bd43ec3fcd4c7f756da"
+preserve = true
+
+[[files]]
+file = "config/curios-client.toml"
+hash = "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc"
+preserve = true
+
+[[files]]
+file = "config/curios-common.toml"
+hash = "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea"
+preserve = true
+
+[[files]]
+file = "config/dragonsofberk-client.toml"
+hash = "2526bdc0aba8a5f4f2ff04ba66cb916b226697257bad10f57016338f70328210"
+preserve = true
+
+[[files]]
+file = "config/dragonsofberk-config.toml"
+hash = "4dc5106b6116eba7f3a87105cbfa86eae8da0e8b4643c78069b4fb62ef56a2bc"
+preserve = true
+
+[[files]]
+file = "config/dragonsofberk-damages.toml"
+hash = "88acacf00207288cdf24a6fed77c12b58645284f99dad7aeb2d4db6f47f09eae"
+preserve = true
+
+[[files]]
+file = "config/dragonsofberk-hatch-times.toml"
+hash = "7edca9db1cc33aceac861d7dc2b3575de206b4d5082e75471ccc6e81492ae26d"
+preserve = true
+
+[[files]]
+file = "config/dragonsofberk-oregen.toml"
+hash = "b98f23b46f3eb45214f3171e94af5b3761ad65d2dc98364814101fbb7ef35f08"
+preserve = true
+
+[[files]]
+file = "config/dragonsofberk-skins.toml"
+hash = "b96c9ed354b3b741d0322a117b6ac28899113faa2654e6522c2268acb7183eb8"
+preserve = true
+
+[[files]]
+file = "config/dragonsofberk-spawns.toml"
+hash = "c98b0abbf24494c24373e26f525cc12574e8d067d3f6ef1f7a27a35c28ed85cc"
+preserve = true
+
+[[files]]
+file = "config/dragonsofberk-speeds.toml"
+hash = "80ea2e1515f5695df94641055f4ef5f5e15ffd9215627afe1cd8eb23128b3509"
+preserve = true
+
+[[files]]
+file = "config/dragonsofberk-targets.toml"
+hash = "1133ae0c1124d1b5a0328b64508050bf197d66e2321fbe448007f0159c38a856"
+preserve = true
+
+[[files]]
+file = "config/dragonsofberk/skins/README.txt"
+hash = "6e9e31225efed4a58cb9924867ff2d012fd08bd7db7e8c329fd911094438f407"
+preserve = true
+
+[[files]]
+file = "config/dynamic_fps.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+preserve = true
+
+[[files]]
+file = "config/efiscompat.toml"
+hash = "1b9f1039205d64f7dd82878e4a9d2bc8048c3d4f872f18ba1f804d0f61da5d81"
+preserve = true
+
+[[files]]
+file = "config/embeddium-fingerprint.json"
+hash = "6a17472612f110c069d80560769daf685bc267cfb9c1c5649cbe0504873a6e34"
+preserve = true
+
+[[files]]
+file = "config/embeddium-mixins.properties"
+hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
+preserve = true
+
+[[files]]
+file = "config/embeddium-options.json"
+hash = "b41164f04819ee18b5c497a7b21c3e1b0c5ee4b96f53ffd5c4f8ff756372913d"
+preserve = true
+
+[[files]]
+file = "config/enchdesc.json"
+hash = "69e1df6089b71c3c2fe2c7cf6760937094fd22434111f527229a9fcea3f90bc5"
+preserve = true
+
+[[files]]
+file = "config/engarde-client.toml"
+hash = "dbeb4e7c02f031b41bc7210a49bc5e90c42fd4d6bb696258d7b48f0e53e90b05"
+preserve = true
+
+[[files]]
+file = "config/engarde.toml"
+hash = "a8e700067d909e7206534c562966ed5f11ebfe5035abeba0faa345b1a1d5ee28"
+preserve = true
+
+[[files]]
+file = "config/entityculling.json"
+hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
+preserve = true
+
+[[files]]
+file = "config/epicfight-client.toml"
+hash = "04179e7444dd784e26c1965152ff0faae785baaab8bed9f46a7a35af4344e124"
+preserve = true
+
+[[files]]
+file = "config/epicfight-common.toml"
+hash = "38b6eabbf557c9089adf939d8303a67f12c98e9c78c01c1265e414b3f8943b6c"
+preserve = true
+
+[[files]]
+file = "config/explorerscompass-client.toml"
+hash = "eaaa7a0af68a2b00a557d5df97191c80c996042cc33cc53eccd14e78431bff28"
+preserve = true
+
+[[files]]
+file = "config/explorerscompass-common.toml"
+hash = "7e619a586ca7feedee96e47e5de7bea5d4f5d10239ca0111edc044ea0c65a448"
+preserve = true
+
+[[files]]
+file = "config/fallingleaves-client.toml"
+hash = "2cd017af6632239398b694fadf8191d6073cf39585549876cc682843f521ecb3"
+preserve = true
+
+[[files]]
+file = "config/fallingtrees_client.json"
+hash = "999a84563549e098978ef10d8cc7e3fc5f71145d44095097625154b4de8e73c8"
+preserve = true
+
+[[files]]
+file = "config/fallingtrees_common.json"
+hash = "7e55389203c18572491a025db2392fc67ebb4e167a1c617679445210aa88757a"
+preserve = true
+
+[[files]]
+file = "config/farmersdelight-client.toml"
+hash = "940f68676859e852c600974c4776e986453ce7d3b2cf27ac156535e26c160e11"
+preserve = true
+
+[[files]]
+file = "config/farmersdelight-common.toml"
+hash = "459c4d9fcf137f0533da3280349f2abe51510497632130cbc23507dd121b1bd8"
+preserve = true
+
+[[files]]
+file = "config/farmersrespite-common.toml"
+hash = "4ae780256c98ad13138e0d1edfc6e2a10abfefee24b710e5a1056687641cb6e7"
+preserve = true
+
+[[files]]
+file = "config/fastbench.cfg"
+hash = "240a14e19d211945629e719c0df4ff6b537d26fcf58b514b7f7c731b3ad69183"
+preserve = true
+
+[[files]]
+file = "config/ferritecore-mixin.toml"
+hash = "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6"
+preserve = true
+
+[[files]]
+file = "config/findme.json"
+hash = "4e0913a2fef137b2ba6345a2ce3e6104fb0872efe194c5eb7cbb75782b933fc6"
+preserve = true
+
+[[files]]
+file = "config/fml.toml"
+hash = "eb6e8b8eda9682889a83d55262ef96cf37153d58fe7f0fa5d5cb1da5d9f7dd9b"
+preserve = true
+
+[[files]]
+file = "config/forbidden_arcanus-client.toml"
+hash = "4c3a3d564325ed9221403b137063018e57c4495f7848d42ffbcd29b30ac27535"
+preserve = true
+
+[[files]]
+file = "config/forbidden_arcanus-common.toml"
+hash = "890d4932fb287408a158a2aed584f4cf675703aeafa90b1e7c1f2b8fc33e3c4f"
+preserve = true
+
+[[files]]
+file = "config/forge-client.toml"
+hash = "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "0fe735f6927c9d905e14b238f2cf44d5c08d735b460a603ad26a764b90096dca"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/afinidades.snbt"
+hash = "330989a70f1df97b888c047b5a1c208a46068446134dc18f0f9c8556b1af46a2"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/contratos.snbt"
+hash = "d57cee0219a5cc2addba4e57065c96b0ad7b4c997d8a4c6c2c5abc7ce2a52cb9"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guardia.snbt"
+hash = "b96d2c1cb48aa78e061f95a81e1e8f06ba0728b94b6439bf57d87246e5b8aaba"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/la_campana.snbt"
+hash = "4d63a49c98dd7d3fa14d9b06bbef74ce30684ceb3a0e550cbcfdb60c74daea39"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mareas.snbt"
+hash = "7b7970c1947231199286ae9c6ceb8b10eb9e38e9cc97ff631e3ba00c7b4a979d"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "22c11e4afa2dc710d85d7460cc49fe1950ccde49a86c3193ccf044a89418efd5"
+preserve = true
+
+[[files]]
+file = "config/fzzy_config/keybinds.toml"
+hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
+preserve = true
+
+[[files]]
+file = "config/gtbcs_spell_lib-client.toml"
+hash = "76bbf6b493d7ce60114c067fffef2abbf41ed77fda50116e53359e83fa235d50"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/axe.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/battle_hammer.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/battleaxe.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/battleaxe_two_handed.json"
+hash = "75ca7e8e8a388389f1d9a1de52ca2b6f117ed33b8e440105ab5d7f78865ee528"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/boomerang.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/cestus.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/cestus_one_handed.json"
+hash = "d285555708bf686577077742d7c81e06a9d84de936967bd72148445dffda1ce2"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/club.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/cutlass.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/dagger.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/flanged_mace.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/flanged_mace_two_handed.json"
+hash = "0bff1b28cd97984484f293c803cd37ade5db2da3f47cb55be8d8dca9343af368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/generic.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/glaive.json"
+hash = "13bcaf94fe73327b3b70d50433138476a2b8d35963d51289a5a0708d2716efec"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/glaive_two_handed.json"
+hash = "713a3f67a225f6474685b19fea7a89d5877f25d8dc73a35aca19a5f31eda702a"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/greatsword.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/greatsword_one_handed.json"
+hash = "b7b53ef3454f729d3826ef1e3c240d52e339f4cc010750929e550101551b16f0"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/greatsword_two_handed.json"
+hash = "044885fa85dd9cf4b18796e9c79b948e402ec88c1e4056554726df8f60ca12b4"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/halberd.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/halberd_two_handed.json"
+hash = "8e4cae230c23c88f3badb761ec180d678c27055dcd65b34188b79a770b85fbc3"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/hammer.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/javelin.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/katana.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/katana_two_handed.json"
+hash = "25ba671ffb1fbb8484c3c1e960f19ee4f9ae2303ee5c62aaf6bd5450f2695dc5"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/lance.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/longsword.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/longsword_two_handed.json"
+hash = "b016c3e81399d4e955b8069dfdf8708fa5ffe044b17b2361f757e80dc0ccdc29"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/mace.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/parrying_dagger.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/quarterstaff.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/rapier.json"
+hash = "cc2b066b314bdc7d9a3f247c479939f98b4211fadeedddaa0b1c04971b20d645"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/saber.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/saber_two_handed.json"
+hash = "b016c3e81399d4e955b8069dfdf8708fa5ffe044b17b2361f757e80dc0ccdc29"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/scythe.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/scythe_two_handed.json"
+hash = "713a3f67a225f6474685b19fea7a89d5877f25d8dc73a35aca19a5f31eda702a"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/sickle.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/spear.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/staff.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/sword.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/sword_one_handed.json"
+hash = "b0e17f8b521be2b2a157a37b85191dbb3742844fed00ef915f1644b3097a50bd"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/throwing_knife.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/tomahawk.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/tomahawk_one_handed.json"
+hash = "8f637ff6d94e3180e3ed99b74f54ce67f87a8d0d49fcc617d63dc0ab335e60ae"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/tool.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/twinblade.json"
+hash = "13bcaf94fe73327b3b70d50433138476a2b8d35963d51289a5a0708d2716efec"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/warglaive.json"
+hash = "13bcaf94fe73327b3b70d50433138476a2b8d35963d51289a5a0708d2716efec"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/warhammer.json"
+hash = "dad7a90af5b824a3a27b9be91641e761ecc74c2cad40a83c5a546c1cef6d88e1"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animation_defaults/warhammer_one_handed.json"
+hash = "8f637ff6d94e3180e3ed99b74f54ce67f87a8d0d49fcc617d63dc0ab335e60ae"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/axe.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/battle_hammer.json"
+hash = "a68e35a1a739c3dc116918f0749e0a4e99e9c292f220166f608c6f6564f67e73"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/battle_hammer_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/battle_hammer_two_handed.json"
+hash = "a68e35a1a739c3dc116918f0749e0a4e99e9c292f220166f608c6f6564f67e73"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/battleaxe.json"
+hash = "a68e35a1a739c3dc116918f0749e0a4e99e9c292f220166f608c6f6564f67e73"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/battleaxe_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/battleaxe_two_handed.json"
+hash = "75ca7e8e8a388389f1d9a1de52ca2b6f117ed33b8e440105ab5d7f78865ee528"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/boomerang.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/cestus.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/cestus_one_handed.json"
+hash = "d285555708bf686577077742d7c81e06a9d84de936967bd72148445dffda1ce2"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/club.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/cutlass.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/dagger.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/flanged_mace.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/flanged_mace_two_handed.json"
+hash = "0bff1b28cd97984484f293c803cd37ade5db2da3f47cb55be8d8dca9343af368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/generic.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/glaive.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/glaive_two_handed.json"
+hash = "713a3f67a225f6474685b19fea7a89d5877f25d8dc73a35aca19a5f31eda702a"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/greatsword.json"
+hash = "d31fcffce93e3bab78863a98ddd02f2d3ae38b6d767e80a8ef1f94cf47801eb2"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/greatsword_one_handed.json"
+hash = "b7b53ef3454f729d3826ef1e3c240d52e339f4cc010750929e550101551b16f0"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/greatsword_two_handed.json"
+hash = "044885fa85dd9cf4b18796e9c79b948e402ec88c1e4056554726df8f60ca12b4"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/halberd.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/halberd_two_handed.json"
+hash = "8e4cae230c23c88f3badb761ec180d678c27055dcd65b34188b79a770b85fbc3"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/hammer.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/javelin.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/katana.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/katana_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/katana_two_handed.json"
+hash = "25ba671ffb1fbb8484c3c1e960f19ee4f9ae2303ee5c62aaf6bd5450f2695dc5"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/lance.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/longsword.json"
+hash = "f65dd32cb218e9de6e46435ff83d8f0960cd2ead62821e41bbf19335b70790b8"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/longsword_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/longsword_two_handed.json"
+hash = "b016c3e81399d4e955b8069dfdf8708fa5ffe044b17b2361f757e80dc0ccdc29"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/mace.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/parrying_dagger.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/quarterstaff.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/rapier.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/rapier_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/rapier_two_handed.json"
+hash = "f65dd32cb218e9de6e46435ff83d8f0960cd2ead62821e41bbf19335b70790b8"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/saber.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/saber_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/saber_two_handed.json"
+hash = "b016c3e81399d4e955b8069dfdf8708fa5ffe044b17b2361f757e80dc0ccdc29"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/scythe.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/scythe_two_handed.json"
+hash = "713a3f67a225f6474685b19fea7a89d5877f25d8dc73a35aca19a5f31eda702a"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/sickle.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/spear.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/staff.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/sword.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/sword_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/sword_two_handed.json"
+hash = "f65dd32cb218e9de6e46435ff83d8f0960cd2ead62821e41bbf19335b70790b8"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/throwing_knife.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/tomahawk.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/tomahawk_one_handed.json"
+hash = "8f637ff6d94e3180e3ed99b74f54ce67f87a8d0d49fcc617d63dc0ab335e60ae"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/tool.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/twinblade.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/warglaive.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/warhammer.json"
+hash = "a68e35a1a739c3dc116918f0749e0a4e99e9c292f220166f608c6f6564f67e73"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/warhammer_one_handed.json"
+hash = "8f637ff6d94e3180e3ed99b74f54ce67f87a8d0d49fcc617d63dc0ab335e60ae"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/animations/warhammer_two_handed.json"
+hash = "a68e35a1a739c3dc116918f0749e0a4e99e9c292f220166f608c6f6564f67e73"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/blade_color_overrides.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/developer_messages.json"
+hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/axe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/battle_hammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/battleaxe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/boomerang.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/cestus.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/club.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/cutlass.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/dagger.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/default.json"
+hash = "fd9ae46f23dd3fcb43dfcb7534a3b56b1a78279e08a7f2207cd665ccb6a51c8f"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/flanged_mace.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/generic.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/glaive.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/greatsword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/halberd.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/hammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/javelin.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/katana.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/lance.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/longsword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/mace.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/parrying_dagger.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/quarterstaff.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/rapier.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/saber.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/scythe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/sickle.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/spear.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/staff.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/sword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/throwing_knife.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/tomahawk.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/tool.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/twinblade.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/warglaive.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/first_person/warhammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/axe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/battle_hammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/battleaxe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/boomerang.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/cestus.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/club.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/cutlass.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/dagger.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/default.json"
+hash = "fd9ae46f23dd3fcb43dfcb7534a3b56b1a78279e08a7f2207cd665ccb6a51c8f"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/flanged_mace.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/generic.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/glaive.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/greatsword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/halberd.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/hammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/javelin.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/katana.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/lance.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/longsword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/mace.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/parrying_dagger.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/quarterstaff.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/rapier.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/saber.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/scythe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/sickle.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/spear.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/staff.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/sword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/throwing_knife.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/tomahawk.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/tool.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/twinblade.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/warglaive.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/defaults/third_person/warhammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person.json"
+hash = "920d22eddac6255f55858bce47c2da9de3675644f3d1ee9365a48f2c9716a803"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/axe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/battle_hammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/battleaxe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/boomerang.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/cestus.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/club.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/cutlass.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/dagger.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/default.json"
+hash = "fd9ae46f23dd3fcb43dfcb7534a3b56b1a78279e08a7f2207cd665ccb6a51c8f"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/flanged_mace.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/generic.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/glaive.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/greatsword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/halberd.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/hammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/javelin.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/katana.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/lance.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/longsword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/mace.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/parrying_dagger.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/quarterstaff.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/rapier.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/saber.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/scythe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/sickle.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/spear.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/staff.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/sword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/throwing_knife.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/tomahawk.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/tool.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/twinblade.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/warglaive.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/first_person/warhammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person.json"
+hash = "920d22eddac6255f55858bce47c2da9de3675644f3d1ee9365a48f2c9716a803"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/axe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/battle_hammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/battleaxe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/boomerang.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/cestus.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/club.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/cutlass.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/dagger.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/default.json"
+hash = "fd9ae46f23dd3fcb43dfcb7534a3b56b1a78279e08a7f2207cd665ccb6a51c8f"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/flanged_mace.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/generic.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/glaive.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/greatsword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/halberd.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/hammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/javelin.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/katana.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/lance.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/longsword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/mace.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/parrying_dagger.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/quarterstaff.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/rapier.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/saber.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/scythe.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/sickle.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/spear.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/staff.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/sword.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/throwing_knife.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/tomahawk.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/tool.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/twinblade.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/warglaive.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/third_person/warhammer.json"
+hash = "589bf68e4b09b354783ecf40f7fede46a9ef6313829d298a9d4434735b656368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/dual_wield/use_default/parrying_dagger.txt"
+hash = "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/f8_ui_layout.json"
+hash = "31914d4be5c55ced98dd7331379dc9a2f99535057cf1c47384039b7b37c4baa6"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/battleaxe_two_handed.json"
+hash = "9405fd2b7e91a2a28ce9a705cf0d1b5d3218ced8450148010e22c225f9a80bd4"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/cestus_one_handed.json"
+hash = "d285555708bf686577077742d7c81e06a9d84de936967bd72148445dffda1ce2"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/flanged_mace_two_handed.json"
+hash = "0bff1b28cd97984484f293c803cd37ade5db2da3f47cb55be8d8dca9343af368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/glaive_two_handed.json"
+hash = "713a3f67a225f6474685b19fea7a89d5877f25d8dc73a35aca19a5f31eda702a"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/greatsword_one_handed.json"
+hash = "b7b53ef3454f729d3826ef1e3c240d52e339f4cc010750929e550101551b16f0"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/greatsword_two_handed.json"
+hash = "044885fa85dd9cf4b18796e9c79b948e402ec88c1e4056554726df8f60ca12b4"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/halberd_two_handed.json"
+hash = "8e4cae230c23c88f3badb761ec180d678c27055dcd65b34188b79a770b85fbc3"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/katana_two_handed.json"
+hash = "b016c3e81399d4e955b8069dfdf8708fa5ffe044b17b2361f757e80dc0ccdc29"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/longsword_two_handed.json"
+hash = "b016c3e81399d4e955b8069dfdf8708fa5ffe044b17b2361f757e80dc0ccdc29"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/saber_two_handed.json"
+hash = "b016c3e81399d4e955b8069dfdf8708fa5ffe044b17b2361f757e80dc0ccdc29"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/scythe_two_handed.json"
+hash = "df8bf513187fe0cfb5156d85b6744e2bc1dbeea59042ff8f294c4f693403cd7f"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/sword_one_handed.json"
+hash = "b0e17f8b521be2b2a157a37b85191dbb3742844fed00ef915f1644b3097a50bd"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/tomahawk_one_handed.json"
+hash = "8f637ff6d94e3180e3ed99b74f54ce67f87a8d0d49fcc617d63dc0ab335e60ae"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animation_defaults/warhammer_one_handed.json"
+hash = "8f637ff6d94e3180e3ed99b74f54ce67f87a8d0d49fcc617d63dc0ab335e60ae"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/axe.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/battle_hammer.json"
+hash = "a68e35a1a739c3dc116918f0749e0a4e99e9c292f220166f608c6f6564f67e73"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/battle_hammer_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/battle_hammer_two_handed.json"
+hash = "a68e35a1a739c3dc116918f0749e0a4e99e9c292f220166f608c6f6564f67e73"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/battleaxe.json"
+hash = "a68e35a1a739c3dc116918f0749e0a4e99e9c292f220166f608c6f6564f67e73"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/battleaxe_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/battleaxe_two_handed.json"
+hash = "9405fd2b7e91a2a28ce9a705cf0d1b5d3218ced8450148010e22c225f9a80bd4"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/boomerang.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/cestus.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/cestus_one_handed.json"
+hash = "d285555708bf686577077742d7c81e06a9d84de936967bd72148445dffda1ce2"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/club.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/cutlass.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/dagger.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/flanged_mace.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/flanged_mace_two_handed.json"
+hash = "0bff1b28cd97984484f293c803cd37ade5db2da3f47cb55be8d8dca9343af368"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/generic.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/glaive.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/glaive_two_handed.json"
+hash = "713a3f67a225f6474685b19fea7a89d5877f25d8dc73a35aca19a5f31eda702a"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/greatsword.json"
+hash = "d31fcffce93e3bab78863a98ddd02f2d3ae38b6d767e80a8ef1f94cf47801eb2"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/greatsword_one_handed.json"
+hash = "b7b53ef3454f729d3826ef1e3c240d52e339f4cc010750929e550101551b16f0"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/greatsword_two_handed.json"
+hash = "044885fa85dd9cf4b18796e9c79b948e402ec88c1e4056554726df8f60ca12b4"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/halberd.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/halberd_two_handed.json"
+hash = "8e4cae230c23c88f3badb761ec180d678c27055dcd65b34188b79a770b85fbc3"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/hammer.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/javelin.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/katana.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/katana_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/katana_two_handed.json"
+hash = "25ba671ffb1fbb8484c3c1e960f19ee4f9ae2303ee5c62aaf6bd5450f2695dc5"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/lance.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/longsword.json"
+hash = "f65dd32cb218e9de6e46435ff83d8f0960cd2ead62821e41bbf19335b70790b8"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/longsword_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/longsword_two_handed.json"
+hash = "b016c3e81399d4e955b8069dfdf8708fa5ffe044b17b2361f757e80dc0ccdc29"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/mace.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/parrying_dagger.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/quarterstaff.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/rapier.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/rapier_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/rapier_two_handed.json"
+hash = "f65dd32cb218e9de6e46435ff83d8f0960cd2ead62821e41bbf19335b70790b8"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/saber.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/saber_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/saber_two_handed.json"
+hash = "b016c3e81399d4e955b8069dfdf8708fa5ffe044b17b2361f757e80dc0ccdc29"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/scythe.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/scythe_two_handed.json"
+hash = "713a3f67a225f6474685b19fea7a89d5877f25d8dc73a35aca19a5f31eda702a"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/sickle.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/spear.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/staff.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/sword.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/sword_one_handed.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/sword_two_handed.json"
+hash = "f65dd32cb218e9de6e46435ff83d8f0960cd2ead62821e41bbf19335b70790b8"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/throwing_knife.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/tomahawk.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/tomahawk_one_handed.json"
+hash = "8f637ff6d94e3180e3ed99b74f54ce67f87a8d0d49fcc617d63dc0ab335e60ae"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/tool.json"
+hash = "3a9ea2accd69d38aa573debe80ff3a1c3ad998f226644559500324319a4bb171"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/twinblade.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/warglaive.json"
+hash = "45ceba60da9c82b75b290bc9c902b5f360bcc892f5723767c29bd60e1999e038"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/warhammer.json"
+hash = "a68e35a1a739c3dc116918f0749e0a4e99e9c292f220166f608c6f6564f67e73"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/warhammer_one_handed.json"
+hash = "8f637ff6d94e3180e3ed99b74f54ce67f87a8d0d49fcc617d63dc0ab335e60ae"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_animations/warhammer_two_handed.json"
+hash = "a68e35a1a739c3dc116918f0749e0a4e99e9c292f220166f608c6f6564f67e73"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_item_animations/kubejs/diamond_greatsword_two_handed.json"
+hash = "ea9bbb6202df157e0e795ee90157605cb292f8595e6991379937ef9f5e5974c2"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_item_animations/kubejs/steel_battle_hammer_two_handed.json"
+hash = "4954883f9f10a71cbe0ac483ae6f5d317e6f082909b68b0addbc962b7aecb1b6"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_item_animations/kubejs/steel_rapier_two_handed.json"
+hash = "633055c3057c790905eb586f7be66c1f4f014becc0f60c233c8717410cc0321e"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_item_animations/spartanweaponry/diamond_greatsword.json"
+hash = "2871f14d8b074589f8f700b35b88e591273680ff759e9a6744cf28337fd424b9"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_item_animations/spartanweaponry/iron_halberd.json"
+hash = "3244f1f07f0f943e349d2fba10174174fda7a4ed13fb9ff1ddaef1b88dd1c5a8"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/first_person_item_animations/spartanweaponry/steel_greatsword.json"
+hash = "1021cbb8b2807bc7c047499d808b91976e096c1a6d9bf090c1d55cac85237a3b"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/item_animations/kubejs/diamond_greatsword_two_handed.json"
+hash = "ea9bbb6202df157e0e795ee90157605cb292f8595e6991379937ef9f5e5974c2"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/item_animations/kubejs/steel_battle_hammer_two_handed.json"
+hash = "4954883f9f10a71cbe0ac483ae6f5d317e6f082909b68b0addbc962b7aecb1b6"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/item_animations/kubejs/steel_rapier_two_handed.json"
+hash = "633055c3057c790905eb586f7be66c1f4f014becc0f60c233c8717410cc0321e"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/item_animations/spartanweaponry/diamond_greatsword.json"
+hash = "2871f14d8b074589f8f700b35b88e591273680ff759e9a6744cf28337fd424b9"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/item_animations/spartanweaponry/iron_halberd.json"
+hash = "3244f1f07f0f943e349d2fba10174174fda7a4ed13fb9ff1ddaef1b88dd1c5a8"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/item_animations/spartanweaponry/steel_greatsword.json"
+hash = "1021cbb8b2807bc7c047499d808b91976e096c1a6d9bf090c1d55cac85237a3b"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/parry_particle_transition.json"
+hash = "fa961880a89e9ff49b8ddb678ba9e1aeeb93b36c4ecccc50702900cf78919a8a"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/stance_transition.json"
+hash = "16901ce7552e5373282eb9835c5418a8754a4a0e5a60798cf6cbe815d3de89cd"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/dual_wield/success_parry/first_person/styles/default_one_handed.json"
+hash = "f71d4c7d2651e9f6263a56d02230fa76a07a7f3376dd783a5ab44cdfe273130d"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/dual_wield/success_parry/third_person/styles/default_one_handed.json"
+hash = "f71d4c7d2651e9f6263a56d02230fa76a07a7f3376dd783a5ab44cdfe273130d"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/link_states.json"
+hash = "01064fb25c62c76b1f0b7b12de7a44b021b320a735eb9361639500029cb11586"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/default_enabled/one_handed.txt"
+hash = "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/default_enabled/two_handed.txt"
+hash = "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/items/irons_spellbooks/spellbreaker.json"
+hash = "95e9ee198ea7e770cfbd42a43f925b61569252ca7bd086aaaa1f2d571d2b3fc5"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/items/kubejs/diamond_greatsword_two_handed.json"
+hash = "75cb30ed247465324181b846066045ea3ffd1f0cbfff23fa1d1a3a199b003489"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/items/kubejs/steel_katana_two_handed.json"
+hash = "c72d4cf8f546752136a40bb64c048c2df3a91b2b57cae425d852663981cb9129"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/items/kubejs/steel_rapier_two_handed.json"
+hash = "e9e696c44b99f0b2ff357541524115ab0830a2dd40d59ed21773eaac40f6857c"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/items/spartan_weaponry_unofficial/iron_scythe.json"
+hash = "bc59dd1ca004dbd31acf5d527aff4eee9b27dcb2517f393e3118e9cd4b7efd3b"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/items/spartan_weaponry_unofficial/javelin_iron.json"
+hash = "7b0cfbf3c3f306b9c9e21333e35e35e89b110ae3126bf28f8be5af2282f10959"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/items/spartanweaponry/diamond_greatsword.json"
+hash = "8bf391a20592d32241ec44c0835737b0f8833ff601d5b2e3d947b950f72ba4e6"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/items/spartanweaponry/iron_halberd.json"
+hash = "5479f743651c86b9cc396f8926f37e6e82c1744e635b43e7c2d5c72d5b99f8a9"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/items/spartanweaponry/steel_greatsword.json"
+hash = "0dac6aa765521405555e12ee2ca6b4ebdd28ee975006e550ec06f3ce5b850a9e"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/styles/default_one_handed.json"
+hash = "739e7035a9574cbdc6a2cee263b4468b821814e769840725ad8773c64bea72c5"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/styles/default_two_handed.json"
+hash = "92c1d658845c25e1b8f6d5b443acb405f1f416188ecb406353f981bc522654f5"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/styles/generic.json"
+hash = "0d0b71d00a7c694a25385fb79603f17159ee86cbab5fab87c43f6b037ca22d6f"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/styles/glaive.json"
+hash = "0f1b71558f544e2971e5ae3be7ee223d83749f2445f229216b4820fd3a139b39"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/styles/katana_two_handed.json"
+hash = "a7043ffc4fe5ef3df99a1452e9a934e96a8799695869ad5e01088470964465d7"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/styles/longsword.json"
+hash = "343d3f555b35a2924e3073937323841f8a0a662b9f38ba991115be4320ce7297"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/styles/rapier.json"
+hash = "20a6ad415af85f0d2826f1a4d2c772c7ed9a48407501eb7d1034783526936e7c"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/styles/rapier_one_handed.json"
+hash = "7df7861c5e352f982a132f048883558a9540434f97d3dba1f537290c9e408599"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/styles/scythe.json"
+hash = "451f1c7b4713bd02e34f507d88e22b778011aaf808f81f0a3faa72d662fcc74e"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/first_person/styles/throwing_knife.json"
+hash = "e113c95b0992b86a2c67f1f3a574eaea03b8da0c84913a0c70c4c52623520896"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/items/irons_spellbooks/spellbreaker.json"
+hash = "95e9ee198ea7e770cfbd42a43f925b61569252ca7bd086aaaa1f2d571d2b3fc5"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/items/kubejs/diamond_greatsword_two_handed.json"
+hash = "75cb30ed247465324181b846066045ea3ffd1f0cbfff23fa1d1a3a199b003489"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/items/kubejs/steel_katana_two_handed.json"
+hash = "c72d4cf8f546752136a40bb64c048c2df3a91b2b57cae425d852663981cb9129"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/items/kubejs/steel_rapier_two_handed.json"
+hash = "e9e696c44b99f0b2ff357541524115ab0830a2dd40d59ed21773eaac40f6857c"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/items/spartan_weaponry_unofficial/javelin_iron.json"
+hash = "7b0cfbf3c3f306b9c9e21333e35e35e89b110ae3126bf28f8be5af2282f10959"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/items/spartanweaponry/diamond_greatsword.json"
+hash = "8bf391a20592d32241ec44c0835737b0f8833ff601d5b2e3d947b950f72ba4e6"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/items/spartanweaponry/iron_halberd.json"
+hash = "5479f743651c86b9cc396f8926f37e6e82c1744e635b43e7c2d5c72d5b99f8a9"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/items/spartanweaponry/steel_greatsword.json"
+hash = "0dac6aa765521405555e12ee2ca6b4ebdd28ee975006e550ec06f3ce5b850a9e"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/styles/default_one_handed.json"
+hash = "739e7035a9574cbdc6a2cee263b4468b821814e769840725ad8773c64bea72c5"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/styles/default_two_handed.json"
+hash = "92c1d658845c25e1b8f6d5b443acb405f1f416188ecb406353f981bc522654f5"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/styles/generic.json"
+hash = "0d0b71d00a7c694a25385fb79603f17159ee86cbab5fab87c43f6b037ca22d6f"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/styles/glaive.json"
+hash = "0f1b71558f544e2971e5ae3be7ee223d83749f2445f229216b4820fd3a139b39"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/styles/katana_two_handed.json"
+hash = "a7043ffc4fe5ef3df99a1452e9a934e96a8799695869ad5e01088470964465d7"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/styles/longsword.json"
+hash = "343d3f555b35a2924e3073937323841f8a0a662b9f38ba991115be4320ce7297"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/styles/rapier.json"
+hash = "20a6ad415af85f0d2826f1a4d2c772c7ed9a48407501eb7d1034783526936e7c"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/styles/rapier_one_handed.json"
+hash = "7df7861c5e352f982a132f048883558a9540434f97d3dba1f537290c9e408599"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/styles/scythe.json"
+hash = "451f1c7b4713bd02e34f507d88e22b778011aaf808f81f0a3faa72d662fcc74e"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/third_person/styles/throwing_knife.json"
+hash = "e113c95b0992b86a2c67f1f3a574eaea03b8da0c84913a0c70c4c52623520896"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/success_animations/single/success_parry/timing/styles/throwing_knife.json"
+hash = "8535069ca42a5497694fc819f41751de6019d0b7f3a4746c33e5fbcca87500cd"
+preserve = true
+
+[[files]]
+file = "config/gyeokbuv2/visual_style_overrides.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+preserve = true
+
+[[files]]
+file = "config/ice_and_fire_spellbooks.toml"
+hash = "07ec8a2d7747d086d7338879cdef5b6f301ef0819754c343fa681533a53e5cea"
+preserve = true
+
+[[files]]
+file = "config/iceandfire-client.toml"
+hash = "cda35c328969c68f4d112bbf3d537a8015b702610a0bf63f4bd1bf81e4c3e4ee"
+preserve = true
+
+[[files]]
+file = "config/iceandfire-common.toml"
+hash = "e763c8cb02d476e116c9476e4e177536828d8917097f4d909240b98f455a4960"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/amphithere_biomes.json"
+hash = "8c44f2cf4903712ff88743373cd6893b31226af031f9822ec63ae337abdbb4b0"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/cockatrice_biomes.json"
+hash = "d01094612d9d8a48e99809522ff7e009bc1ec7e03a57e0f5f8c9cd51ef44b0bb"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/cyclops_cave_biomes.json"
+hash = "0ec4ed27179c0a74651de2fe91cc17024ca05bd598b7f8043ebb794ad6d16a3a"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/deathworm_biomes.json"
+hash = "119e3398276786acafe198ebf3fd62d62e0e62e544ec74980c32bf0356c6f0c9"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/desert_myrmex_biomes.json"
+hash = "119e3398276786acafe198ebf3fd62d62e0e62e544ec74980c32bf0356c6f0c9"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/fire_dragon_biomes.json"
+hash = "0366d55cbee86bf899cd68bee919b8b07f0925a44943a1fab08ffb89505fbeb7"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/fire_dragon_cave_biomes.json"
+hash = "0366d55cbee86bf899cd68bee919b8b07f0925a44943a1fab08ffb89505fbeb7"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/fire_dragon_skeleton_biomes.json"
+hash = "119e3398276786acafe198ebf3fd62d62e0e62e544ec74980c32bf0356c6f0c9"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/fire_lily_biomes.json"
+hash = "0a1b2ea4da236463e214dd7eed0a7837df420c3957ad61434d65995111a67b9a"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/forest_troll_biomes.json"
+hash = "071e4cf9db64d5771b17d2487d8229562311c584ce56a824abb478f2cc00a911"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/frost_lily_biomes.json"
+hash = "91d500462895af7576de5eb64efd00faed857504f9eefe56cfa418a28ae34001"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/gorgon_temple_biomes.json"
+hash = "0ec4ed27179c0a74651de2fe91cc17024ca05bd598b7f8043ebb794ad6d16a3a"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/graveyard_biomes.json"
+hash = "44810e5361d38ad87b5028ffaf139832bcbce16c55898de796e79dd86b99d7ab"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/hippocampus_biomes.json"
+hash = "e33237977094c9d26012e2a1883c75ff7062ca16d43f2c9a66f4ceb5d92d2fc0"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/hippogryph_biomes.json"
+hash = "8a199a14a2abf91b76855781bd37ed146491e896fd05ba714a806bc47b2c1657"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/hippogryph_black_biomes.json"
+hash = "c482e650dee2fc71d0ba8726ebea20d78b9e345865449c57d5717ed55af05b37"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/hippogryph_brown_biomes.json"
+hash = "a05e7cbe7541bff74314da9b23976b072e727387185840645e60f5eb98e989be"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/hippogryph_chestnut_biomes.json"
+hash = "88466c293acef0b7725de96c7d21747948769d2e6b33e952d4c204472c898ecd"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/hippogryph_creamy_biomes.json"
+hash = "dd16c76d368fd696927c4d5b5cee80f682c0e7fe057af1a93e6cc9059b5abaab"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/hippogryph_dark_brown_biomes.json"
+hash = "a77dad8b397928fb3b1d9b249b586b8103f866790d215b9bed549add0fa6f3db"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/hippogryph_gray_biomes.json"
+hash = "dbb0b4d04fe34c05a26f26df87d21967a4f6090670cfd6194e6de9badf254a1b"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/hippogryph_white_biomes.json"
+hash = "172c79ed677b97663434c8bd90311802556489bcb8afb5fe246f5c8cac840ea4"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/hydra_cave_biomes.json"
+hash = "ae56c23cf566a2fd020dfa6dd2acbbc4ca7770ee98223fd293b0bd0290fd816a"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/ice_dragon_biomes.json"
+hash = "31c08e6b056b55ed9afc91ab57f11c8e0806f9d5859886445de0acf5fd35035b"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/ice_dragon_cave_biomes.json"
+hash = "31c08e6b056b55ed9afc91ab57f11c8e0806f9d5859886445de0acf5fd35035b"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/ice_dragon_skeleton_biomes.json"
+hash = "91d500462895af7576de5eb64efd00faed857504f9eefe56cfa418a28ae34001"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/jungle_myrmex_biomes.json"
+hash = "8c44f2cf4903712ff88743373cd6893b31226af031f9822ec63ae337abdbb4b0"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/lightning_dragon_biomes.json"
+hash = "65ba1662b1a2c9b6f97c6a0f108ee1d1d0e928226d7fc1a05634e0a55329bbbf"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/lightning_dragon_cave_biomes.json"
+hash = "65ba1662b1a2c9b6f97c6a0f108ee1d1d0e928226d7fc1a05634e0a55329bbbf"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/lightning_dragon_skeleton_biomes.json"
+hash = "d01094612d9d8a48e99809522ff7e009bc1ec7e03a57e0f5f8c9cd51ef44b0bb"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/lightning_lily_biomes.json"
+hash = "d01094612d9d8a48e99809522ff7e009bc1ec7e03a57e0f5f8c9cd51ef44b0bb"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/mausoleum_biomes.json"
+hash = "183480a63bca5a487b31b28b0ec742fb21f3115a6a1de2f38f0f6daf81d46e3e"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/mountain_troll_biomes.json"
+hash = "a05e7cbe7541bff74314da9b23976b072e727387185840645e60f5eb98e989be"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/ore_gen_biomes.json"
+hash = "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/pixie_village_biomes.json"
+hash = "f363deb6b29d728bacaaf301fa456a393f8ce0498bde963884368956eb42ffdb"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/sapphire_gen_biomes.json"
+hash = "91d500462895af7576de5eb64efd00faed857504f9eefe56cfa418a28ae34001"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/sea_serpent_biomes.json"
+hash = "e33237977094c9d26012e2a1883c75ff7062ca16d43f2c9a66f4ceb5d92d2fc0"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/siren_biomes.json"
+hash = "e33237977094c9d26012e2a1883c75ff7062ca16d43f2c9a66f4ceb5d92d2fc0"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/snowy_troll_biomes.json"
+hash = "7b0d7d7459b06d0f5a01e0d3cb803d534f9b654ad3b4d9e336f0f50fbe06f4d7"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/stymphalian_bird_biomes.json"
+hash = "ae56c23cf566a2fd020dfa6dd2acbbc4ca7770ee98223fd293b0bd0290fd816a"
+preserve = true
+
+[[files]]
+file = "config/iceandfire/wandering_cyclops_biomes.json"
+hash = "46fb4b80eb9d9667223509ea17aa4b5aa65851f3cb09c09886d6b9dde1a63601"
+preserve = true
+
+[[files]]
+file = "config/immediatelyfast.json"
+hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
+preserve = true
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.json"
+hash = "ca413dea02cce69c69dccdc525fb0ec013236876eff2d142772c68db3d772d3a"
+preserve = true
+
+[[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "a44027e5b5bf7106a7657a84978cbdb46b0d55ac9db0cf77636d4670c4ebfdc3"
+preserve = true
+
+[[files]]
+file = "config/inventoryprofilesnext/villager-trading-config.json"
+hash = "d8159a94fc4562651a5c47dc83e46a7fd71dd70e143fca53d7b288393a87b4ef"
+preserve = true
+
+[[files]]
+file = "config/irons_spellbooks-client.toml"
+hash = "a6f6212b23b1e40aeade2dfea0ead6dc0d88a427a4f8e12f650dd2aeb5628001"
+preserve = true
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/global_config.json"
+hash = "7a8fd5e37e183cccd59a72a4af0b9e1fe1b4d930cd034b2f11da7307a8741580"
+preserve = true
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
+hash = "8819d9bd411c6bb0821f9e38b457ec6f53df14897bc4fda15a4c4e603a18aefe"
+preserve = true
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b"
+preserve = true
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3"
+preserve = true
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "8a9c0403b385ca106d0c0b541ea2f2128bf39e3f9b05b342b176ca11834857a4"
+preserve = true
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "7c73bdcc108b0535b8dc9ca2a112d19b2e9f1a50baaf084f88baf1d816a89671"
+preserve = true
+
+[[files]]
+file = "config/jade/sort-order.json"
+hash = "81c7e12a2e040bfe17b2cbeabb4b74f53ae9d17449599186f1a12a6e3c0ecc96"
+preserve = true
+
+[[files]]
+file = "config/jamlib/known_suspicious_jars.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+preserve = true
+
+[[files]]
+file = "config/jei/blacklist.json"
+hash = "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-mod-id-format.ini"
+hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+preserve = true
+
+[[files]]
+file = "config/jei/client/ingredient-list-mod-sort-order.ini"
+hash = "c730dac74f3331b34a0f9fce54a00ca69fd95cb83e8f3c27f2c77ba60d5803c0"
+preserve = true
+
+[[files]]
+file = "config/jei/client/ingredient-list-type-sort-order.ini"
+hash = "359bee5c7a36ba751976b3f8e47d2a3fdf9b3a8fd40d0efdb6fe94e1a007b995"
+preserve = true
+
+[[files]]
+file = "config/jei/client/recipe-category-sort-order.ini"
+hash = "7d17fbb73f9247c678a2093ad8ceee4cfb5978098fa498913f4fb7c1cf660b1e"
+preserve = true
+
+[[files]]
+file = "config/leavemybarsalone-client.toml"
+hash = "2993a01aef4fe189edaa9b616da006daabcf1d635e4b793476afcdda31b25192"
+preserve = true
+
+[[files]]
+file = "config/legendarytooltips-common.toml"
+hash = "c51c5a927c1f59d9373c038aea225dc618647ac076a9142d25111c86feaab64e"
+preserve = true
+
+[[files]]
+file = "config/lootbeams-client.toml"
+hash = "5a0a5c46b76c232b6f97993166ab84c020ee30e67176a7a1a455e30e420cba79"
+preserve = true
+
+[[files]]
+file = "config/lootr-client.toml"
+hash = "4e37c085446f2a5be3a3cc4765ffc9657e71473245574c3e398c64fef07615a0"
+preserve = true
+
+[[files]]
+file = "config/lootr-common.toml"
+hash = "8608b427ee774c20c04cdcd9044269bacd87d74c28497ca6c784a25286d4200f"
+preserve = true
+
+[[files]]
+file = "config/mezz_config/client/default/settings.ini"
+hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
+preserve = true
+
+[[files]]
+file = "config/midnightlib.json"
+hash = "9bcdd9f5ae6c9fecc3a0dfee7507bf17c56702f14e40db9cdde90148f1d3b387"
+preserve = true
+
+[[files]]
+file = "config/modernfix-common.toml"
+hash = "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
+preserve = true
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "388368aaad0482a6b7632190e4e5df6d23531efabf80ddcb112a4470c2bcdfa7"
+preserve = true
+
+[[files]]
+file = "config/moonlight-client.toml"
+hash = "47297d47ca3fa4525d1adbc7234b9b0dc2ee490b87216fe6002e34ff69acac08"
+preserve = true
+
+[[files]]
+file = "config/moonlight-common.toml"
+hash = "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf"
+preserve = true
+
+[[files]]
+file = "config/mowziesmobs-client.toml"
+hash = "b2ed15f55eb1b57f7e1b4a81b99edd02d98d9000d319d72d73caae13e5fc4cc4"
+preserve = true
+
+[[files]]
+file = "config/mowziesmobs-common.toml"
+hash = "e1add6dce3cbd2d1b49536ccc3309e00a09455bd12d85a9dd6717529cdbdfcc7"
+preserve = true
+
+[[files]]
+file = "config/naturalist.json"
+hash = "022aeb6c92073255d6ad01f0f47eecf574bcb19aa9bc9d8d11eeae1479079226"
+preserve = true
+
+[[files]]
+file = "config/naturescompass-client.toml"
+hash = "4215398614d28a24d2fe39593bf25981dd67ae46f85bc710ee07ba2d37c74c0b"
+preserve = true
+
+[[files]]
+file = "config/naturescompass-common.toml"
+hash = "538aae74ea0b2f15762899e6ee36bb9df856c2a60ca6266b74d0b2008394fc2b"
+preserve = true
+
+[[files]]
+file = "config/notenoughanimations.json"
+hash = "3ebcf586f07f363e3ee481a68874df59e55496e2c1fd82a14bd6bc20d5c2a74e"
+preserve = true
+
+[[files]]
+file = "config/oculus.properties"
+hash = "fca02970a494f95ec26b3fabea5fc406a3dc38198292c6fbbae803055516d1bd"
+preserve = true
+
+[[files]]
+file = "config/particular-common.toml"
+hash = "b06cb090bd01765f146a09c5440e5eaaaa827a5768cb8585e327bf80b115c988"
+preserve = true
+
+[[files]]
+file = "config/patchouli-client.toml"
+hash = "d289f4c7540e3e24bcf6bbf3f5a2aaaf87ccf58027d2213e40497fc627422068"
+preserve = true
+
+[[files]]
+file = "config/polymorph-integrations.toml"
+hash = "43a7425a314be7d78c2e31d44ab8f46c5ee824ab10906ab8909923d23646b6ad"
+preserve = true
+
+[[files]]
+file = "config/presencefootsteps/userconfig.json"
+hash = "6cffea1c20852a079342429a0f223fcc45993a51596c4736e0fe1910c3fcba52"
+preserve = true
+
+[[files]]
+file = "config/puffish_skills/config.json"
+hash = "548156b84adda7e833d8f8d0cc5dd82dff1ba23a93011c4770ad548f1b9c82b0"
+preserve = true
+
+[[files]]
+file = "config/relics.yaml"
+hash = "4411078ac8d2107482e0f717576b1d9e1fa6c0938d11135a2541f4d8c2518278"
+preserve = true
+
+[[files]]
+file = "config/rightclickharvest.json5"
+hash = "6eb5169563472ae96184c94e9f42ff7d76fdba403ed3190ffb308e817ea0a21e"
+preserve = true
+
+[[files]]
+file = "config/ryoamiclights.toml"
+hash = "1575a22e9f1f636bb315edd3c33241c9c11fb74f2ee210b507be78975854fd2b"
+preserve = true
+
+[[files]]
+file = "config/sereneseasons/fertility.toml"
+hash = "9a2aa255273c6d96a8774f4daf90e8499f20dd183081a9eb5caf99b34064e5b5"
+preserve = true
+
+[[files]]
+file = "config/sereneseasons/seasons.toml"
+hash = "c8a88e2487a6e2ee164de9e20a881249b9e4d41cffac592c8990c68da9afb6d9"
+preserve = true
+
+[[files]]
+file = "config/sidebar_buttons.json"
+hash = "d12bcdd59a36b21e0aafaab84c9ef6749d8aeab3e28e814571625a58a5db3a87"
+preserve = true
+
+[[files]]
+file = "config/simplyswords/compatibility.toml"
+hash = "e7a5c5756ccadd5d968049a8820c83dce700d7d478a843385688d38d135a9217"
+preserve = true
+
+[[files]]
+file = "config/simplyswords/gem_powers.toml"
+hash = "4f911868905452dc01a779d424fe298c583cc31ae57b0c76157c806f70c38727"
+preserve = true
+
+[[files]]
+file = "config/simplyswords/general.toml"
+hash = "0452c273bf163f178c6b03663070a9d732a63e3fecbb28b3fd4fb45dd3c6eafa"
+preserve = true
+
+[[files]]
+file = "config/simplyswords/gui.toml"
+hash = "d34c7814baa027aa67fde721f3a437bcb6b3e9a89f0245970fd1489525ef5620"
+preserve = true
+
+[[files]]
+file = "config/simplyswords/loot.toml"
+hash = "d4a49a7f776392a6643171d6b440c0afb897b285ba88c44aa8386b2aa2c9d55a"
+preserve = true
+
+[[files]]
+file = "config/simplyswords/status_effects.toml"
+hash = "978429e6e9aa6852c38d67cc221d7d71d8502b92df3a5803ff8c3b6966c890ce"
+preserve = true
+
+[[files]]
+file = "config/simplyswords/unique_effects.toml"
+hash = "7bc78411abd8406bf6ffd41b4e93adb2b4d2922e71e6c99357b8d0ef666e6792"
+preserve = true
+
+[[files]]
+file = "config/simplyswords/weapon_attributes.toml"
+hash = "7880be9f01875cd9e99c653c5afb1c41d98a9e649657f08bd47e702895fe133b"
+preserve = true
+
+[[files]]
+file = "config/simplytooltips/config.toml"
+hash = "3e5b250f6fa5e4ffb246fd04e6dcffde1cbf4da77d424e9d88e115444427cb09"
+preserve = true
+
+[[files]]
+file = "config/smallships-client.toml"
+hash = "7386d472907bc6a21e2a707bbbc98427c091a1c116e1ef934ce01bc340448b3c"
+preserve = true
+
+[[files]]
+file = "config/solcarrot-client.toml"
+hash = "6906f6e7b3e2764c6f157baa09bf47a4e261880cd3f1990ac12d64b280ce1fc1"
+preserve = true
+
+[[files]]
+file = "config/sophisticatedbackpacks-common.toml"
+hash = "6674ec92f625296aa8accc93d71fdf1eecfc8050111c5ae7b6d9a94b4fe14506"
+preserve = true
+
+[[files]]
+file = "config/sophisticatedcore-client.toml"
+hash = "3175ac14ac1da55ba706d1f0321c0b5620cd968a381e60323b283778e7b6d9e6"
+preserve = true
+
+[[files]]
+file = "config/sophisticatedcore-common.toml"
+hash = "53251c092598776a672457502817120583da8261f920657532c11ef5300a25a7"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/allowed_sounds.properties"
+hash = "60d6f9bef92f3a46dcfc00bc3aff47b2948efab6ae28eabc66d82514e42cd8d5"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/occlusion.properties"
+hash = "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/reflectivity.properties"
+hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "068ccd6b0985f7ba643fb7ccd6e8149378b4679891a90aa2c787f8ba278330c6"
+preserve = true
+
+[[files]]
+file = "config/spark/config.json"
+hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
+preserve = true
+
+[[files]]
+file = "config/supplementaries-client.toml"
+hash = "33057c518c3901a5bfadedb064c0bcfbd6fc6fcb7519736ac11e4c9e440ae4d8"
+preserve = true
+
+[[files]]
+file = "config/supplementaries-common.toml"
+hash = "0ec0c0ef3729d1135c51135fd7275807f72e293d20edafa30646040ac17773ad"
+preserve = true
+
+[[files]]
+file = "config/towns_and_towers/structure_enable_or_disable_new.json5"
+hash = "3aaa6ac8835dbbce97928c4d0d03f9957749a7a57a3f1668597310e9227900da"
+preserve = true
+
+[[files]]
+file = "config/towns_and_towers/structure_rarity_new.json5"
+hash = "1f6cddbcb2d89fbcc774d7bdae9987ccb031ba8fe024307357076ca617b17eeb"
+preserve = true
+
+[[files]]
+file = "config/transition.json"
+hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
+preserve = true
+
+[[files]]
+file = "config/trashslot-common.toml"
+hash = "21493e0c7d7e821cdd69f2e58647eb22f39a0f5dd6045db3bb65a9250bc0cbd7"
+preserve = true
+
+[[files]]
+file = "config/travelerstitles-forge-1_20.toml"
+hash = "c339ffec047e7faa8471f9c36ab83434db0262476194da70f4691575a6a1cea5"
+preserve = true
+
+[[files]]
+file = "config/traveloptics/traveloptics-armors.toml"
+hash = "767b7cc0ba42cffe371ce6351043538b3cd245df4a21f67d91e47812115b8163"
+preserve = true
+
+[[files]]
+file = "config/traveloptics/traveloptics-client.toml"
+hash = "5f0904e4d5a13327500fafb44209ef7d3459a24d9aa1dea68ea83d8aa33fc9b0"
+preserve = true
+
+[[files]]
+file = "config/traveloptics/traveloptics-common.toml"
+hash = "ee55e44a0dc9faeaaeded25653c59c700cd5919a7a5e0d47a969bd9dbde78679"
+preserve = true
+
+[[files]]
+file = "config/traveloptics/traveloptics-dependency_items_attribute.toml"
+hash = "63b8078f989e29ef4f77e599a326dda22f862dc6b3b5de53ed86b72f62cb5011"
+preserve = true
+
+[[files]]
+file = "config/traveloptics/traveloptics-entity.toml"
+hash = "d8208fd0e8eff9ec3b15a371c6ef5ffe2e4e0dd67ac36e78ae02384db1b62167"
+preserve = true
+
+[[files]]
+file = "config/traveloptics/traveloptics-spells.toml"
+hash = "f4ffd495e57f5c4c3d631f58688109e35870762cdf8eee9ddd2c77678ecdf35b"
+preserve = true
+
+[[files]]
+file = "config/traveloptics/traveloptics-weapons.toml"
+hash = "5e1bb9192ccc59bf207dae4d6efb7f5b46a032ca59d1827243cf7e9f71781714"
+preserve = true
+
+[[files]]
+file = "config/trender.json"
+hash = "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2"
+preserve = true
+
+[[files]]
+file = "config/visuality/config.toml"
+hash = "4127fd1edf4e15159bb8365cb8816c5ae0b6108a02d34aa1d964f4e16b7e3275"
+preserve = true
+
+[[files]]
+file = "config/visuality/particle_emitters/block_ambient.json"
+hash = "0ea27289f3adbd1af8101605e84887cbe040564ef4371c2b4aa0466019ff5b3c"
+preserve = true
+
+[[files]]
+file = "config/visuality/particle_emitters/block_step.json"
+hash = "54d4448f6c45ba1ad311f6c35b55b9b800ad4ae664f075707e05cd798b6eab7b"
+preserve = true
+
+[[files]]
+file = "config/visuality/particle_emitters/entity_armor.json"
+hash = "4fea5a33cd09a91423bf58e9404ded2edd4ba3faff2d41543c5366adab92a73a"
+preserve = true
+
+[[files]]
+file = "config/visuality/particle_emitters/entity_hit.json"
+hash = "db1fe2d772c0ed136c2d1da0c315bc50ba9760032a60253be6f37ce1d7e38ead"
+preserve = true
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "4cf1d13d8827bcdce75acadb1f3ea24732fd6fa6575ec8a261a37b21c481674d"
+preserve = true
+
+[[files]]
+file = "config/weatherglass.properties"
+hash = "79b61aaf68c514aed9cd17f3eb8481a21c1721c53edfa077eb7f9b69ace3d5f1"
+preserve = true
+
+[[files]]
+file = "config/wom-client.toml"
+hash = "15fd94c0bf9fb491c4b9344064f3d5ce994a731d351ad89be89e5f1430ac35fb"
+preserve = true
+
+[[files]]
+file = "config/wom.toml"
+hash = "74947dc61dad14d5cfdc7ac3723d0c31708ec7fa2f114097bdcf68f6b4b9603f"
+preserve = true
+
+[[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+preserve = true
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+preserve = true
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+preserve = true
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/client.cfg"
+hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "94fc0e69a1754ef80c54e1f3c9193526c620b0ac646f94a4a0f560bcc58826a8"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+preserve = true
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+preserve = true
+
+[[files]]
+file = "config/xaeropatreon.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+preserve = true
+
+[[files]]
+file = "defaultconfigs/ftblibrary/ftblibrary-client.snbt"
+hash = "ab6bcad040f138406197f70cfe9a041832feaddf7e87954d9a5f4b13b6a962f9"
+preserve = true
+
+[[files]]
+file = "defaultconfigs/ftbquests/client-config.snbt"
+hash = "4ce84f0da35036f810959086ea1043062993bf34ae704fc9cd4f1a67810090a6"
+preserve = true
+
+[[files]]
+file = "defaultconfigs/ftbultimine/ftbultimine-client.snbt"
+hash = "0af4a5c9c743c56273b8594f9bf1f57a4adab850c4ac1356b615750b8bb649c6"
+preserve = true
+
+[[files]]
+file = "defaultconfigs/ftbultimine/ftbultimine-server.snbt"
+hash = "c734f5fc3c0f32f06e1afcf08f65304a7bc9544532489e9ae30f6c0235ac682d"
+preserve = true
+
+[[files]]
+file = "mods/ai-improvements.pw.toml"
+hash = "b3e92eafc2560c8d2387482aa7453e3999771827706af8d2a3254ceaeec7b442"
+metafile = true
+
+[[files]]
+file = "mods/alexs-caves.pw.toml"
+hash = "b733661f98412fbd7ca5ffc7169fdde2db6bc9ef42ed9bff4a78456c5010f36e"
+metafile = true
+
+[[files]]
+file = "mods/alshanexs-familiars.pw.toml"
+hash = "9e86803260c48a435885125074374b462520c29b59aed97388a2b8643614f1be"
+metafile = true
+
+[[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "73f77caec1ae50222c56b79771a52c6742a6eab84d29f4c8b3deb8e8a9fb4ff4"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "1c84ae8f35925133f7a8704367be519afc40f5afedae1f4f323a40506081248d"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "e87d1cbceebcf9c9ff76cfae3d1290de893b2b1b70f2d8249f59f6dc3fc770fc"
+metafile = true
+
+[[files]]
+file = "mods/ars-additions.pw.toml"
+hash = "a0b6e8e737b326ee35f7a36cb338046260b0292fe26f10e9790e16f70b1a7311"
+metafile = true
+
+[[files]]
+file = "mods/ars-elemental.pw.toml"
+hash = "75f86a754e146de4246da9efa839bab8a0becd9d637567bafd2d02ca813a7f48"
+metafile = true
+
+[[files]]
+file = "mods/ars-instrumentum.pw.toml"
+hash = "a21b070c85af000dd4385876cfda648205de70079f7c9bd8bd2b66e4b4b1d83c"
+metafile = true
+
+[[files]]
+file = "mods/ars-n-spells.pw.toml"
+hash = "2e68ed20c28610abc68248f257d450d301b5014bc9284e977dd9a558b6cbc03c"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveau.pw.toml"
+hash = "36aa729cedefadd6fc16a17184c4542425aa5a24a048abbe938a17a02344ec2d"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "68c7290e66a4ffa0d03c4731c089d22b86dd20ca484626f32071d77dcc71237b"
+metafile = true
+
+[[files]]
+file = "mods/attributes.pw.toml"
+hash = "6b7f992f6794c8154b41fc1a335618f116e445d1fc1009eff73694b82c1400a9"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "cc17fd6e85be435f0141ff78ce81233e0645414f6ec5bc1db112a26a79204822"
+metafile = true
+
+[[files]]
+file = "mods/better-advancements.pw.toml"
+hash = "0298bf482c6c5266e34593aef35fb657f75a2ad12940ba03ffa5a85017717cc6"
+metafile = true
+
+[[files]]
+file = "mods/better-third-person.pw.toml"
+hash = "8460d027959178642070be43e9d3f498ebbf4c5c7ed532f4aa56eaa46c5befc9"
+metafile = true
+
+[[files]]
+file = "mods/betterweatherbios79.pw.toml"
+hash = "1a562fbebab08e2b1514734c24203efa314debe3e950158a48639ffd13728a76"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "c3d89ebedf9a54624a19378da81016ad04f3aab78c66f9f33643845a8995c1e3"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "ab82abe5d381f32b4c6421dfb33a29c3543862ab5725631d1c1ddbb62028333e"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "3694c5c81c7de428d4f1c8af0cf6dea5e10a265a9524e07119b689fd829763f9"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "3df711d2d786fc2d975170406c4bebe94f9fdf942e33154f8ee9fc7be1b8bbe0"
+metafile = true
+
+[[files]]
+file = "mods/cinematic-interactions.pw.toml"
+hash = "5a49508ebe337d4c9a2e96c9bee9367a9890e21cfa5845895691a34368ea7d2d"
+metafile = true
+
+[[files]]
+file = "mods/citadel.pw.toml"
+hash = "7c4fef99d282068db96db613b23334d5ec6e5d51585e7c00a1cc5ee9e8687186"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "78aa3bba885254521ed2ff4a1feb7ac5e36f7fced9385a96a54c8f18d37d6220"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "e3173aaa4e9078ad7ace2b9ef43ce15ce9919c0b566d8830cea87264f92b3a6a"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "f932d209e2f6a4022287f7466b47a422d193f061bb8f945889dfeadaa0ec7a53"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "1e56f528d8e21b0cf9c52c3d6deea2a4eafa408170b39a070195dbf66617f373"
+metafile = true
+
+[[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "26fbb7d509cbad0d533bfa622714e64db3db298cd123fd68ff4ccf0f3b40345e"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "d62480bc696affd0a714d4cd74b5dc64a072b9d67d505b52df87ebcdf9650a79"
+metafile = true
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
+hash = "fbd9aa57290eab3802b187f1baa9939dee9db2676653d923e31061b8deef0645"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "6117f12e854e6907e62f5ea63d338b4e0deeca0f75ccfaa838202b86d709bd6b"
+metafile = true
+
+[[files]]
+file = "mods/cristel-lib.pw.toml"
+hash = "fe9f67ccf7e7c715403f2ed0d745297d2edea35338cd1104c96f3d37d2270997"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "acae62cd167053648dceb8bd25aae16c712a5376981df3f0f8d847a52410e098"
+metafile = true
+
+[[files]]
+file = "mods/dragons-of-berk.pw.toml"
+hash = "c958cfa6e17318bd0bd0b526aca9b020b83ad4af46ba2c38cca247a94610155d"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "af6651018db4c7e8adc978b42aaa8411467b02c9e102535997080fe9ae60ef3f"
+metafile = true
+
+[[files]]
+file = "mods/embeddium.pw.toml"
+hash = "f6b76a27f6b4f2d072733ed75fcdc90cb297073cda4c27308aba85be3b0a0f0b"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "c086b3adfb8f04a52940b8c13268b33efa6768daddbb104dc6a1adc2eef26c09"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "9a1e27e1442ee60a400c6062ad0f72143b6f079eb212f0aa131e4aca9bf8797f"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-skill-tree.pw.toml"
+hash = "d131d23eb2e9f59d26d877fd885f2025317dccf4af9f9f1a8010bece434e1d59"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-x-irons-spells-enhanced-animation.pw.toml"
+hash = "fdb34ad08d1355974ddd9563e5a46e858c38711f1ae2dfe5865b985973e3e051"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight.pw.toml"
+hash = "f53accbb14235df8eaa4c53ac3a4821df93ed9304c996040a2e714921fee00b7"
+metafile = true
+
+[[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "71350a0333050c005f4b2b0c1f0fce5b5e158036ead9e9b4fb1f7430dd31c7cd"
+metafile = true
+
+[[files]]
+file = "mods/fallingleavesforge.pw.toml"
+hash = "7005d70866da8483b06872f17a307d18e5d21fc8eb084a85a25a56f9ef85cd3e"
+metafile = true
+
+[[files]]
+file = "mods/familiarslib.pw.toml"
+hash = "3663b53414cae91a56d144f3f465e8c45d0fc62f6b269761e64d391e1e34b434"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "9d8fb0fd4fd52f6d36bde2507190811927d022186d80ee560c919f974005a4da"
+metafile = true
+
+[[files]]
+file = "mods/farmers-respite.pw.toml"
+hash = "3d85de10a98293fd8a900845ffbd9f3b38099f702c2bf779705694656d5695d6"
+metafile = true
+
+[[files]]
+file = "mods/fastfurnace.pw.toml"
+hash = "f6f8233ae43c53f1ac244b937551e2e547c245467f1fc7c7ae59f51bd5792cd3"
+metafile = true
+
+[[files]]
+file = "mods/fastworkbench.pw.toml"
+hash = "6ea99b11ff37bed2cc5879c5da851519a95515337a2abbc6bc535c21075efc9d"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "31301efd944cf55cacade1897fbe2a7098def7eef863d7d372e6cd745fcfb927"
+metafile = true
+
+[[files]]
+file = "mods/findme.pw.toml"
+hash = "9322626b6a165cf2e28fcb0b5a2a41be652820552896eb9bb53c7b7f074fb7a7"
+metafile = true
+
+[[files]]
+file = "mods/forbidden-arcanus.pw.toml"
+hash = "427b4a9cd0ffd898b4f75d0238b9cb376c8878d896d5642b1ee25cfbe3900733"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "efa75ee4aae90dea11316b6e61aecaf9433eeb3d0821f78b4eca41acbbd73e8f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "7b2cc450f553b82439ae9422b8c2b4406dae1af3c48f7ce791a3576acff1d122"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "efda76423b21f9bfab4ad8d0411f0b06a199ab7e3e12ca16dc0586c1828b8f07"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ultimine-forge.pw.toml"
+hash = "95b3a27eadc2854462de996ddce5ff2468771e13ac97c46ed96d41a6edaa056e"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "92abd0b3e12e5ad380261e33c2f7e8ce66e89327b0aaa3c463c1a977dc732e5a"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "adbcf070454e60a7eaaff4af0b8f912e23d2d0c73e61152619f04a9c56fd13ca"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "c46659c3e873e0ca121f5215991ae8bc989132a3fea0c2da9eed0f22a947b2b9"
+metafile = true
+
+[[files]]
+file = "mods/gtbcs-spelllib.pw.toml"
+hash = "de3ffd723ef05d635c7ad2e8560e17a0d9bbd8ff7249600594f24fad7989a416"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "e4834a24376383fccf00c051a67ba679c800d9316204a4352a67ebeaf9c07add"
+metafile = true
+
+[[files]]
+file = "mods/hexerei.pw.toml"
+hash = "c9be89dd61a177545491a908b58b122b9cbb56e44261b0bf91d327a9bf119300"
+metafile = true
+
+[[files]]
+file = "mods/ice-and-fire-dragons.pw.toml"
+hash = "d6691f5715dbd0e11f3628b6874636345cef9fce888c1c31444e0b4c56c4aa53"
+metafile = true
+
+[[files]]
+file = "mods/ice-and-fire-spellbooks.pw.toml"
+hash = "dd681691c8298d8bbd120642ce315b86853f668c06fec6c6ea8c003b75836611"
+metafile = true
+
+[[files]]
+file = "mods/iceberg.pw.toml"
+hash = "6fc3d29cac65abcfd39c571749a29e9fa9753f11c061e6c16186b04480b4bc4e"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "cc4e2b4a45fb78b7969f865b6ab41a08136aa21a7d5db7452b91730617467033"
+metafile = true
+
+[[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "b7c31844001dd7d8984e6bc0e3140d23bedf2f2ee1a8ba19edf4727926d06580"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "f49b96751ecfaae49fe3b259607042761353c0bfc83f2a0327b06ed0e1e3a68d"
+metafile = true
+
+[[files]]
+file = "mods/irons-spells-n-spellbooks-dynamic-skill-trees.pw.toml"
+hash = "bc8f03ee154b3bafb4ee514a2f6fcdfb04774afbe12683bf21103bd538bc6d6e"
+metafile = true
+
+[[files]]
+file = "mods/irons-spells-n-spellbooks.pw.toml"
+hash = "d817a46f001fae6ee55a9e4141fdf847caa9416ab6612e2f2598c38923fde690"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "4ba2a8147ebcae96d8d7e896f0ee22367e6e80466c44cbb34e37326ef8b616e7"
+metafile = true
+
+[[files]]
+file = "mods/jamlib.pw.toml"
+hash = "dee814c24ff1a463d1e57c8c13fa9b8fc8d22a96c19f51191c3330e188fbbf7e"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "e578876e8cfb7411fb68edc09e43d9c980a3bfa55f56d1db22e751a6e7dc6aec"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "9d46c51c48c117d889cdcff710d749fc7f5b1a5fddfa5fccb7ab87ef25d40a7d"
+metafile = true
+
+[[files]]
+file = "mods/l_enders-cataclysm.pw.toml"
+hash = "9b883e7b12f0cdf8b8f48225f11a94e019a7e0225318b3fc12939c24e316fc3a"
+metafile = true
+
+[[files]]
+file = "mods/leave-my-bars-alone.pw.toml"
+hash = "bac7e918d5517b7814260d24e9cc39f03bda47186ad70ba35901fd35f4d5ff2e"
+metafile = true
+
+[[files]]
+file = "mods/legendary-tooltips.pw.toml"
+hash = "7d18c4a812522e9fde34237380b13b50bf666bfc788db881328c02d57c87b2bd"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "0f7679f0a2b209023478050e56458893f100bec7763edb088b22107a2a878cfc"
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "f5c7adafec661c81fa04498258d4060f0e59d361a0bbe406d3e3011267f314ad"
+metafile = true
+
+[[files]]
+file = "mods/loot-beams.pw.toml"
+hash = "2591b640a80eb4cfbcadfa20ac748d3f683844ab66b69f4744d645c3a3ed9f8a"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "fd3a9612f9c45fd7115cc5e973cd5f0182a05c89eaa6ac839589a62be657d104"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "e0fe7f81d1d9e2897f3b9af813f5866a9f9cef5c26efecb68ed26cf4626fe18a"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "5486f341247f8ac936b84ae29c3638921df2a79bc8f2be9373b198acd5efacde"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "b7c886718884a01e05cb127dce12cf4e0884bdcd213690bfb578587c17e8673f"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "3892d8062edc97b72dd160971bc5bc297da27ac960c800ed6c275c6e3aaab15e"
+metafile = true
+
+[[files]]
+file = "mods/mowzies-mobs.pw.toml"
+hash = "a0cc54ca7d7aa70ab86fccbbf0f59e7d795123f2c797198dbf6779b0ddd3cfef"
+metafile = true
+
+[[files]]
+file = "mods/naturalist.pw.toml"
+hash = "38a46e91ffad9475d7747d86540f99ff709c154731a27e8cc842fbbd63384aec"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "fd8c1c96be63ec19be987390a8bb876110f8bc9d317d890a5cfc409ece120ea3"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "37d8959d121e2670bf946550faddb5613fc6bf2048fd2d1b9e04f1b527517ae2"
+metafile = true
+
+[[files]]
+file = "mods/obsidianui.pw.toml"
+hash = "cd54a72d5b19f7df6899e95d2ddc23d6170190b96d1991f25b3f45ed222d03ba"
+metafile = true
+
+[[files]]
+file = "mods/oculus.pw.toml"
+hash = "de7d47d10c6b5ad8dfc7cff5166f5784b32599a63c4a64e1b154826561270824"
+metafile = true
+
+[[files]]
+file = "mods/pandalib.pw.toml"
+hash = "96c89af05d2107c2fc77553ce1eb52c114ee944012bc883dec8bc24e4c7bd7eb"
+metafile = true
+
+[[files]]
+file = "mods/pandas-falling-trees.pw.toml"
+hash = "a70220f87e1412041dbcc6d2ce0db81fba975bbca6d39e2a30d051a09fd335ed"
+metafile = true
+
+[[files]]
+file = "mods/particular-reforged.pw.toml"
+hash = "d68a0e21955d8085a533f6dd3d082d5d5e68a73797ca11c87621765cef16323e"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "c31f4f3b8dc8083258f124201d85faaab509315048d92194c7bbddbc284452a6"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "32ca08c0a9782345cbea7017b4e6d735637f2febb11ee3d35d52b8d2e671293c"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "64c77285cd1e4baa2c734b27e5290f9c115a609442ebbd78aa8cce0bc68dc81a"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "d14c971eb8eb231f5aea3de8a4bd9bdcd452427f5a4149a0bd31a144abb2ab81"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps-forge.pw.toml"
+hash = "fc6fbe4edaef15637092d30600743dec1bc9bf6055f71a5ff026df108fa2b532"
+metafile = true
+
+[[files]]
+file = "mods/prism-lib.pw.toml"
+hash = "31f3fd9c2e94ecbbcf562f205814100145910983e30016aad7793c752832c610"
+metafile = true
+
+[[files]]
+file = "mods/pufferfishs-unofficial-additions.pw.toml"
+hash = "dad36ce3761fc81ba7dd0de15d674fd3d2e319ac355acfa8d79de067ce3ad4d5"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "4d6e53b4c69d7bcd91b4ee73b9edb831866fc79966d05c9884f28542ab1b59d3"
+metafile = true
+
+[[files]]
+file = "mods/relics-mod.pw.toml"
+hash = "01cca9a3f8b60ae5d20267353673e1fc1da6e52dc7e5471ac3404b79bdbbc998"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "3f9ebeb3258aae1db7ae63f8bd17a0023d7ca82d0008e4bb065f784be770b612"
+metafile = true
+
+[[files]]
+file = "mods/rightclickharvest.pw.toml"
+hash = "e101d55555e18e92deab93d861a0e647bfd7625496e1f18c24ac00d821bbf4a6"
+metafile = true
+
+[[files]]
+file = "mods/ryoamiclights.pw.toml"
+hash = "c656c57a7a5c4116778fbe1432717d2d03d00382aac35ef368f842cdef4fc092"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "2cb8dd9a3944a6430b49916a4fe1b6cf0bd7efd907054f8e679a02717149404f"
+metafile = true
+
+[[files]]
+file = "mods/serene-seasons.pw.toml"
+hash = "0c41a171e535eeab09672ffe05724bcc47081ab05b260bbc3882c43ee3446186"
+metafile = true
+
+[[files]]
+file = "mods/shatterbyte-lib.pw.toml"
+hash = "a19f77bde236539e9dea306508bb6014a6eec0ce83ea809294bd375d196caa24"
+metafile = true
+
+[[files]]
+file = "mods/simply-swords.pw.toml"
+hash = "bb25a0bab083c1aceea9b39311a15fa1c7536c22d9134904b292b83346449df5"
+metafile = true
+
+[[files]]
+file = "mods/simply-tooltips.pw.toml"
+hash = "dfb90b7c0d461567cde9ae094cc6b0998ca38d4e221bc58138b3a6ea98cdda9d"
+metafile = true
+
+[[files]]
+file = "mods/skills.pw.toml"
+hash = "f81cabba8e2992d13c4b403a59be2e7d66f8cc0837415c19f1d8cf5e8c40732a"
+metafile = true
+
+[[files]]
+file = "mods/small-ships.pw.toml"
+hash = "d852291cda24aa994a905bde40018479df9862f9406fdb75cc60897a49c64cf1"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "083c82131c5d1fb03b86557ea966cef59e5639eeacfd7e0725deb4ed9db601c9"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "a32c44d4d4236ab91b2ad6184057abc1df6945679ea5ed93b2bd28b80b74b4c9"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "6e9ed6f6746a95b05a899521662fca7ed48fd4effc52124c4db349a9d2966e8b"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "cc22b312a587159a485fd2a55193ccc058ac90e3990a996c7633c9cff238ce98"
+metafile = true
+
+[[files]]
+file = "mods/spice-of-life-carrot-edition.pw.toml"
+hash = "08faa8239705d280e41d353888bf717906fe71b1d5b9278bac9f5cd87b07efb3"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "1e93647cdb4f87b885157c9d061e56e5f156807fff27066c72dce99da487b2ac"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "ce7d8d47154f29145073ff006fbb52247981e4fe2e475a10f1a779714eb6fab1"
+metafile = true
+
+[[files]]
+file = "mods/to-tweaks-irons-spells.pw.toml"
+hash = "373eee111d1d5cff692e77fe88ea5371d6cd848cf6dc1c3e846baac1f7ac4340"
+metafile = true
+
+[[files]]
+file = "mods/towns-and-towers.pw.toml"
+hash = "53dda3fda3086c6a827574cbaeb9cd32532222cfd114d1a1af46f13b8b8d0adb"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "310605ccc700e5bdc05c2470da918dc3f7babc23eacfa81937367e461efa2a09"
+metafile = true
+
+[[files]]
+file = "mods/travelers-titles.pw.toml"
+hash = "d411250dc2eeea0990f47f682e5ab302702373c1a3d829c3d4eeafa26d44dd18"
+metafile = true
+
+[[files]]
+file = "mods/valhelsia-core.pw.toml"
+hash = "c84eb5cb6209593829ac1d1e139a5d95f2fdbd15b97bc2ec7b3ba9a20e76c33c"
+metafile = true
+
+[[files]]
+file = "mods/visuality-forge.pw.toml"
+hash = "49383a4e1efff3840b5715e922a2c583042b9cec99412a0ff79cf62c5b7ff402"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "8d093c2c749c8f8e3d91b46d44e92d76fadf159686da50e5c874493b20a6c653"
+metafile = true
+
+[[files]]
+file = "mods/weapons-of-miracles.pw.toml"
+hash = "8e9a0ff1308c077e0546153c0480636f65723b78204d3df3e24e2cf9fea3920d"
+metafile = true
+
+[[files]]
+file = "mods/weather-glass.pw.toml"
+hash = "c6fde4180c79326c80db135b231d9cfa6e1bdfc22f326886926bd0921b59ee83"
+metafile = true
+
+[[files]]
+file = "mods/when-dungeons-arise.pw.toml"
+hash = "164f0202a580edd16b86947238773c4e00fd0f5bec54ef08d9a87da587788575"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "4e273a74c5af0b44f636c47ce76cd8aae97275e2ebf72c10fb2b86d82e957d9d"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "3b2136efdfa8a0dfe849b795b72a6196b293933a1475a5bfd0fbbb419307a5e4"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "0c20f38569376bd630ee1545d0b39f846c0ecf27a1129a65b94e70a2ebe3c42e"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-dungeons.pw.toml"
+hash = "598bfa8665c0c0e124830e662643f27b509979698ee87b8ddb057dc42063aa87"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-mineshafts.pw.toml"
+hash = "9b41164be15440780dc659ac010264e192778566c8dc11be7409e679e9c98eda"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-strongholds.pw.toml"
+hash = "7ab52e946e969cb5df625741336fef45baff6059ca0ca8d280e67a6992d4a68a"
+metafile = true
+
+[[files]]
+file = "mods/yungs-bridges.pw.toml"
+hash = "604f75e804deddb9efe348419b0c3e2126cece5054290aac3004a9cc733d4386"
+metafile = true
+
+[[files]]
+file = "resourcepacks/BrumaLocal/assets/dragonsofberk/animations/dragons/flightmare.animation.json"
+hash = "05193e13ca99070a1a8c2e22996328f62d8295c6cc693c12cff71693bd737ce4"
+
+[[files]]
+file = "resourcepacks/BrumaLocal/assets/iceandfire/lang/es_mx.json"
+hash = "2d7c8654d993452368e97104c6ff24bdf5565847174329007551e891ee84441b"
+
+[[files]]
+file = "resourcepacks/BrumaLocal/assets/mowziesmobs/models/block/black_pink_grottol.json"
+hash = "fd59d97dd33bfead186739a0b8b4f4cd21d55e654ef7618fbbc5378d4bb1659d"
+
+[[files]]
+file = "resourcepacks/BrumaLocal/assets/mowziesmobs/models/block/diamond_grottol.json"
+hash = "c585bcf990dba52cd1d88dca256575278f12775461d6a8148aa775ee58bc3dda"
+
+[[files]]
+file = "resourcepacks/BrumaLocal/assets/supplementaries/shaders/core/spherify.vsh"
+hash = "5cfbab28fbaeb1e1108527b7be91e9df4f4ee091357541d97bf049040040ea48"
+
+[[files]]
+file = "resourcepacks/BrumaLocal/pack.mcmeta"
+hash = "9b6609a62df2c04b2d0f95edf0c0c7bc919055d0074a5380733c986001779d82"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/bruma/dynamiclights/item/alshanex_familiars_sound_rune.json"
+hash = "46ec568af8345d48624aa8e7a9dd12e388d39e36e8fcfa6d799327f18d7718e1"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/bruma/dynamiclights/item/ars_additions_archwood_lantern.json"
+hash = "3bfbd716aedb6924c4c1a3c985d1c4b0512929838b9510e98bae7a7a15b103be"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/bruma/dynamiclights/item/ars_nouveau_source_gem.json"
+hash = "c6ace2e26f37abc6e88125ace3865a0e63b704ebd5311ef493e9a4061f1916af"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/bruma/dynamiclights/item/ice_and_fire_spellbooks_dragon_priest_staff.json"
+hash = "2f60b6e413193fa0a9cd1c56d2227902bc3e711a11a87884918368a02982349e"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/bruma/dynamiclights/item/irons_spellbooks_arcane_essence.json"
+hash = "2b0df6a54445413973695caaf55da28f4d2c011f559a1420fe1d83764a8cb896"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/bruma/dynamiclights/item/traveloptics_aqua_rune.json"
+hash = "6f00288d171d83dfb9884f4b66f6d7e8ed6eef6d42aaa363ef2cea5d5c9b4f11"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/gyeokbuv2/textures/item/explosive_comet_bow_pulling_2.png.mcmeta"
+hash = "12c2c477ca66e7f9887bd463de55f1d48fc4c4ffd5b0ee6d7ffad8665d1c74bd"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/awakened_lichblade.json"
+hash = "9b48358e0354bc468fb1d8752f67a2e4064bc659e30b3591c8477ad50adc3e3b"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/bloodwake.json"
+hash = "47570bc932a6e0364a8c530704a573aba9b5ac28accfbdfca16470435f444292"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/brimstone_claymore.json"
+hash = "b947b6271a8d849b2eb59051e99a757cb88b170c3e1f8696f796f8287894c739"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/caelestis.json"
+hash = "d60e8017e3f3c35ec40b48cf71b192cc8ccdbd7e35595dbc645d6811760faebb"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/dawnquiver.json"
+hash = "76f056827e499d36d0b39f4e89020b1c29b395057acc03387d5afe3e701cbcc7"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/dreadwhisper.json"
+hash = "15c6f9b2d7c18f2f567e16801ee6471ae61436dec0f73a82b4c86e9f35cd839d"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/emberblade.json"
+hash = "1d7cede0eeb74248606f3821f8a0f6fc917ae35b83c1cc66a3662e590cb841ec"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/emberlash.json"
+hash = "3756014dc3280831e5a3f7e6eae9eeac690a34218f8ee27474c9674d4d7e01da"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/empowered_remnant.json"
+hash = "d7c3cc43c04b19e912611996d9c4be689136e51b24ccb828213303115dd1c321"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/gloampiercer.json"
+hash = "b901ddda82555c7bb3c65c77292195a10fe1501881432664cc48515ea56e0a0b"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/harbinger.json"
+hash = "5108631385cb741b0c0c104a42c10747fca7aa5a14a41c8018e231e20677fd27"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/hearthflame.json"
+hash = "8fbc8510822617b0ab3d749babd8342f9fe1637e8d7ff3f3409486c542544edd"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/ionbound_stormscale.json"
+hash = "91185add52b9d8a7392ecc52e97611aab09dc3be7fed69488fea0ae8e034b8fd"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/magiblade.json"
+hash = "b3fc0d40a5a391618e76e89f9f94b045b34424839061242cb87ebbe73d9da2a6"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/magiscythe.json"
+hash = "91a451daa70515eaaeeb0c3653a8fba7b30e27ff99f830dce9a9227d7a588ec6"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/magispear.json"
+hash = "487ab45fae3e19f0fb6da3b109d3d5aeedb0aa2a5e4d36b4a7c1a014847f4b08"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/mjolnir.json"
+hash = "e29046b77dd97f477c23e9b38276fbe95f407cdd3a21c950e34e6d544a4dd69a"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/molten_edge.json"
+hash = "b90f7544fe1c500cb51d9b48a85feef533bd9768854aa7225fe736413654c294"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/riftmane.json"
+hash = "b774080d05c56e9ef2e3dfef277e6ecd17f184954537cb96cee4995285b2b885"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/runefused_gem.json"
+hash = "e23ef5bc29e9e531cb4adb619a2c166c5f2ed1ae296f3d1005fc6f0a0a0c82b9"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/runic_tablet.json"
+hash = "2cf0ae582e3a35151cfe129b8f8c5f095f88bb11e63deea3cf0a222e2cf8c0d3"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/shadowmist.json"
+hash = "fb4f2f6d38ac9fa865347f24193741e082fae2cb18a7802f318e53ce0f5289f2"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/slumbering_lichblade.json"
+hash = "328fd08a5a2d83d712480e9b1cca039bd19792363c7bb155ac748dd8855cbd12"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/soulkeeper.json"
+hash = "77bf78c88989ab05224442eea8746e1a247e0c90d2966f88b0876a588538985d"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/soulpyre.json"
+hash = "f68429ebf7a913d0a573ae17659e9aa976163ce5c5042f88a5942a1842f28b0d"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/soulstealer.json"
+hash = "a531510d2965c1b9258e215b914c057dc9474745665426c953509c60c2acfbf4"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/stars_edge.json"
+hash = "31fa4edcdef25e47227949cf548ba4cad429419851efb73107a8f413ba3f0694"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/stormbringer.json"
+hash = "3c9baab25025baf38b4cdc6b5c9218d26d5ac591f057cee50ad0ff020ecd0722"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/storms_edge.json"
+hash = "878fc39c41ffe05300ef9508980728566a4851ef416d5ca9074907abb82b4f20"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/stormscale.json"
+hash = "2ab70843ee9ef296a0844222c915a72427623dd21b839e2fa51f121f4ce5dd62"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/sunfire.json"
+hash = "246c9e40ff78469a3ca039a0833e1d46818e9f6283d76653da2b5c8ed282da58"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/tempest.json"
+hash = "2bb4a9a24d4d99ead16cb1f8a4f0649f2e0b6e255d2c00bb0d205df9ff1d6ec0"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/thunderbrand.json"
+hash = "05e74babcda7f6754087b90dc585994a3cc3d44aa6284fdf9c5e9b5c7c48e200"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/waking_lichblade.json"
+hash = "d8a9ad89c76dae3aa0d8185e9a4fabb18ab636878b5741aecd03382bddfe669d"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/watcher_claymore.json"
+hash = "70c85e9fa750c3d8eff16023d93d17b35089bbc7fa145dae372356e7def00019"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/watching_warglaive.json"
+hash = "a1c2e63a524143be4cccdf38b8433bd1bbcb08be8081052774808bb50f0851c8"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/waxweaver.json"
+hash = "77aec4d9130d0aa84e7335f8b96d6bcd61cff941f3c740f30f16e6e56d98c4f0"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/whisperwind.json"
+hash = "547e20cecc857f107f7adbc22bc7bfdc80c1670d0b5d20b31c9999355d19e334"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/wickpiercer.json"
+hash = "19dc35e4c4fb45d2a77c3821c1c3c8a635d4ebd21de0c538c40897237d6d21d8"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/wraithfang.json"
+hash = "60ae4f045cedf3be8cf1b9b80ccea776f18f1372730579006dc5b41417847612"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/assets/simplyswords/dynamiclights/item/wraithmaw.json"
+hash = "cac15b3a1587ba06df8b072632392e05393fdcc9e955cebb44ad647fbf34ec95"
+
+[[files]]
+file = "resourcepacks/BrumaLuz/pack.mcmeta"
+hash = "8b45810c2c6e95878b1fd1e862a299e7c20a4df791d4df15364be0c99b7f60b9"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_claymore.json"
+hash = "ce978113b5571e0dab7988658fa87271afcf03a5174160c6cff878adeda26f6f"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_dory.json"
+hash = "4e28086e3f238b08772393ecdb14e8dd58201938f3a324162c1cf98ae4215489"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_guandao.json"
+hash = "1385f1a285e54090fd013e821c4170d6c6cb2cd79a6f4d6b39f0848139379517"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_halberd.json"
+hash = "942a028f51b6031df550a04f89a04f52ed690edef5a4810f9a06ca466ffeea2c"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_longbow.json"
+hash = "918d7b6cf035986cc9323aecb7fd7abfca3d1ff11da6449048e52dde75b3e0e4"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_longbow_pulling_1.json"
+hash = "d0a43020c1334647097244b857583e47ab747141abc34b99a7f18116ca6a8111"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_longbow_pulling_2.json"
+hash = "8711d5d63765204fe10be4b7576032eefcb5072390d38a2ef215844bda85422f"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_longbow_pulling_3.json"
+hash = "3fb3ce0e93c159d99e6c7eed1eaa417094c2b75d9c87bdc71ce5d17c3d341c3c"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_naginata.json"
+hash = "c28fd36a65e15890115e1e92e3de155e053f514b259256a8b08da0364b5bc080"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_pike.json"
+hash = "11a6547d441e9048aaf0cf1bc2ea4be287774e266545f26b29a5a3bf4c40151e"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_rapier.json"
+hash = "32d4b1e8f57ec2699e91b35b25e330d38ef93f64d33e67b4c6992922a1c6ddf8"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_sabre.json"
+hash = "04592410cfb8ce7e4e9325aab8a0db5b9513a97dd422c7a33014704f3a89a5a8"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_taijian.json"
+hash = "856ffba06d6d092a89b135b844b3e448b67ccdb6127b11ccf73e6cdb525bb8ac"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/assets/battle_arts/models/item/steel_viking_axe.json"
+hash = "9efd55b475fac4eccfd455932ecf99e5122d49ceddd44bc1576ba48c9a0b07b8"
+
+[[files]]
+file = "resourcepacks/BrumaModelosForge/pack.mcmeta"
+hash = "010c13940d4db376e215f0fabec195824808978060cb8d5cb68ad7f8ae992fce"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_arcano.json"
+hash = "6b5fb57bf4ee894cdc0a8897af05ae4e2dc0490d36ce4561c20c2f1db34ac0a9"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_eldritch.json"
+hash = "5fcb9b4a84c7849fcd84369e85a38e5b78ab2919339dde4dabba64bfc1a36a0a"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_ender.json"
+hash = "37b0d0fb7f4873d6ed115a01f7249aee36046eee69b3758832b4cd5a45ca2bb3"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_evocacion.json"
+hash = "1f56816e1d6705a367e7ff570e71bb66b64a6f80e95c3244ad0ba0fa22d13ab9"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_fuego.json"
+hash = "61fc8c9eb2ac986c7e10ac599276abe35e7f8cf4ed1bd74f5e4e404edeff2a7a"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_hielo.json"
+hash = "69132d0daffc386b5ef53ea5230bea33bf94ed964383866365016f954d7cb548"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_naturaleza.json"
+hash = "1c826e0c890bf6fcfe052a0272d363bb467565c320cad8deef89428af69b47e7"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_rayo.json"
+hash = "126c68c1357d02447c54acf9be63d932a05220d2165839fc9b9612074cd64601"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_resonancia.json"
+hash = "c72b9a276dffe9671e865daaca53648dd34c1f578a4c83afdc1af9df12c921e2"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_sagrado.json"
+hash = "955876098eda4f3e2200f4d973792ec0aa09986b3e96ce17e50e48d8f6fbf90c"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/anillo_sangre.json"
+hash = "74604dec056b988fc6adfe334a7bf554e5950b0be5da96ec8b5f6f3db2127e2d"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_arcano.json"
+hash = "995766b2f641c06557d7a6ad22f36e7b701e1803dbe07c4a3a0db85ace9c6081"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_eldritch.json"
+hash = "5349c90eb314133b8327c09b6288f79ca6f1fadd0e4598d8e52c2aec31826965"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_ender.json"
+hash = "073d305d41cb25ff2d5d2951efcfcb406330baa24d2323492489031edb54088f"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_evocacion.json"
+hash = "125b0dc6f918302e37fda828fcada096d10f6b25973d75832a1c41a858c988ac"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_fuego.json"
+hash = "2553a6c529a0670d8b4ac5dfcf8317ab84797710c422843641cfb354b9763cbb"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_hielo.json"
+hash = "d736b80f35d17a4c37501f2bcfd0c0d348a42e0ed848c2bbacb5d517d114c98f"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_naturaleza.json"
+hash = "30ee35dca41bfd4b0bc1e94ff28de305df47d918b853eab4ede63296f0b93cad"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_rayo.json"
+hash = "3d8194dc2a35d780cddc58d62d0a5785bc20af41fe7fa5b3df6e4bacfe5b96e6"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_resonancia.json"
+hash = "b2ee0929772c76d29ead4cd550b896b4bb686ac3dde9c7c80e2862e90e658c7a"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_sagrado.json"
+hash = "7585508132631dc85ce9746627e699bcb53955d98290af66e1849ce12ac8c597"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/circulo_sangre.json"
+hash = "00587dd35ab9feb8f557d999d9145da20f0ed95a3dbc5bf5c36df59ae65555de"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/columna.json"
+hash = "e4a1a1929d6b74363030389584377ea37743a9360b1eaf53424397657631151d"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/espada_luz.json"
+hash = "228cb133a5313ff83464ecef831736b42bd1fbd515f4672054cd490ef3867e17"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_arcano.json"
+hash = "e6e475ef8e3494428659bcc331ef7c880c472bf68155a07bb8d50ecd2d07cb84"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_eldritch.json"
+hash = "53ad34409af38584d3664dbc39bdbbd5ffb75ea24cd5b7ce02cf4c70c26ad19f"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_ender.json"
+hash = "5247a6926d68797a39b7e462e2f212cd748b180e7b4dbf7c78cec3db7190eeb8"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_evocacion.json"
+hash = "da4fe15464eb1d6bdbe430957140936bd22fec42de9f75ca16b32e19d331c90f"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_fuego.json"
+hash = "a940c527518395ef163d423adec884104a830e9be35b57f83cede07d27190225"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_hielo.json"
+hash = "da0499bc266120e004203b330f93145351652c1d59515100ca8309f429f94799"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_naturaleza.json"
+hash = "42ee477b91a8e047029493689a1e733dc19ad85f73830372994e0b74dc351790"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_rayo.json"
+hash = "4e9115dd49200a54bb5e346fd48e184b36e3de8c8cc849bb7aa1e3372332def9"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_resonancia.json"
+hash = "1173cc478f3b77915cfac881304485dad88d6e3479258f88dce353e959e9e358"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_sagrado.json"
+hash = "f97bb1ec19ddd97223469aa4efe26bbcf15414abeb75c73df18bb4a2ca0de1b4"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/haz_sangre.json"
+hash = "84c59d924808b6f9560ec5efae8b4503b4915abc8e33ba0bbb0597330b75d721"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/onda.json"
+hash = "8fc4229cdd2414b729f6b8602565bdfe1dcb28ac83fa5f1a2598726a1934d23e"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_arcano.json"
+hash = "690b2aee8363deee2f47104eb8b94d43ecb182089f53e1d7204465f297ef5bba"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_eldritch.json"
+hash = "fc21ce178d5a04033ca19d1ea6d531450622ca0f5fcfaf8133f713970281c1c0"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_ender.json"
+hash = "942bcf40e830d261aa0fdad17eff8a6281323f755acbaef743d25e477e823294"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_evocacion.json"
+hash = "1c136bc2cf783e11b2af7a525fa6a07d8438b3b18756a09ca4b2132d0a754a58"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_fuego.json"
+hash = "d34ae5434c598f8fa83226903b155b59cb3f70cfa508fda961b5eab840a55339"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_hielo.json"
+hash = "f194d78efb5cf4ad29c15344af923e027609c95acc9574afa030cd06147d683b"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_naturaleza.json"
+hash = "a1f64445690021936d9a703dca729997a25421cd2b7ed43644d6769001801ae5"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_rayo.json"
+hash = "53a2fea38fa7fc93abd3370e64576dbfd3269b3cff9a317f8a04b18e833458c9"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_resonancia.json"
+hash = "34861615f1df8a859a84dc3ddc6aa85e2946676c0ff1703f22c970352781ac0c"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_sagrado.json"
+hash = "97c5264e89dc17a11c159b535a64161a674d5034d602226b9c274045f5ce8f77"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/orbe_sangre.json"
+hash = "e61713d31275cea5746ff0b753181cf1be06f9d5ec27e584553de7107c597e91"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_arcano.json"
+hash = "ffa95fef2234aa5fec6c8b0310ec864d5815d3543667b0bde7f81e3927e3a398"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_eldritch.json"
+hash = "933717e70fc18c90ea72f14a4aee4581c0043263801056db6005e6d49cbaa4b6"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_ender.json"
+hash = "44d3138816b5f77e67f7caf485e38d9dea162ce1577514f89cb9de8a2c588bb7"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_evocacion.json"
+hash = "d9e57fac7a19191430ccd86c25f0f03e0206a17939151cf4fafddcf8a3fa1cca"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_fuego.json"
+hash = "ef3ca83d6bb578bd32c82c25bdff9e0f320765477a54cde6fb6c199412994843"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_hielo.json"
+hash = "51a633643a381a4f92eec9d96d2cb3362f69cf4a90ab1e8ada13aa26e1caee42"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_naturaleza.json"
+hash = "052e25c0ed0b90274a8bba61ca3a5a8f7fb0323c1ae87b898c18a0efa8ee0362"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_rayo.json"
+hash = "2870ad505caf97c5083c0717751cc1972e0230b0fc89379c516114ee5a6d4fc8"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_resonancia.json"
+hash = "88f47dbf3855a8a6eccc6aa8844efd9d20fc3271edf6151416d8d30177943bb5"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_sagrado.json"
+hash = "78b1eeeac9cf05492f487111059f00f16c44ac6f4ea23992f2fd0486f8b91835"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/tajo_sangre.json"
+hash = "6fa94f10f23b8a727199783bc3e6af96b596c913458a7481cba08f3376acf2ff"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/vacio_chorro.json"
+hash = "21be16514fd826610e498bae0f3bdf03f33cb82a1d7a4e107e45b2ce278224f7"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/vacio_disco.json"
+hash = "92b92bd7d3cdbb552f3a9faf6bf2c6222911cf97df42d420e3c136fd6b23317c"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/vacio_disco2.json"
+hash = "1fc9447444d1b1f52ed313d10ceda33bbfd00213133e10fdf90874429ba44723"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/vacio_halo.json"
+hash = "1dc77b8a6fa6111281a755ca41e39b26b353c1592236adf3e3fb7b7509f322eb"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/vacio_nucleo.json"
+hash = "9936e46a545c3cbd3bcb145e8870a3c1649675b2500079db19403ad43fe68d85"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/vacio_onda.json"
+hash = "ce4e727d5460ea2611f4ac6d8a43f67f7149700c02120c4ea81cac99cfde9da0"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/vacio_onda_b.json"
+hash = "da87fdb3d34aed1ab819f4f2e47bfb940066ac59fe736658c3e04fafbbc70e42"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/models/item/vacio_resplandor.json"
+hash = "411ea9263b9d035911427826d43460ae55f89c2ffd3f2c5e7b1be552f1bafe9e"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_arcano.png"
+hash = "0902d10fc97ac7c88b85ecbb81f199e71c74aeb57784bfe395a73c240861b9ed"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_eldritch.png"
+hash = "0d065a03b5d6674609c67f29e8a83d83a278b8572a851eb17b672a226be5e362"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_ender.png"
+hash = "0b1277e7eb5c6731677a0aa6e83cc42ae723fb27d9440245d744646318154bf0"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_evocacion.png"
+hash = "8fe65f05a833604636bbf2c1c379d71014ebcf83d807cef1e72fe656382f5bea"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_fuego.png"
+hash = "ef3eef41b3671490253d9c098067df0d9c5a562609b945c471ce81961b18e1d8"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_hielo.png"
+hash = "00600c8d01efdf20e2f1638dbf9bfe84c091be7b29ef1b953455d5fd11da5f26"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_naturaleza.png"
+hash = "3d0eb49e97e2999b1320b30781e80b26c005af38a18aeb2a1e983bff173bd41e"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_rayo.png"
+hash = "708ef170966dd077e7b10504569dd97a36c6c3002c1aea29f4515133fba3ccfe"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_resonancia.png"
+hash = "9abe100a41c0c51b8e16ee9830d4166d22d4578fc9cd77cce271113fdf1fea72"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_sagrado.png"
+hash = "d9996999553124ef65ea580c6c52391988600bab01acecc5da617254a4ab5aff"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/circulo_sangre.png"
+hash = "bdb1128a1a93675f773f30d62b7e53d9b63173388cb4f3b03fc61db211c27d14"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/columna.png"
+hash = "68d7d705f3be4d2514c48e253f16901038bdf7f61a36716bee9456886fa700d7"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/espada_luz.png"
+hash = "6a64d030cb3fa40e258c26f7c6b258f54f32549cca60767b1324b29d5de88130"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_arcano.png"
+hash = "0d6c986ae14efd34e4f19f2170a88d0edcca23322706269a3a39767a8b634a5b"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_eldritch.png"
+hash = "5555d6b86c33981d0ea64f7bb902af2e517b9630ffbe202ae702c84a0d1ed1bb"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_ender.png"
+hash = "7ff251eb5f6ebcdee6fd33727587dd452008b8514bab61389de49ee42c8b9d8a"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_evocacion.png"
+hash = "7e42b33fd2efb27054f0c273d7f23aceaaa8738e853d4ae6f3e79c258af019d6"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_fuego.png"
+hash = "de3fcb10d72e359f0181730387be6274b07ba7546eb0d074d23464db29c11baf"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_hielo.png"
+hash = "1ecac065b7431c73648bc29dcc233e35834018ad9fc29c2c7dc40e29ff44b6c0"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_naturaleza.png"
+hash = "4411fd147df49f5058206584f06429d61848d7cd476cf8a7b106d1efa0354d39"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_rayo.png"
+hash = "c04b2008fb1aebce4c2ab7bda05b4c8abf19cd07e8e08c67812f573779f384bd"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_resonancia.png"
+hash = "370a13552d97d478d46089f652bc34bf51e8524da54b3eac23fb883390741114"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_sagrado.png"
+hash = "d5070c009bceb8d8062bc5ef14ad6f829bb1fae16c694b7a588b43e2b1b11816"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/haz_sangre.png"
+hash = "1afac3af595d8f06ddbce440188168216f7779a1b660ee4560e118565a2e2352"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/onda.png"
+hash = "04fec9b6246a5a31aac2fb200bb356f13ce4c3a97484d17575d0793c7ac56e19"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_arcano.png"
+hash = "d7e118c8e8a14e04a808fe9cc7d3d3afb45e779d977b1eea03a80777b5d2421d"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_eldritch.png"
+hash = "df9b851235fc776c72d4ed15e3110a4022a7b1acc981a6d387ca1bb9d9fa02de"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_ender.png"
+hash = "d86bfb856b11548ebb21ff7640bc296f9f0e6b81535f8d53941727502504b31a"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_evocacion.png"
+hash = "65214e2c415b41a812d978677c6d1995923766a72c591fb17470dc62c755ed68"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_fuego.png"
+hash = "b0e01beca022f5086dc7bb4c8e578c3099bb06c2594e3059f9c3c0a0b98d924a"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_hielo.png"
+hash = "922c408e5f472e527d256ba4bd3275a1c4e909f0cee0495d0be247f0838937af"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_naturaleza.png"
+hash = "3fe073a76a4f18b536d2f697fdf605b3e8dd0b1dcd1603883bb8ee992554e531"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_rayo.png"
+hash = "d073319fe62f28696ef5b3bdad2ddb2e2ceea180836834c40cec2fde3e1435ed"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_resonancia.png"
+hash = "f5a7f1654ae119848d51bf124d009ad50b8cd49d91e01a3b0d8a90f394c78a00"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_sagrado.png"
+hash = "bfb129569bedfc7d69df63a545ce012dcddad417c69e1d1f53295070cab41439"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/orbe_sangre.png"
+hash = "fbd150f14b6cb18dd19401c802057018710571642519f8bdb9e331013ec5dce6"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_arcano.png"
+hash = "8150926dc350495e7896df40927439ac02679d860ad6f643481ac622eb833c6d"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_eldritch.png"
+hash = "2d12b0b621e966488e159e4f477655ecd6b644f39c8d744a9636ef0e8d8bff2a"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_ender.png"
+hash = "b0287b3b104e6c528db3216dff182ef4792cd417979a4d9c83b8b3b3b862ddb9"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_evocacion.png"
+hash = "be18cdd2808898e5b2552f6f8a79159cb022bbea6969ba0b020846d44cee7a20"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_fuego.png"
+hash = "5ce064bebc3c088df1b98092ff5ade08cde30e16ad96bcb57728303a8db8426e"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_hielo.png"
+hash = "9d15d0387bfecc897a4f4d9d6a9ca227fcf75ea1bc25122a1a085d4acdf923c0"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_naturaleza.png"
+hash = "f097d3a7c6742ac7d95a84db97a984496f531c09e45f35965a5270fecd864e18"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_rayo.png"
+hash = "b032b0946cbfb918378ac84bd4661c5f5a45a00878ae55d394a1542111ab3c67"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_resonancia.png"
+hash = "c956bfd0bf29c54156280e50f2d27ffb2e3dd0160d402560ab1192ad6b47786c"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_sagrado.png"
+hash = "268998b866ba76840acec7cc1d9827a2f71dbdc2a6365b78bed4359e40b4e9ba"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/tajo_sangre.png"
+hash = "78aef93e598996efa6bcdc122ff22d2eb7efc5f472b453ecbb67de6089dd3081"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/vacio_chorro.png"
+hash = "a2ea979a06ea52d66b92b01fe872a61eb97d57921ed25163da960d0a82aea564"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/vacio_disco.png"
+hash = "a2c6226431b6c6a1029984e27b6cacca4e9affd7ec53b9e5e104158fa6f42dae"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/vacio_disco2.png"
+hash = "2476b5c3b71efd52244025c128f3dd28dc10f5c9b98a3ef536c880869da52627"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/vacio_halo.png"
+hash = "1863a19cff37ee2f4b2fb85c51527b9a160bcf2a5fd25a57b83772ca184d2ac8"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/vacio_nucleo.png"
+hash = "aeb7363a72f6de36ea7b793de9d940000d81e0d9cdbce3becffc395a2bf5decb"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/vacio_onda.png"
+hash = "8282d119f9ae4c2a844463488876cdcca996204568c7eb5d13a3e296d69e9ae7"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/arcano/textures/item/vacio_resplandor.png"
+hash = "7319dc3b36d4cb0117eeca96606c7ad8d2ef631a04d31cf5a0686c89fbaff17f"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/models/item/guia.json"
+hash = "f76e7cd3b6f41aa7c28937ab6ada0d87a643b41e5f608797a6f3f2dfcee8b4ed"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/models/item/pukeko_cabeza.json"
+hash = "a07a517010fd46d704250e7eb528aed1c412b42b22e336f2b976341a45513c41"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/models/item/pukeko_cuerpo.json"
+hash = "3aef42dc36ae6ab2995f108c109c7e9d669780a56fa50d23bafc910f1d1b2f1a"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/models/item/pukeko_muslo_d.json"
+hash = "05449dc3df9612879cebd336b12f1b06caffcc1614a79db59a0c9fba4d0f61e2"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/models/item/pukeko_muslo_i.json"
+hash = "0eb287a95bb98077965f6fe48e4f9902c40e5ac04abe34a9f62a9abd9cf9f8a0"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/models/item/pukeko_pata_d.json"
+hash = "873431ae3251b5dc41e88cc3251d65b7ad0d41ca60a2fc8cb55b6fae51f4def0"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/models/item/pukeko_pata_i.json"
+hash = "1e01d89cff2571d1cdaaa6e024c10b56ec0807ef6c9b893928bc1ac0eb33dc11"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/models/item/pukeko_pie_d.json"
+hash = "ce848662021c6cac8f471251b0bd0746f0594f43e62462802e355464b71f29e6"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/models/item/pukeko_pie_i.json"
+hash = "25ef4e49b0e6342c27effdd45362c7771ad12c7053e51805ca21e7fdb6d42d74"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/models/item/pukeko_sombrero.json"
+hash = "0d00c327dc57ebb317bb81133b7d10e1566ecd2d6f0f4d8e57f997c0716eb22c"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/textures/item/guia.png"
+hash = "86a1fb149d379776362f97e07374157565ef91e1daf7fb04770132617397a138"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/guia/textures/item/pukeko.png"
+hash = "a804c8766db58492d479139f7ed4e38e45e0bf038d64b73245778acc02f53514"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/irons_spellbooks/textures/entity/black_hole/beam.png"
+hash = "9c3fa26ef2eec6bae60e386221fd6121632cc8e224a339365bb7da9030a6945d"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/irons_spellbooks/textures/entity/black_hole/black_hole.png"
+hash = "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/minecraft/models/item/amethyst_shard.json"
+hash = "cf4e0742d8068e1e614303d854aa7571af3fd3cefbc30edd2c1153f5c01c1e3f"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/minecraft/models/item/debug_stick.json"
+hash = "4e6fe16a357134afc8d1f8b78f35a9f90537a5d45024b8d2a5d6b166e0e694fc"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/minecraft/models/item/flint.json"
+hash = "df9b380e5d06104b14420bd35c0b4dd366a07fa8498dea1f2c64f8ddd5048cec"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/models/item/brasero.json"
+hash = "d9a8143a0afc36f71fb5e69dbf9edf1ce8e035cdc965a562ee9db6bc0b139bb7"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/models/item/escudo.json"
+hash = "1130cd0c1812ce67de8fc4108a3e4d3983a77e46d4ef8a92f065cc29143f0b37"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/models/item/guardian.json"
+hash = "ddb40f5a12cbd90178a10469b4bbbabf44dca48bfdb58c424b290a4444fedd35"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/models/item/hacha.json"
+hash = "439fb19d9974dc68b56ffd52cb494a7cdbe158c05d6b38d579fe48fb28cb76a7"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/models/item/runa.json"
+hash = "1d154cd4e655d0857c4c849a838e6162a2c93d6b81b29269a7629bae7359ce34"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/textures/item/brasa.png"
+hash = "44ed1cdb7927c50fc5fe92457ca8d8a999c3800a93a1a3214a0a150400184c2c"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/textures/item/hierro.png"
+hash = "d7bd3679d72cd747195689e9464ff8d03be8326ce7cd3860c830f64058f4be96"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/textures/item/hierro_oscuro.png"
+hash = "e1f960bcb521460d321872d411183755c864ac8dc148b58395b32a40241526d3"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/textures/item/oro.png"
+hash = "d378eb3a0c3132ad3dc5745b7ebbd765f729870f3dd13517e8d1ffdcc9a07243"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/textures/item/piedra.png"
+hash = "bf8fd98d384e74b67c264dd1e31010f6694d253bf520d892c4ef327ce0bdce94"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/textures/item/runa.png"
+hash = "c23129e07d4546b25a68ccdd44a328e6f8a527040efab6b6e774f26068953c95"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/raid/textures/item/tela.png"
+hash = "05b555fcc21314b7cf66ac514c72a869842fde855d3fa46dbabf1f25a48d377c"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/traveloptics/textures/models/entity/supermassive_black_hole/supermassive_blackhole.png"
+hash = "1594258d650464372a84556d099c6f0fad9551bbf0efe58e7403336fee183eee"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/assets/traveloptics/textures/models/entity/supermassive_black_hole/supermassive_blackhole_layer.png"
+hash = "1594258d650464372a84556d099c6f0fad9551bbf0efe58e7403336fee183eee"
+
+[[files]]
+file = "resourcepacks/Raid Los Tales/pack.mcmeta"
+hash = "1cd53c12f13931f294aa7626f542c48e24682a4a2458a4a7c069820f0c157b82"

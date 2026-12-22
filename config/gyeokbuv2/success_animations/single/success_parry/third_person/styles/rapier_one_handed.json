@@ -1,0 +1,49 @@
+{
+  "format": "success_parry_animation_v6",
+  "weapon_transform_basis": "canonical",
+  "point_a_mode": "stance",
+  "point_a": {
+    "main_arm_x": -0.8499999,
+    "main_arm_y": -0.19999996,
+    "main_arm_z": 2.7999985,
+    "off_arm_x": -0.65,
+    "off_arm_y": 0.0,
+    "off_arm_z": 0.45,
+    "main_weapon_pos_x": 0.0,
+    "main_weapon_pos_y": 0.0,
+    "main_weapon_pos_z": 0.0,
+    "main_weapon_rot_x": -0.15,
+    "main_weapon_rot_y": 0.0,
+    "main_weapon_rot_z": 0.0,
+    "off_weapon_pos_x": 0.0,
+    "off_weapon_pos_y": 0.0,
+    "off_weapon_pos_z": 0.0,
+    "off_weapon_rot_x": 0.0,
+    "off_weapon_rot_y": 0.0,
+    "off_weapon_rot_z": 0.0
+  },
+  "point_b": [
+    {
+      "main_arm_x": -0.8499999,
+      "main_arm_y": -0.19999996,
+      "main_arm_z": 2.7999985,
+      "off_arm_x": -0.65,
+      "off_arm_y": 0.0,
+      "off_arm_z": 0.45,
+      "main_weapon_pos_x": 0.0,
+      "main_weapon_pos_y": 0.0,
+      "main_weapon_pos_z": 0.0,
+      "main_weapon_rot_x": -0.15,
+      "main_weapon_rot_y": 0.0,
+      "main_weapon_rot_z": 0.0,
+      "off_weapon_pos_x": 0.0,
+      "off_weapon_pos_y": 0.0,
+      "off_weapon_pos_z": 0.0,
+      "off_weapon_rot_x": 0.0,
+      "off_weapon_rot_y": 0.0,
+      "off_weapon_rot_z": 0.0
+    }
+  ],
+  "transition_mode": "ease_out",
+  "total_ticks": 12
+}

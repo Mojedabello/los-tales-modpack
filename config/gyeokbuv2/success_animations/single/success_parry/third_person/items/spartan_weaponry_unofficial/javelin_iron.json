@@ -1,0 +1,23 @@
+{
+  "format": "success_parry_stance_v2",
+  "pose": {
+    "main_arm_x": -1.97,
+    "main_arm_y": -0.099999964,
+    "main_arm_z": -1.2199998,
+    "off_arm_x": -1.4384072,
+    "off_arm_y": 0.11000042,
+    "off_arm_z": 0.19,
+    "main_weapon_pos_x": 0.0,
+    "main_weapon_pos_y": -0.6000001,
+    "main_weapon_pos_z": 0.04,
+    "main_weapon_rot_x": -0.16000003,
+    "main_weapon_rot_y": 0.0,
+    "main_weapon_rot_z": -0.059999995,
+    "off_weapon_pos_x": 0.0,
+    "off_weapon_pos_y": 0.0,
+    "off_weapon_pos_z": 0.0,
+    "off_weapon_rot_x": 0.0,
+    "off_weapon_rot_y": 0.0,
+    "off_weapon_rot_z": 0.0
+  }
+}

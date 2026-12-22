@@ -1,0 +1,389 @@
+
+#Dragon Damage Config: HP, armor, bite damage and special-ability damage per dragon.
+["Night Fury"]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	night_fury_max_health = 80.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	night_fury_armor = 2.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	night_fury_bite_damage = 4.0
+	#FuryBolt damage, charge tier 1.
+	#Range: 0.0 ~ 500.0
+	night_fury_bolt_tier1_damage = 10.0
+	#FuryBolt damage, charge tier 2.
+	#Range: 0.0 ~ 500.0
+	night_fury_bolt_tier2_damage = 13.0
+	#FuryBolt damage, charge tier 3.
+	#Range: 0.0 ~ 500.0
+	night_fury_bolt_tier3_damage = 16.0
+	#FuryBolt damage, charge tier 4 (full charge).
+	#Range: 0.0 ~ 500.0
+	night_fury_bolt_tier4_damage = 20.0
+	#Bonus damage on a full-charge (tier 4) FuryBolt, as a fraction of the target's max HP: 0.2 = +20%, 1.0 = +100%.
+	#Range: 0.0 ~ 10.0
+	night_fury_full_charge_max_health_bonus_percent = 0.2
+	#Damage per lightning strike from the thunderstorm ability.
+	#Range: 0.0 ~ 500.0
+	night_fury_thunderstorm_damage = 5.0
+
+["Light Fury"]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	light_fury_max_health = 60.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	light_fury_armor = 0.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	light_fury_bite_damage = 2.0
+	#Light projectile damage, charge tier 1.
+	#Range: 0.0 ~ 500.0
+	light_fury_bolt_tier1_damage = 8.0
+	#Light projectile damage, charge tier 2.
+	#Range: 0.0 ~ 500.0
+	light_fury_bolt_tier2_damage = 11.0
+	#Light projectile damage, charge tier 3.
+	#Range: 0.0 ~ 500.0
+	light_fury_bolt_tier3_damage = 14.0
+	#Light projectile damage, charge tier 4 (full charge).
+	#Range: 0.0 ~ 500.0
+	light_fury_bolt_tier4_damage = 17.0
+	#Bonus damage on a full-charge (tier 4) hit, as a fraction of the target's max HP: 0.1 = +10%, 1.0 = +100%.
+	#Range: 0.0 ~ 10.0
+	light_fury_full_charge_max_health_bonus_percent = 0.1
+
+["Night Light"]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	night_light_max_health = 70.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	night_light_armor = 0.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	night_light_bite_damage = 4.0
+	#Bonus damage on a full-charge (tier 4) hit, as a fraction of the target's max HP: 0.15 = +15%, 1.0 = +100%. Tier damage itself is inherited from the Light Fury.
+	#Range: 0.0 ~ 10.0
+	night_light_full_charge_max_health_bonus_percent = 0.15
+
+["Triple Stryke"]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	triple_stryke_max_health = 140.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	triple_stryke_armor = 4.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	triple_stryke_bite_damage = 6.0
+	#Light sting hit (knockback pass).
+	#Range: 0.0 ~ 500.0
+	triple_stryke_light_sting_damage = 5.0
+	#Heavy sting hit (poison + weakness pass); also used against the Ender Dragon.
+	#Range: 0.0 ~ 500.0
+	triple_stryke_heavy_sting_damage = 18.0
+	#Fire-breath direct hit damage. A continuous flame, not a charged bolt, hence no charge tiers; beam ticks use fire_breath_projectile_beam_tick_damage. Also scales the impact splash in proportion (default = unchanged).
+	#Range: 0.0 ~ 500.0
+	triple_stryke_fire_breath_damage = 10.0
+
+[Skrill]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	skrill_max_health = 60.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	skrill_armor = 2.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	skrill_bite_damage = 4.0
+	#Retaliation damage dealt back to a melee attacker that hits this dragon at close range.
+	#Range: 0.0 ~ 500.0
+	skrill_counter_attack_damage = 4.0
+	#Lightning damage against the Ender Dragon only; every other target uses the two fields below.
+	#Range: 0.0 ~ 500.0
+	skrill_lightning_damage = 3.0
+	#Lightning direct-hit damage, mobGriefing enabled. This is the normal-hit value.
+	#Range: 0.0 ~ 500.0
+	skrill_lightning_griefing_damage = 18.0
+	#Lightning direct-hit damage, mobGriefing disabled. Babies and tamed animals are spared entirely.
+	#Range: 0.0 ~ 500.0
+	skrill_lightning_no_griefing_damage = 12.0
+	#Lightning beam damage, once per entity per shot, plus the SHOCK effect.
+	#Range: 0.0 ~ 500.0
+	skrill_lightning_beam_tick_damage = 4.0
+
+["Deadly Nadder"]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	deadly_nadder_max_health = 50.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	deadly_nadder_armor = 2.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	deadly_nadder_bite_damage = 8.0
+	#Fire breath direct-hit damage, and in proportion its impact splash (default = unchanged). Not the spike: the spike is an arrow and computes its own speed-based damage (two fields below).
+	#Range: 0.0 ~ 500.0
+	deadly_nadder_spike_damage = 7.0
+	#DeadlyNadderSpike actual damage against players: projectile speed * this value, rounded up.
+	#Range: 0.0 ~ 500.0
+	deadly_nadder_spike_player_damage_multiplier = 4.0
+	#DeadlyNadderSpike actual damage against everything else: projectile speed * this value, rounded up.
+	#Range: 0.0 ~ 500.0
+	deadly_nadder_spike_base_damage = 3.0
+
+[Gronckle]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	gronckle_max_health = 60.0
+	#Armor. Was 10, which made it two and a half times the next toughest dragon in the roster and the only species anywhere near that figure; brought to 7 on 2026-08-30 so it stays the tankiest without being in a class of its own.
+	#Range: 0.0 ~ 30.0
+	gronckle_armor = 7.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	gronckle_bite_damage = 6.0
+	#Direct ram hit damage.
+	#Range: 0.0 ~ 500.0
+	gronckle_ram_damage = 10.0
+	#Ram knockback-pass damage.
+	#Range: 0.0 ~ 500.0
+	gronckle_ram_knockback_damage = 6.0
+	#LavaBlob damage, charge tier 1.
+	#Range: 0.0 ~ 500.0
+	gronckle_lava_blob_tier1_damage = 10.0
+	#LavaBlob damage, charge tier 2.
+	#Range: 0.0 ~ 500.0
+	gronckle_lava_blob_tier2_damage = 12.0
+	#LavaBlob damage, charge tier 3.
+	#Range: 0.0 ~ 500.0
+	gronckle_lava_blob_tier3_damage = 14.0
+	#LavaBlob damage, charge tier 4 (full charge).
+	#Range: 0.0 ~ 500.0
+	gronckle_lava_blob_tier4_damage = 16.0
+
+["Monstrous Nightmare"]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	nightmare_max_health = 120.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	nightmare_armor = 4.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	nightmare_bite_damage = 7.0
+	#Retaliation damage dealt back to a melee attacker (also sets them on fire).
+	#Range: 0.0 ~ 500.0
+	nightmare_retaliation_burn_damage = 4.0
+	#FireBreathProjectile direct-hit damage. Also scales the impact splash in proportion (default = unchanged).
+	#Range: 0.0 ~ 500.0
+	nightmare_fire_breath_damage = 3.0
+	#Continuous beam damage per entity hit per tick, shared by every dragon that fires a FireBreathProjectile (currently Monstrous Nightmare's fire breath AND Triple Stryke's projectile) - separate code path from either dragon's direct-hit damage.
+	#Range: 0.0 ~ 500.0
+	fire_breath_projectile_beam_tick_damage = 3.0
+
+["Hideous Zippleback"]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	zippleback_max_health = 100.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	zippleback_armor = 0.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	zippleback_bite_damage = 6.0
+	#ZipBreath gas beam damage per entity per hit-tick while standing in the stream.
+	#Range: 0.0 ~ 500.0
+	zippleback_gas_beam_tick_damage = 0.8
+	#ZipBreath projectile direct-hit damage (mob griefing allowed).
+	#Range: 0.0 ~ 500.0
+	zippleback_gas_direct_hit_damage = 2.8
+	#ZipBreath projectile direct-hit damage (mob griefing disabled).
+	#Range: 0.0 ~ 500.0
+	zippleback_gas_direct_hit_damage_no_griefing = 1.6
+	#Damage at the gas-ignition blast's center, falling off to 0 at the 5-block edge.
+	#Range: 0.0 ~ 500.0
+	zippleback_synchronized_explosion_max_damage = 20.0
+
+["Speed Stinger"]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	speed_stinger_max_health = 40.0
+	#Max health while still a baby; swapped for 'speed_stinger_max_health' when it grows up.
+	#Range: 1.0 ~ 1024.0
+	speed_stinger_baby_max_health = 14.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	speed_stinger_armor = 0.0
+	#Bite (melee) damage. Paralysis is a pure status effect with no separate damage component.
+	#Range: 0.0 ~ 500.0
+	speed_stinger_bite_damage = 4.0
+
+["Speed Stinger Leader"]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	speed_stinger_leader_max_health = 60.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	speed_stinger_leader_armor = 0.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	speed_stinger_leader_bite_damage = 8.0
+
+[Stinger]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	stinger_max_health = 80.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	stinger_armor = 2.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	stinger_bite_damage = 8.0
+	#Direct ram hit damage (before the speed multiplier).
+	#Range: 0.0 ~ 500.0
+	stinger_ram_damage = 8.0
+	#Ram knockback-pass damage (before the speed multiplier).
+	#Range: 0.0 ~ 500.0
+	stinger_ram_knockback_damage = 5.0
+
+[Stormcutter]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	stormcutter_max_health = 125.0
+	#Armor. Level with the Monstrous Nightmare and Triple Stryke, the other heavies. It was briefly raised to 5 to close a gap with the Gronckle; the Gronckle was brought down instead, so this went back to the tier's normal figure.
+	#Range: 0.0 ~ 30.0
+	stormcutter_armor = 4.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	stormcutter_bite_damage = 7.0
+	#FireBreathProjectile direct-hit damage. Raised from 4 on tester feedback (2026-08-30): the fire read as too weak. Doubled to 8 first, then settled at 5 by the user - most of a breath's damage comes from the beam tick below, not from this. Also scales the impact splash in proportion (default = unchanged).
+	#Range: 0.0 ~ 500.0
+	stormcutter_fire_breath_damage = 5.0
+	#Continuous beam damage per entity per tick, for the Stormcutter ONLY. Exists because the shared fire_breath_projectile_beam_tick_damage is where nearly all of a breath's damage actually comes from, so doubling the direct hit alone would barely have been felt - and the user asked for the Stormcutter's fire to double without touching the other breath users. Double the shared value of 3.
+	#Range: 0.0 ~ 500.0
+	stormcutter_fire_breath_beam_tick_damage = 6.0
+	#Sonic boom (2nd ability) damage. Small on purpose: the payload is the stun, not the damage.
+	#Range: 0.0 ~ 500.0
+	stormcutter_sonic_boom_damage = 3.0
+
+[Flightmare]
+	#Max health. Fast and fragile: below the Night Fury (80), above the Skrill (60).
+	#Range: 1.0 ~ 1024.0
+	flightmare_max_health = 70.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	flightmare_armor = 2.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	flightmare_bite_damage = 5.0
+	#Petrifying mist damage per hit; each target is hit twice a second while it stays in the mist. Armour and difficulty reduce it like any mob attack.
+	#Range: 0.0 ~ 500.0
+	flightmare_mist_hit_damage = 5.0
+	#Damage per second dealt by the 'Petrified' effect the mist leaves, PER LEVEL (levels 1-3 build up with exposure, so 1x, 2x, 3x this). Keeps hurting for the few seconds the effect outlasts the mist.
+	#Range: 0.0 ~ 500.0
+	flightmare_mist_dot_damage = 3.0
+
+[Deathgripper]
+	#Max health. A tough hunter: above the Triple Stryke's tier, under the Stormcutter.
+	#Range: 1.0 ~ 1024.0
+	deathgripper_max_health = 110.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	deathgripper_armor = 6.0
+	#Stinger jab (its melee) damage. The venom comes on top: 3 s of paralysis, Poison II on a second jab, a dragon brought down for 5 s.
+	#Range: 0.0 ~ 500.0
+	deathgripper_sting_damage = 9.0
+	#Acid stream damage per hit (vanilla's hurt cooldown lets at most two land a second).
+	#Range: 0.0 ~ 500.0
+	deathgripper_acid_damage = 2.5
+	#Damage per second to what stands in a raw acid puddle (it also slows).
+	#Range: 0.0 ~ 500.0
+	deathgripper_acid_puddle_damage = 1.5
+	#Damage per second to what stands in a puddle once its spark lit it (and it sets it on fire).
+	#Range: 0.0 ~ 500.0
+	deathgripper_acid_fire_damage = 4.0
+	#Minutes before the owner can fill another glass bottle with venom from the same tamed Deathgripper.
+	#Range: 0 ~ 1440
+	deathgripper_venom_cooldown_minutes = 10
+
+["Sleep Darts"]
+	#Base damage of a sleep dart (a vanilla arrow is 2.0; it is multiplied by the dart's speed, so 0.3 is about 1 HP from a crossbow).
+	#Range: 0.0 ~ 100.0
+	sleep_dart_damage = 0.3
+	#Darts to put a tier 2 dragon (or any baby) to sleep.
+	#Range: 1 ~ 50
+	sleep_dart_doses_tier2 = 1
+	#Darts to put a tier 3 dragon to sleep.
+	#Range: 1 ~ 50
+	sleep_dart_doses_tier3 = 2
+	#Darts to put a tier 4 dragon to sleep.
+	#Range: 1 ~ 50
+	sleep_dart_doses_tier4 = 3
+	#Seconds a tier 2 dragon (or a baby) sleeps.
+	#Range: 1 ~ 600
+	sleep_dart_sedation_tier2_seconds = 30
+	#Seconds a tier 3 dragon sleeps.
+	#Range: 1 ~ 600
+	sleep_dart_sedation_tier3_seconds = 25
+	#Seconds a tier 4 dragon sleeps.
+	#Range: 1 ~ 600
+	sleep_dart_sedation_tier4_seconds = 20
+	#Seconds without a new dart before a dragon forgets the doses it already took.
+	#Range: 1 ~ 600
+	sleep_dart_dose_memory_seconds = 10
+	#Seconds another dart adds to a dragon already asleep (never beyond its tier's sedation).
+	#Range: 0 ~ 600
+	sleep_dart_extra_seconds = 5
+	#Seconds each blow taken while asleep removes from the sedation.
+	#Range: 0 ~ 600
+	sleep_dart_hit_shorten_seconds = 5
+	#Seconds a player hit by a dart is stunned.
+	#Range: 0 ~ 600
+	sleep_dart_player_stun_seconds = 2
+	#Seconds of Slowness II on a player hit by a dart.
+	#Range: 0 ~ 600
+	sleep_dart_player_slowness_seconds = 6
+	#Seconds a mob (not a dragon, not a player) hit by a dart is stunned.
+	#Range: 0 ~ 600
+	sleep_dart_mob_stun_seconds = 10
+
+["Terrible Terror"]
+	#Max health.
+	#Range: 1.0 ~ 1024.0
+	terrible_terror_max_health = 20.0
+	#Armor.
+	#Range: 0.0 ~ 30.0
+	terrible_terror_armor = 0.0
+	#Bite (melee) damage.
+	#Range: 0.0 ~ 500.0
+	terrible_terror_bite_damage = 2.0
+	#Small flame projectile damage.
+	#Range: 0.0 ~ 500.0
+	terrible_terror_flame_damage = 4.0
+
+["Dragon Herbs"]
+	#Seconds a wild dragon stays calm after Dragon Nip (no target, rolls on the ground, accepts taming food). A blow ends it.
+	#Range: 1 ~ 600
+	nip_calm_seconds = 30
+	#Seconds before the same dragon takes Dragon Nip again, counted from the dose (keep it above the calm so it cannot be chained).
+	#Range: 0 ~ 3600
+	nip_cooldown_seconds = 120
+	#Health Dragon Nip gives back to a tamed dragon.
+	#Range: 0.0 ~ 1024.0
+	nip_tamed_heal = 4.0
+	#Blocks around a Dragon Root from which wild dragons are drawn to it.
+	#Range: 4 ~ 128
+	root_lure_radius = 48
+	#Seconds a Dragon Root works before it crumbles.
+	#Range: 1 ~ 600
+	root_lure_seconds = 40
+	#Blocks around the root within which a drawn dragon turns on the nearest living thing.
+	#Range: 1.0 ~ 64.0
+	root_frenzy_radius = 8.0
+	#Chance (percent) that a log a player breaks from a natural tree drops a Dragon Root.
+	#Range: 0.0 ~ 100.0
+	root_drop_chance_percent = 5.0
+

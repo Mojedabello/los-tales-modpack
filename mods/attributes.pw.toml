@@ -1,0 +1,13 @@
+name = "Pufferfish's Attributes"
+filename = "puffish_attributes-0.8.4-1.20-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FCFcFw09/versions/dnlo4pH7/puffish_attributes-0.8.4-1.20-forge.jar"
+hash-format = "sha1"
+hash = "cb70611a5314400fd95721ee1bf67442cb817161"
+
+[update]
+[update.modrinth]
+mod-id = "FCFcFw09"
+version = "dnlo4pH7"

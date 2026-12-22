@@ -1,0 +1,13 @@
+name = "Epic Fight x Iron's Spells: Enhanced Animation"
+filename = "efiscompat-2.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LMXo8kAe/versions/6zJ06Tck/efiscompat-2.6.0.jar"
+hash-format = "sha1"
+hash = "6fcd88b78b869374a06e26b417841a25df512f99"
+
+[update]
+[update.modrinth]
+mod-id = "LMXo8kAe"
+version = "6zJ06Tck"

@@ -1,0 +1,26 @@
+
+#Dragons of Berk Main Config
+["Animation fix for shaders"]
+	#Set to true if you experience issues with animations when using shaders
+	disable_transition_ticks = false
+
+["Flight camera"]
+	#Set to true to stop the camera from rolling (banking) with the dragon while flying. Does not affect the visible tilt of the dragon/rider model, only the camera view.
+	disable_camera_roll = false
+	#First person on a dragon: raise the camera just above the dragon's head, so a big dragon does not fill the screen. Follows the head as it moves; no change on dragons whose head is below your eyes.
+	pilot_camera_lift = true
+	#First person on a dragon: hide its wings while it banks hard, so they do not sweep through your view in turns. Shown again once it levels out.
+	hide_wings_in_turns = true
+	#First person on a dragon: draw its head at this size (1 = normal). Only you see it, only while riding in first person.
+	#Range: 0.3 ~ 1.0
+	pilot_head_scale = 1.0
+
+[Accessibility]
+	#Set to true to replace the white screen flash of a Flightmare's flare with a faint tint. Gameplay is unchanged: being stunned does not depend on the screen effect.
+	reduce_flashes = false
+
+[Festive]
+	#When dragons show their Christmas accessories: AUTO = in December only (this computer's date), ALWAYS, or NEVER.
+	#Allowed Values: AUTO, ALWAYS, NEVER
+	festive_accessories = "AUTO"
+

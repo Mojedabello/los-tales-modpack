@@ -1,0 +1,13 @@
+name = "GTBC's SpellLib/API"
+filename = "gtbcs_spell_lib-3.1.2-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wXoQ9BqX/versions/MUi5KbuV/gtbcs_spell_lib-3.1.2-1.20.1.jar"
+hash-format = "sha1"
+hash = "e834cc7090aee19c14236a0e15ab7880f3467d6a"
+
+[update]
+[update.modrinth]
+mod-id = "wXoQ9BqX"
+version = "MUi5KbuV"

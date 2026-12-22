@@ -1,0 +1,310 @@
+mode = "fast"
+
+[light_sources]
+	entities = true
+	self = true
+	block_entities = true
+	water_sensitive_check = true
+
+	[light_sources.settings]
+
+		[light_sources.settings.entities]
+
+			[light_sources.settings.entities.minecraft]
+				player = true
+				chicken = true
+				villager = true
+				item_frame = true
+				glow_squid = true
+				zombie = true
+				cave_spider = true
+				bat = true
+				squid = true
+				skeleton = true
+				creeper = true
+				spider = true
+				iron_golem = true
+				item = true
+				zombie_villager = true
+				enderman = true
+				drowned = true
+				experience_orb = true
+				sheep = true
+				rabbit = true
+				witch = true
+				salmon = true
+				bee = true
+				pig = true
+				cow = true
+				cat = true
+				armor_stand = true
+				painting = true
+				lightning_bolt = true
+				axolotl = true
+				cod = true
+				dolphin = true
+				tropical_fish = true
+				slime = true
+				tnt_minecart = true
+				arrow = true
+				area_effect_cloud = true
+				pillager = true
+				husk = true
+				parrot = true
+				horse = true
+				firework_rocket = true
+				fox = true
+				allay = true
+				evoker_fangs = true
+				wandering_trader = true
+				trader_llama = true
+				turtle = true
+				potion = true
+				donkey = true
+				wolf = true
+				vindicator = true
+				llama = true
+				boat = true
+				phantom = true
+				wither_skeleton = true
+				hoglin = true
+				trident = true
+				ocelot = true
+				skeleton_horse = true
+				llama_spit = true
+				stray = true
+				hopper_minecart = true
+				glow_item_frame = true
+				pufferfish = true
+				ravager = true
+				evoker = true
+				experience_bottle = true
+				frog = true
+
+			[light_sources.settings.entities.artifacts]
+				mimic = true
+
+			[light_sources.settings.entities.irons_spellbooks]
+				cursed_armor_stand = true
+				dead_king_corpse = true
+				necromancer = true
+				priest = true
+				creeper_head = true
+				lightning_lance = true
+				magic_arrow = true
+				small_magic_arrow = true
+				poison_arrow = true
+				poison_cloud = true
+				fire_arrow = true
+				icicle = true
+				magic_missile = true
+				summoned_zombie = true
+				summoned_skeleton = true
+				firefly_swarm = true
+				pyromancer = true
+				spectral_hammer = true
+				blizzard_aoe = true
+				citadel_keeper = true
+				firebolt = true
+				magma_ball = true
+				fire_field = true
+				small_fireball = true
+				fire_breath = true
+				blood_needle = true
+				spectral_steed = true
+				summoned_vex = true
+				archevoker = true
+				gust = true
+				wisp = true
+				guiding_bolt = true
+				root = true
+				comet = true
+				healing_aoe = true
+				ball_lightning = true
+				chain_lightning = true
+				black_hole = true
+				fireball = true
+				arcane_shackle = true
+				acid_orb = true
+				electrocute = true
+				scapegoat = true
+				apothecarist = true
+
+			[light_sources.settings.entities.forbidden_arcanus]
+				lost_soul = true
+
+			[light_sources.settings.entities.naturalist]
+				snail = true
+				canary = true
+				bluejay = true
+				alligator = true
+				robin = true
+				bass = true
+				firefly = true
+				sparrow = true
+				boar = true
+				deer = true
+				lizard = true
+				cardinal = true
+				snake = true
+				coral_snake = true
+				bear = true
+				butterfly = true
+				duck = true
+				tortoise = true
+				giraffe = true
+				finch = true
+				lion = true
+				dragonfly = true
+				catfish = true
+
+			[light_sources.settings.entities.ars_nouveau]
+				drygmy = true
+				starbuncle = true
+				whirlisprig = true
+				wilden_stalker = true
+				spell_proj = true
+
+			[light_sources.settings.entities.cataclysm]
+				screen_shake = true
+				laser_beam = true
+				flame_strike = true
+				ancient_desert_stele = true
+				void_vortex = true
+				amethyst_crab = true
+				the_harbinger = true
+				koboleton = true
+				draugr = true
+				elite_draugr = true
+				royal_draugr = true
+				axe_blade = true
+				the_prowler = true
+				the_watcher = true
+				death_laser_beam = true
+				wither_homing_missile = true
+
+			[light_sources.settings.entities.traveloptics]
+				screen_shake = true
+				asteroid = true
+				asteroid_impact_crater = true
+				screen_flash = true
+				maelstrom_trident_phantom = true
+				dragon_spirit_spell = true
+				stellar_trail_aoe = true
+				end_portal_visual = true
+				radioactive_tree = true
+				attack_indicator_radius = true
+				flying_block = true
+				dying_star = true
+				supermassive_black_hole = true
+				hydroshot = true
+				summoned_vesper = true
+				aqua_grandmaster = true
+				coral_bolt_projectile = true
+				summoned_the_watcher = true
+				summoned_the_prowler = true
+				aerial_collapse_visual_entity = true
+
+			[light_sources.settings.entities.hexerei]
+				owl = true
+				crow = true
+				broom = true
+
+			[light_sources.settings.entities.alshanex_familiars]
+				druid_pet = true
+				hunter_pet = true
+				illusionist_pet = true
+				decoy = true
+				hiken = true
+				music_bolt = true
+				frostling_pet = true
+
+			[light_sources.settings.entities.dragonsofberk]
+				deadly_nadder = true
+				fire_proj = true
+				eel = true
+				speed_stinger = true
+				night_fury = true
+				terrible_terror = true
+				monstrous_nightmare = true
+				zippleback = true
+				zip_cloud = true
+				zip_poison = true
+				speed_stinger_egg = true
+				speed_stinger_leader = true
+				light_fury = true
+				fury_bolt = true
+				stormcutter = true
+				fire_tornado_proj = true
+				sonic_boom_ring = true
+
+			[light_sources.settings.entities.mowziesmobs]
+				ferrous_wroughtnaut = true
+				lantern = true
+				grottol = true
+				elokosa_follower_howler = true
+				elokosa_howler = true
+				foliaath = true
+				umvuthana_follower_raptor = true
+				umvuthana_raptor = true
+				falling_block = true
+				camera_shake = true
+				axe_attack = true
+				umvuthi = true
+				umvuthana = true
+				sunstrike = true
+				umvuthana_crane = true
+				solar_beam = true
+				super_nova = true
+				umvuthana_follower_player = true
+				umvuthana_crane_player = true
+				baby_foliaath = true
+				frostmaw = true
+
+			[light_sources.settings.entities.iceandfire]
+				hippocampus = true
+				pixie = true
+				troll = true
+				amphithere = true
+				fire_dragon = true
+				stymphalian_bird = true
+				hippogryph = true
+				lightning_dragon = true
+				dragon_multipart = true
+				deathworm = true
+				fire_dragon_charge = true
+				ice_dragon = true
+				myrmex_worker = true
+				myrmex_sentinel = true
+				myrmex_soldier = true
+				myrmex_queen = true
+				myrmex_egg = true
+				sea_serpent = true
+				multipart = true
+				siren = true
+
+			[light_sources.settings.entities.lootr]
+				lootr_minecart = true
+
+			[light_sources.settings.entities.fallingtrees]
+				tree = true
+
+			[light_sources.settings.entities.corpse]
+				corpse = true
+
+			[light_sources.settings.entities.betterweather]
+				tumbleweed = true
+
+			[light_sources.settings.entities.simplyswords]
+				spear_entity = true
+				implicit_status_visual = true
+
+			[light_sources.settings.entities.battle_arts]
+				flying_shockwave = true
+
+			[light_sources.settings.entities.wom]
+				hollow = true
+
+			[light_sources.settings.entities.supplementaries]
+				red_merchant = true
+

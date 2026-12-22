@@ -1,0 +1,7 @@
+boton/
+README.md
+.gitattributes
+config/jei/world/
+config/jei/server/
+config/inventoryprofilesnext/*/
+!config/inventoryprofilesnext/integrationHints/

@@ -1,0 +1,63 @@
+# Arcanos de la Bruma
+
+Modpack del servidor **Los tales** · Minecraft **1.20.1** · Forge **47.4.32** · Windows
+
+Se actualiza con un botón: baja solo lo que cambió y **no toca tus teclas, waypoints, mundos ni configs**.
+
+- [Ya tengo el modpack](#ya-tengo-el-modpack)
+- [Instalar desde cero](#instalar-desde-cero)
+- [Actualizar](#actualizar)
+- [Si algo falla](#si-algo-falla)
+
+## Ya tengo el modpack
+
+Esto se hace una sola vez, con el juego cerrado.
+
+1. Descarga estos dos archivos. En cada página, usa el botón de descarga (la flecha hacia abajo, arriba a la derecha):
+   - [Actualizar Los Tales.bat](boton/Actualizar%20Los%20Tales.bat)
+   - [packwiz-installer-bootstrap.jar](boton/packwiz-installer-bootstrap.jar)
+2. Abre la carpeta del modpack. En CurseForge: clic derecho en el modpack → **Abrir carpeta**. Es la que tiene dentro `mods` y `config`.
+3. Pega ahí los dos archivos, **al lado** de la carpeta `mods`, no dentro.
+4. Cambia el nombre de la carpeta `mods` a `mods_vieja` y crea una carpeta nueva y vacía llamada `mods`.
+   Así no se mezclan versiones viejas con las nuevas, que es lo que hace que el juego no abra.
+5. Doble clic en **Actualizar Los Tales** y espera a que diga "Listo". La primera vez descarga todos los mods (unos 550 MB).
+6. Abre el juego como siempre. Si todo va bien, ya puedes borrar `mods_vieja`.
+
+No borres ninguna otra carpeta: ahí están tus waypoints (`xaero`), tus teclas (`options.txt`) y tus configs.
+
+> Si habías añadido mods por tu cuenta, están en `mods_vieja`. Cópialos de vuelta a `mods` después del paso 5.
+
+## Instalar desde cero
+
+1. En CurseForge, crea un perfil personalizado de Minecraft **1.20.1** con **Forge 47.4.32**.
+2. Ábrelo una vez hasta llegar al menú del juego y ciérralo.
+3. Sigue los pasos 1, 2, 3 y 5 de [Ya tengo el modpack](#ya-tengo-el-modpack).
+4. Abre el juego y, en **Opciones → Paquetes de recursos**, activa `BrumaLocal`, `BrumaLuz`, `BrumaModelosForge` y `Raid Los Tales`.
+
+Con otro launcher es igual: los dos archivos van en la carpeta de la instancia, junto a `mods`.
+
+## Actualizar
+
+Cuando se avise de una actualización:
+
+1. Cierra el juego.
+2. Doble clic en **Actualizar Los Tales**.
+3. Cuando diga "Listo", abre el juego.
+
+| Se actualiza | No se toca |
+|---|---|
+| Los mods del modpack | Teclas y opciones (`options.txt`) |
+| Los paquetes de recursos del modpack | Waypoints (`xaero`) |
+| Configs que todavía no tengas | Configs que ya tengas |
+| | Mundos, capturas y shaders |
+
+## Si algo falla
+
+| Qué pasa | Qué hacer |
+|---|---|
+| "Windows protegió su PC" | **Más información → Ejecutar de todas formas** |
+| "No encontre Java" | Abre el juego una vez y vuelve a probar. Si sigue igual, instala [Java 17](https://adoptium.net/temurin/releases/?version=17) |
+| "Este archivo tiene que estar dentro de la carpeta del modpack" | Los dos archivos van junto a la carpeta `mods`, no dentro |
+| "Algo fallo al actualizar" | Revisa tu internet y repite. Si sigue, manda una captura de la ventana |
+| El juego no abre y habla de mods duplicados | Repite los pasos 4 y 5 de [Ya tengo el modpack](#ya-tengo-el-modpack) |
+| Ves cristales de amatista en vez de modelos | Activa `Raid Los Tales` en **Opciones → Paquetes de recursos** |

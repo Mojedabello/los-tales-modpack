@@ -1,0 +1,114 @@
+{
+  filename: "guardia",
+  title: "La guardia del puente",
+  icon: "minecraft:shield",
+  id: "5BA1200000000001",
+  group: "",
+  order_index: 4,
+  default_quest_shape: "circle",
+  progression_mode: "flexible",
+  quests: [
+    {
+      id: "5BA1200000000002",
+      title: "La campana y el paso",
+      x: -2.0d,
+      y: -1.0d,
+      description: [
+        "La guardia ensayaba al ritmo de la campana. Pulsa B para entrar al modo de combate. Equipa primero una habilidad de esquiva en el editor de Epic Fight y practícala antes de marcar esta misión."
+      ],
+      icon: "minecraft:leather_boots",
+      tasks: [
+        {
+          id: "5BA1200000000003",
+          type: "checkmark",
+          title: "Completar la práctica"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA1200000000004",
+          type: "item",
+          item: "minecraft:bread",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA1200000000005",
+      title: "Una respuesta a tiempo",
+      x: 1.0d,
+      y: -1.0d,
+      description: [
+        "Equipa una habilidad de guardia de Epic Fight y un arma compatible. Practica el bloqueo al ver que el enemigo va a golpear y marca este objetivo al conseguirlo."
+      ],
+      icon: "minecraft:shield",
+      tasks: [
+        {
+          id: "5BA1200000000006",
+          type: "checkmark",
+          title: "Registrar una parada"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA1200000000007",
+          type: "item",
+          item: "minecraft:iron_ingot",
+          count: 3
+        }
+      ]
+    },
+    {
+      id: "5BA1200000000008",
+      title: "El hacha en el umbral",
+      x: -2.0d,
+      y: 1.0d,
+      description: [
+        "Un vindicador vigila la ruta perdida. Observa la animación de su hacha, sal de su arco de ataque y responde cuando se recupere."
+      ],
+      icon: "minecraft:iron_axe",
+      tasks: [
+        {
+          id: "5BA1200000000009",
+          type: "kill",
+          entity: "minecraft:vindicator",
+          value: 1L
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA120000000000A",
+          type: "item",
+          item: "minecraft:emerald",
+          count: 4
+        }
+      ]
+    },
+    {
+      id: "5BA120000000000B",
+      title: "La espada del guardia",
+      x: 1.0d,
+      y: 1.0d,
+      description: [
+        "Consigue una espada de diamante y prueba sus movimientos en modo de combate. Puedes imbuir un hechizo en un arma compatible desde el Yunque Arcano de Iron's Spellbooks."
+      ],
+      icon: "minecraft:diamond_sword",
+      tasks: [
+        {
+          id: "5BA120000000000C",
+          type: "item",
+          item: "minecraft:diamond_sword"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA120000000000D",
+          type: "item",
+          item: "irons_spellbooks:arcane_essence",
+          count: 3
+        }
+      ]
+    }
+  ],
+  quest_links: []
+}

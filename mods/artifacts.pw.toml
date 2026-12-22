@@ -1,0 +1,13 @@
+name = "Artifacts"
+filename = "artifacts-forge-9.5.20.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/wvGxoBog/artifacts-forge-9.5.20.jar"
+hash-format = "sha1"
+hash = "b4c61542d49b300b76141a3645dbc472aaa092a2"
+
+[update]
+[update.modrinth]
+mod-id = "P0Mu4wcQ"
+version = "wvGxoBog"

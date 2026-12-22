@@ -1,0 +1,99 @@
+
+[visualIndicators]
+	#Whether to render a 2D forward threat range indicator on the ground for vanilla melee contact mobs.
+	#Provides visual telegraphing for instant-contact mobs whose attack range is otherwise invisible.
+	showAttackRangeIndicator = true
+	#Visual rendering style for the vanilla melee threat range indicator:
+	#PLANAR_ARC = Crisp geometric red boundary line on the ground plane (depth-tested).
+	#PARTICLES  = Native crimson threat perimeter sparks (100% terrain and shader compatible).
+	#BOTH       = Combines the ground arc with perimeter friction sparks.
+	#Allowed Values: PLANAR_ARC, PARTICLES, BOTH
+	indicatorStyle = "PLANAR_ARC"
+	#Maximum distance from the local player (in blocks) to render threat indicators.
+	#Range: 2.0 ~ 128.0
+	indicatorMaxDistance = 40.0
+	#Base opacity for the translucent red danger zone fill (0.0 = invisible, 1.0 = solid).
+	#Range: 0.0 ~ 1.0
+	indicatorFillOpacity = 0.22
+	#Base opacity for the glowing neon red border outline (0.0 = invisible, 1.0 = solid).
+	#Range: 0.0 ~ 1.0
+	indicatorOutlineOpacity = 0.85
+	#Geometric scale multiplier for threat arc radius.
+	#1.00 = Exact engine melee attack reach (default).
+	#Values > 1.0 expand the perimeter outwards.
+	#Range: 0.5 ~ 2.0
+	indicatorRadiusScale = 1.0
+
+[blockHudIndicator]
+	#Show a translucent shield icon on screen while actively holding block.
+	showBlockIcon = true
+	#Screen position for the blocking shield HUD icon.
+	#Allowed Values: BOTTOM_CENTER, HOTBAR_RIGHT, HOTBAR_LEFT
+	iconPosition = "BOTTOM_CENTER"
+	#Transparency of the blocking shield HUD icon (0.1 = barely visible, 1.0 = solid).
+	#Range: 0.1 ~ 1.0
+	iconOpacity = 0.7
+	#Horizontal fine-tuning pixel offset for the blocking shield HUD icon.
+	#Range: -1000 ~ 1000
+	iconOffsetX = 0
+	#Vertical fine-tuning pixel offset for the blocking shield HUD icon.
+	#Range: -1000 ~ 1000
+	iconOffsetY = 0
+
+[audioAndVisualFeedback]
+	#Intensity multiplier for camera shake on parries and blocks (0.0 = disabled, 1.0 = normal).
+	#Range: 0.0 ~ 1.0
+	screenShakeIntensity = 1.0
+	#Whether player arms/hands are rendered in first-person during defense stances and parries.
+	#When true (default), arms/hands remain visible alongside weapons in first person (matching F8).
+	showArmsInFirstPerson = true
+	#When enabled, uses the classic Minecraft 1.8 angled sword block animation in first person.
+	classic18FirstPersonBlock = false
+
+[postureGuardVisuals]
+	#Opacity of the overhead Posture Guard billboard shields (0.10 to 1.0). Default is 1.0 (100%).
+	#Range: 0.1 ~ 1.0
+	postureShieldOpacity = 1.0
+
+[clashVfx]
+	#Freeze frame duration in ticks on successful parry (0.0 = disabled, 2.0 = default 100ms).
+	#Range: 0.0 ~ 10.0
+	parryFreezeTicks = 2.5
+	#Number of client ticks each frame of the clash spritesheet lasts (1 = fast 250ms, 2 = 500ms).
+	#Range: 1 ~ 5
+	clashTicksPerFrame = 1
+	#Base size / scale of the clash spritesheet animation.
+	#Range: 0.5 ~ 5.0
+	clashSpriteSize = 2.2
+	#Luminance & additive bloom multiplier for the clash sprite (0.5 = subtle, 2.0 = vibrant, up to 10.0 = blinding anime flare).
+	#Range: 0.5 ~ 10.0
+	clashSpriteBrightness = 2.0
+
+[stanceCustomization]
+	#Whether per-weapon custom stances (item overrides) take priority over global weapon type stances.
+	#When true (default), specific weapons with custom stances use them. When false, all weapons strictly use global style stances.
+	enablePerWeaponStances = true
+	#Whether per-weapon successful parry animations (item overrides) take priority over global weapon type parry animations.
+	#When true (default), specific weapons with custom parries use them. When false, all weapons strictly use global style parry animations.
+	enablePerWeaponParryAnimations = true
+
+[accessibility]
+	#Accessibility multiplier for parry impact freeze/hitstop duration (0.0 = off, 1.0 = 100%).
+	#Range: 0.0 ~ 1.0
+	hitstopIntensity = 1.0
+
+[controls]
+	#Personal player defense input mechanism:
+	#CLICK_TO_PARRY: Clicking RMB triggers a committed timed parry window that stays active for its full duration; continuing to hold RMB transitions into block.
+	#HOLD_TO_PARRY: Press & hold RMB opens with a parry window; releasing early cancels parry, while continuing to hold RMB transitions into block.
+	#Allowed Values: HOLD_TO_PARRY, CLICK_TO_PARRY
+	parryInputMode = "CLICK_TO_PARRY"
+
+[audioSettings]
+	#Personal volume multiplier for parry clang sound effects (0.0 = silent, 1.0 = normal, 2.0 = loud).
+	#Range: 0.0 ~ 2.0
+	parryClangVolume = 1.0
+	#Personal volume multiplier for weapon block thud sound effects (0.0 = silent, 1.0 = normal, 2.0 = loud).
+	#Range: 0.0 ~ 2.0
+	blockThudVolume = 1.0
+

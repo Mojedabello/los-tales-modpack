@@ -1,0 +1,239 @@
+{
+  filename: "contratos",
+  title: "Contratos de la posada",
+  icon: "minecraft:map",
+  id: "5BA100000000008B",
+  group: "",
+  order_index: 1,
+  default_hide_dependency_lines: false,
+  default_quest_shape: "circle",
+  progression_mode: "flexible",
+  quests: [
+    {
+      id: "5BA1000000000074",
+      title: "La otra orilla",
+      x: -4.0d,
+      y: 0.0d,
+      description: [
+        "En la puerta de la posada hay seis encargos. El papel más antiguo tiene marcas de garras.",
+        "",
+        "&6Los contratos son independientes. Haz equipo antes de la cacería. Para encontrar estructuras usa Explorer’s Compass.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000075",
+          type: "checkmark",
+          title: "Recoger contratos"
+        }
+      ],
+      icon: "minecraft:map",
+      rewards: [
+        {
+          id: "5BA1000000000076",
+          type: "item",
+          item: "minecraft:compass",
+          count: 1
+        },
+        {
+          id: "5BA1000000000077",
+          type: "item",
+          item: "minecraft:torch",
+          count: 16
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000078",
+      title: "El centinela sin rostro",
+      x: -1.0d,
+      y: -1.5d,
+      description: [
+        "Contrato 1 • Busca la cámara subterránea del guardián de hierro. Espera a que termine su golpe más pesado.",
+        "",
+        "&6Derrota a la criatura del contrato. Elige el orden según tu equipo.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000079",
+          type: "kill",
+          entity: "mowziesmobs:ferrous_wroughtnaut",
+          value: 1L
+        }
+      ],
+      icon: "mowziesmobs:wrought_helmet",
+      dependencies: [
+        "5BA1000000000074"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000007A",
+          type: "item",
+          item: "minecraft:diamond",
+          count: 2
+        }
+      ]
+    },
+    {
+      id: "5BA100000000007B",
+      title: "El aliento del páramo",
+      x: 2.0d,
+      y: -1.5d,
+      description: [
+        "Contrato 2 • Viaja a tierras nevadas. Lleva una fuente de calor, comida y algún conjuro de movilidad.",
+        "",
+        "&6Derrota a la criatura del contrato. Elige el orden según tu equipo.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000007C",
+          type: "kill",
+          entity: "mowziesmobs:frostmaw",
+          value: 1L
+        }
+      ],
+      icon: "mowziesmobs:ice_crystal",
+      dependencies: [
+        "5BA1000000000074"
+      ],
+      rewards: [
+        {
+          id: "5BA100000000007D",
+          type: "item",
+          item: "irons_spellbooks:rare_ink",
+          count: 1
+        }
+      ]
+    },
+    {
+      id: "5BA100000000007E",
+      title: "El precio de la forja",
+      x: 5.0d,
+      y: -1.5d,
+      description: [
+        "Contrato 3 • Rastrea la forja de almas en el Nether. Prueba el ojo monstruoso de Cataclysm y prepara resistencia al fuego.",
+        "",
+        "&6Derrota a la criatura del contrato. Elige el orden según tu equipo.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA100000000007F",
+          type: "kill",
+          entity: "cataclysm:netherite_monstrosity",
+          value: 1L
+        }
+      ],
+      icon: "cataclysm:monstrous_eye",
+      dependencies: [
+        "5BA1000000000074"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000080",
+          type: "item",
+          item: "minecraft:ancient_debris",
+          count: 2
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000081",
+      title: "El templo de ceniza",
+      x: -1.0d,
+      y: 1.5d,
+      description: [
+        "Contrato 4 • Investiga el ojo de llamas y la ciudadela ardiente. Reserva espacio para esquivar incluso durante tus conjuros.",
+        "",
+        "&6Derrota a la criatura del contrato. Elige el orden según tu equipo.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000082",
+          type: "kill",
+          entity: "cataclysm:ignis",
+          value: 1L
+        }
+      ],
+      icon: "cataclysm:flame_eye",
+      dependencies: [
+        "5BA1000000000074"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000083",
+          type: "item",
+          item: "irons_spellbooks:epic_ink",
+          count: 1
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000084",
+      title: "El último faraón",
+      x: 2.0d,
+      y: 1.5d,
+      description: [
+        "Contrato 5 • El ojo del desierto apunta al pasado. Recorre la pirámide y busca cómo despertar al soberano.",
+        "",
+        "&6Derrota a la criatura del contrato. Elige el orden según tu equipo.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000085",
+          type: "kill",
+          entity: "cataclysm:ancient_remnant",
+          value: 1L
+        }
+      ],
+      icon: "cataclysm:desert_eye",
+      dependencies: [
+        "5BA1000000000074"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000086",
+          type: "item",
+          item: "minecraft:totem_of_undying",
+          count: 1
+        }
+      ]
+    },
+    {
+      id: "5BA1000000000087",
+      title: "Oscuridad a pleno mar",
+      x: 5.0d,
+      y: 1.5d,
+      description: [
+        "Contrato 6 • Estudia el ojo del abismo. Planifica la respiración y la movilidad bajo el agua antes de bajar.",
+        "",
+        "&6Derrota a la criatura del contrato. Elige el orden según tu equipo.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1000000000088",
+          type: "kill",
+          entity: "cataclysm:the_leviathan",
+          value: 1L
+        }
+      ],
+      icon: "cataclysm:abyss_eye",
+      dependencies: [
+        "5BA1000000000074"
+      ],
+      rewards: [
+        {
+          id: "5BA1000000000089",
+          type: "item",
+          item: "minecraft:heart_of_the_sea",
+          count: 1
+        },
+        {
+          id: "5BA100000000008A",
+          type: "item",
+          item: "minecraft:nautilus_shell",
+          count: 8
+        }
+      ]
+    }
+  ],
+  quest_links: []
+}

@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "parry": {
+    "mainhand": [-1.20, -0.10, 1.45],
+    "offhand": [-0.55, 0.35, -0.30],
+    "weapon_rotation": [0.0, 0.0, 0.0]
+  },
+  "block": {
+    "mainhand": [-1.05, -0.05, 1.25],
+    "offhand": [-0.70, 0.25, -0.15],
+    "weapon_rotation": [0.0, 0.0, 0.0]
+  }
+}

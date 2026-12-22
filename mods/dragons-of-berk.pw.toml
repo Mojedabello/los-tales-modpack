@@ -1,0 +1,13 @@
+name = "dragons of berk"
+filename = "dragonsofberk-1.20.1-1.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "582ddd9fe66a85cff49e40ecc835034863f6fd6a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9952057
+project-id = 968560

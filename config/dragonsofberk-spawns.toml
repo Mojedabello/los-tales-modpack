@@ -1,0 +1,110 @@
+
+#Dragon Spawn Config
+[Stinger]
+	#Dragon spawn Biomes and Values can be adjusted using this Config.
+	#value 1: The spawn Weight, used for the given Biomes. Set to 0 to disable that entry entirely (no need to touch the biome list).
+	#value 2: The Minimum Count to spawn.
+	#value 3: The Maximum Count to spawn.
+	#value 4: The Biomes to spawn in.
+	#If there is a different desired value of weight/counts simply add a new list entry.
+	#Changes take effect on the next world/server (re)start.
+	#
+	stinger_data = ["5 | 2 | 3 | minecraft:sunflower_plains, minecraft:savanna, minecraft:savanna_plateau", "1 | 1 | 2 | minecraft:badlands, minecraft:wooded_badlands, minecraft:eroded_badlands"]
+
+["Terrible Terror"]
+	#Usage described at the top.
+	terrible_terror_data = ["1 | 1 | 3 | minecraft:stony_shore, minecraft:river, minecraft:beach", "2 | 2 | 3 | minecraft:jungle, minecraft:bamboo_jungle, minecraft:dark_forest"]
+
+["Deadly Nadder"]
+	#Usage described at the top.
+	deadly_nadder_data = ["1 | 2 | 3 | minecraft:snowy_plains, minecraft:meadow", "2 | 2 | 3 | minecraft:windswept_hills, minecraft:windswept_gravelly_hills, minecraft:windswept_forest", "3 | 2 | 3 | minecraft:sparse_jungle, minecraft:savanna, minecraft:savanna_plateau", "4 | 1 | 3 | minecraft:grove, minecraft:forest, minecraft:flower_forest, minecraft:birch_forest, minecraft:old_growth_birch_forest, minecraft:windswept_savanna"]
+
+[Gronckle]
+	#Usage described at the top.
+	gronckle_data = ["1 | 1 | 2 | minecraft:snowy_plains, minecraft:swamp, minecraft:meadow", "2 | 2 | 3 | minecraft:old_growth_birch_forest, minecraft:savanna_plateau, minecraft:windswept_savanna", "3 | 1 | 2 | minecraft:plains, minecraft:grove, minecraft:sunflower_plains, minecraft:savanna"]
+
+["Hideous Zippleback"]
+	#Usage described at the top.
+	zippleback_data = ["3 | 2 | 3 | minecraft:sparse_jungle", "1 | 1 | 2 | minecraft:ice_spikes, minecraft:snowy_plains, minecraft:swamp"]
+
+["Light Fury"]
+	#Usage described at the top.
+	light_fury_data = ["1 | 1 | 1 | minecraft:snowy_plains, minecraft:snowy_slopes, minecraft:snowy_taiga, minecraft:grove, minecraft:frozen_peaks, minecraft:jagged_peaks, minecraft:ice_spikes"]
+
+["Night Fury"]
+	#Usage described at the top.
+	night_fury_data = ["1 | 1 | 1 | minecraft:the_end, minecraft:end_highlands, minecraft:end_midlands"]
+
+["Monstrous Nightmare"]
+	#Usage described at the top.
+	nightmare_data = ["1 | 1 | 2 | minecraft:badlands, minecraft:wooded_badlands, minecraft:eroded_badlands", "1 | 1 | 2 | minecraft:windswept_hills, minecraft:windswept_gravelly_hills, minecraft:windswept_forest"]
+
+[Skrill]
+	#Usage described at the top.
+	skrill_data = ["5 | 1 | 2 | minecraft:snowy_slopes, minecraft:jagged_peaks, minecraft:frozen_peaks, minecraft:stony_peaks", "1 | 1 | 1 | minecraft:ice_spikes, minecraft:snowy_plains, minecraft:grove"]
+
+[Stormcutter]
+	#Usage described at the top.
+	stormcutter_data = ["2 | 1 | 2 | minecraft:jagged_peaks, minecraft:frozen_peaks", "2 | 1 | 2 | minecraft:old_growth_pine_taiga, minecraft:old_growth_spruce_taiga, minecraft:taiga"]
+
+[Flightmare]
+	#Usage described at the top.
+	flightmare_data = ["8 | 1 | 1 | minecraft:river, minecraft:frozen_river"]
+
+[Deathgripper]
+	#Usage described at the top.
+	deathgripper_data = ["2 | 2 | 3 | minecraft:badlands, minecraft:eroded_badlands, minecraft:wooded_badlands", "1 | 2 | 3 | minecraft:snowy_plains, minecraft:ice_spikes", "1 | 2 | 2 | minecraft:stony_shore"]
+
+["Triple Stryke"]
+	#Usage described at the top.
+	triple_stryke_data = ["1 | 1 | 2 | minecraft:wooded_badlands, minecraft:badlands", "2 | 1 | 3 | minecraft:snowy_taiga, minecraft:taiga, minecraft:old_growth_pine_taiga, minecraft:old_growth_spruce_taiga"]
+
+[Wandering]
+	#How far a WILD dragon may roam from the spot it spawned on, in blocks.
+	#
+	#A wild dragon never despawns, and until this existed nothing held it
+	#anywhere: it picked a point 150-400 blocks away, flew there, and picked
+	#another one, for as long as its chunk stayed loaded. So the dragons near a
+	#base drifted away and, because MobCategory.CREATURE is capped by vanilla
+	#and that cap is filled by cows for the life of a world, nothing replaced
+	#them. Measured on a player's server: zero dragons within 256 blocks of a
+	#base, and a shell of them at more than twice the world's average density
+	#256-768 blocks out. They had not been killed, they had walked out.
+	#
+	#Bigger = dragons range further and are rarer near you. Smaller = they stay
+	#close and can look like they circle your base.
+	#Set to 0 to switch the anchor off entirely and get the old behaviour back.
+	#Range: 0 ~ 30000
+	wander_radius = 512
+	#How far a TAMED dragon left on the wander order may stroll from the spot
+	#where it started wandering, in blocks.
+	#
+	#Without it the stroll drew each new point around wherever the dragon
+	#stood, so it slowly walked away and was lost once out of the loaded area
+	#(player report 2026-10-24). Giving it another order, riding it or leashing
+	#it forgets the spot; the next wander starts from where it is then.
+	#Set to 0 to switch this off and get the old behaviour back.
+	#Range: 0 ~ 1024
+	tamed_wander_radius = 32
+	#Highest a WILD dragon flies on its own, in blocks above the ground (or
+	#water) under it.
+	#
+	#Wild dragons circle 25 to 70 blocks up, out of reach, so they cannot be
+	#knocked out for taming. Something taller than the cap in the way (a tree,
+	#a cliff) is still flown over; the dragon comes back down afterwards.
+	#Tamed and ridden dragons are not affected.
+	#Set to 0 to switch this off (default: unchanged behaviour).
+	#Range: 0 ~ 512
+	wild_flight_ceiling = 0
+
+[Festive]
+	#Christmas accessories (December only, by the server's date): hostile mobs
+	#killed by a player drop Christmas candy, and a candy given to your own tamed
+	#dragon puts a random Christmas accessory on it (hat, antlers, beard, scarf,
+	#garland or sweater). Set to false to switch the drops and the candy off.
+	festive_enabled = true
+	#Chance that a hostile mob killed by a player drops a Christmas candy in
+	#December (0.05 = 5 %). Each level of Looting adds 0.01.
+	#Range: 0.0 ~ 1.0
+	candy_drop_chance = 0.05
+

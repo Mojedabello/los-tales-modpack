@@ -1,0 +1,27 @@
+{
+  "format": "stance_v1",
+  "enterMode": "SNAP",
+  "enterDurationSeconds": 0.3500008,
+  "returnMode": "SNAP",
+  "returnDurationSeconds": 1.1,
+  "pose": {
+    "main_arm_x": -0.8499999,
+    "main_arm_y": -0.19999996,
+    "main_arm_z": 2.7999985,
+    "off_arm_x": -0.65,
+    "off_arm_y": 0.0,
+    "off_arm_z": 0.45,
+    "main_weapon_pos_x": 0.0,
+    "main_weapon_pos_y": 0.0,
+    "main_weapon_pos_z": 0.0,
+    "main_weapon_rot_x": -0.15,
+    "main_weapon_rot_y": 0.0,
+    "main_weapon_rot_z": 0.0,
+    "off_weapon_pos_x": 0.0,
+    "off_weapon_pos_y": 0.0,
+    "off_weapon_pos_z": 0.0,
+    "off_weapon_rot_x": 0.0,
+    "off_weapon_rot_y": 0.0,
+    "off_weapon_rot_z": 0.0
+  }
+}

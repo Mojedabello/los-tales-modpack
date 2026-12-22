@@ -1,0 +1,13 @@
+name = "Epic Fight: Skill Tree"
+filename = "epicfight-skilltree-forge-20.2.9-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PezbUFun/versions/lh9qFKC6/epicfight-skilltree-forge-20.2.9-1.20.1.jar"
+hash-format = "sha1"
+hash = "b6346a8a88569d13f76b6c2d035a93fd7ff59878"
+
+[update]
+[update.modrinth]
+mod-id = "PezbUFun"
+version = "lh9qFKC6"

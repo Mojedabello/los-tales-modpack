@@ -1,0 +1,141 @@
+
+[weaponSupport]
+	#Optional item IDs to force into Gyeokbu weapon support. Explicit exclusions still win.
+	#Supports format: 'modid:item_name = PARRY_STYLE|HAND_STYLE' (e.g. 'my_mod:custom_halberd = POLEARM|TWO_HANDED').
+	explicitWeaponInclusions = []
+	#Optional item IDs to explicitly exclude from Gyeokbu weapon support.
+	explicitWeaponExclusions = []
+	#Optional shield item IDs known to have an external Parry system.
+	#This supplements the gyeokbuv2:parry_capable_shields item tag.
+	parryCapableShields = []
+
+[parryMechanics]
+	#Baseline parry window duration in ticks (20 ticks = 1.0 second).
+	#4 ticks = 0.20s (Default: high-skill / crisp responsiveness).
+	#6 ticks = 0.30s (More forgiving standard parry window).
+	#8 ticks = 0.40s (Casual / relaxed).
+	#Range: 1 ~ 40
+	baseParryWindowTicks = 6
+	#Active parry window in game ticks when dual-wielding two weapons.
+	#6 ticks = 0.30s (Default).
+	#Range: 1 ~ 40
+	dualWieldParryWindowTicks = 6
+	#Allow frame-perfect timing reward (1-tick precision window).
+	#When true, frame-perfect parries trigger a harmonic chime and activate Tier 3 Perfect Parry bonuses.
+	#When false, all successful parries are treated as standard Normal Parries.
+	enablePerfectParry = true
+	#Timing window in ticks from the start of a block/parry to qualify as a Frame-Perfect Parry.
+	#Default is 2 ticks (100ms precision window, matching classic action game parry windows).
+	#Range: 1 ~ 10
+	perfectParryWindowTicks = 2
+	#Timing window in ticks from the start of parry to qualify as a Frame-Perfect Parry when dual-wielding two weapons.
+	#Default is 2 ticks (100ms precision window).
+	#Range: 1 ~ 10
+	dualWieldPerfectParryWindowTicks = 2
+	#Preserves kinetic pushback/ground slide applied to the player upon executing a successful parry.
+	#Provides physical weight and impact feel without disrupting grounded positioning.
+	enablePlayerPushback = true
+	#Cooldown penalty duration in ticks applied when a parry attempt whiffs with no incoming attack (0 ticks = no cooldown).
+	#Default is 0 ticks.
+	#Range: 0 ~ 100
+	missedParryCooldownTicks = 0
+	#Duration in ticks of the Chain Guard / Grace Period window following a successful parry (6 ticks = 0.30s).
+	#Allows parrying rapid follow-up attacks or multiple attackers without requiring RMB re-press.
+	#Set to 0 ticks (0.00s) to completely disable Grace Period, requiring active parrying for every incoming attack.
+	#Range: 0 ~ 100
+	gracePeriodTicks = 6
+	#Horizontal pushback force applied to the player on a chained Grace Period parry.
+	#Defaults to 60% of Block Pushback Strength (0.9936D).
+	#Range: 0.0 ~ 5.0
+	gracePeriodPushbackStrength = 0.9936
+	#Whether initiating a parry or block immediately interrupts and cancels active Better Combat weapon swings.
+	#When true (default), high-skill animation cancelling is enabled. When false, attacks must complete before parrying.
+	parryInterruptsBetterCombatAttacks = true
+	#Base knockback impulse force applied to attacking mobs on a successful parry.
+	#Default is 0.435 (balanced stagger stumble).
+	#Range: 0.0 ~ 5.0
+	parryKnockbackStrength = 0.435
+	#Knockback force applied to mobs during Perfect Parry Shattered Stance punish.
+	#Default is 0.85 (forceful bowling launch).
+	#Range: 0.0 ~ 5.0
+	perfectParryKnockbackStrength = 0.85
+	#Whether blocking with a vanilla or modded shield applies the same physical pushback recoil as weapon blocking.
+	#When true, shield blocks use EnGarde!'s dynamic kinetic recoil physics.
+	shieldBlockUsesWeaponKnockback = false
+	#Iron's Spells Compat: Whether to clamp the maximum travel velocity of straight-line hostile Iron's Spells mob projectiles.
+	#Guarantees readable, parryable reaction time against hyper-fast wizard bolts (e.g. Necromancer missiles, Icicles, Firebolts).
+	#Does NOT affect vanilla/modded arrows, tridents, lobbed/gravity projectiles, or player-cast spells.
+	enableHostileProjectileSpeedCap = true
+	#Iron's Spells Compat: Maximum allowable speed in blocks per tick for straight-line hostile Iron's Spells mob projectiles (20 ticks = 1.0s).
+	#1.08 = ~21.6 blocks/second (Optimal readable parry window for hostile spell bolts).
+	#1.35 = ~27 blocks/second (High-speed).
+	#1.00 = ~20 blocks/second (Very readable).
+	#2.00 = ~40 blocks/second (Fast).
+	#Range: 0.5 ~ 5.0
+	maxHostileProjectileSpeed = 1.08
+	#Horizontal knockback stumble impulse applied specifically to vanilla/contact melee mobs when parried.
+	#Default is 0.504D. Higher values push vanilla mobs farther away.
+	#Range: 0.0 ~ 5.0
+	vanillaMobKnockbackStrength = 0.504
+	#Horizontal grounded slide impulse applied to readable/animated melee mobs when parried (0.48 = ~1.0 block slide).
+	#Colossal bosses (#forge:bosses / #c:bosses) are exempt from the slide to preserve boss weight, receiving only the brief movement slow.
+	#Range: 0.0 ~ 5.0
+	readableMobParryKnockbackStrength = 0.48
+	#Maximum effective knockback resistance that an enemy can use against a successful parry (0.0 = completely ignores resistance, 1.0 = vanilla immunity).
+	#A setting of 0.55 ensures that even 100% knockback-immune mobs (Iron Golems, Ravagers) take at least 45% parry knockback stumble.
+	#Range: 0.0 ~ 1.0
+	parryMaxEffectiveKnockbackResistance = 0.55
+
+[defenseAndBlock]
+	#Percentage of damage absorbed when blocking with broken posture (0 shields remaining).
+	#0.20 = 20% damage absorbed (player takes 80% chip damage). Full block with active posture shields always negates 100% damage.
+	#Range: 0.0 ~ 1.0
+	brokenBlockDamageReduction = 0.2
+	#Horizontal pushback force applied to the player when absorbing a melee attack while blocking.
+	#Range: 0.0 ~ 5.0
+	blockPushbackStrength = 1.656
+	#Durability lost by weapon(s) on each blocked attack.
+	#Range: 0 ~ 10
+	blockDurabilityLoss = 1
+
+[combatTelegraphs]
+	#Enables the ranged mob pre-fire warning system (yellow silhouette glow and draw audio).
+	#When false, ranged mobs fire silently without warning glows.
+	enableRangedWarningGlow = true
+
+[postureGuard]
+	#Master switch for the Mob Posture Guard & Stagger Break system (player posture always stays enabled).
+	#When enabled, mobs display posture shields above their head that break upon being parried.
+	#When broken, regular mobs are knocked back and stunned for 3 seconds; bosses take +50% damage for 3 seconds.
+	enablePostureGuard = true
+	#Duration in server ticks that regular mobs remain stunned on posture break (40 ticks = 2.0 seconds).
+	#Range: 20 ~ 200
+	stunDurationTicks = 40
+	#Number of guaranteed critical strikes granted on a posture-broken enemy with a single weapon or two-handed weapon.
+	#Range: 0 ~ 10
+	postureCritHitsSingle = 1
+	#Number of guaranteed critical strikes granted on a posture-broken enemy when dual wielding.
+	#Range: 0 ~ 10
+	postureCritHitsDual = 2
+	#Damage multiplier for guaranteed critical strikes on posture-broken enemies (1.5 = vanilla 150% crit damage).
+	#Range: 1.0 ~ 5.0
+	postureCritDamageMultiplier = 1.5
+	#Custom shield count overrides for specific mob IDs.
+	#Format: ["modid:mob_name = shield_count", ...]
+	mobOverrides = ["minecraft:creeper = 1", "minecraft:warden = 10"]
+
+[postureSystem]
+	#Max health threshold at or above which untagged mobs are treated as Bosses for EnGarde! posture/stun rules.
+	#Range: 20.0 ~ 2000.0
+	bossHealthThreshold = 150.0
+	#Maximum number of posture shields a player has by default (1 to 10).
+	#Range: 1 ~ 10
+	maxPlayerPosture = 3
+	#Delay in server ticks of not taking combat hits before passive posture regeneration begins (20 ticks = 1.0s, 200 ticks = 10.0s).
+	#Set to 0 to disable passive posture regeneration.
+	#Range: 0 ~ 6000
+	passivePostureRegenDelayTicks = 200
+	#Interval in server ticks between each +1 passive posture shield recovery after the delay has passed (60 ticks = 3.0s).
+	#Range: 20 ~ 1200
+	passivePostureRegenIntervalTicks = 60
+

@@ -1,0 +1,331 @@
+{
+  filename: "mareas",
+  title: "El observatorio de Inés",
+  icon: "sereneseasons:calendar",
+  id: "5BA1100000000001",
+  group: "",
+  order_index: 3,
+  default_quest_shape: "circle",
+  progression_mode: "flexible",
+  quests: [
+    {
+      id: "5BA1100000000002",
+      title: "La tinta que cambia de color",
+      x: -4.0d,
+      y: 0.0d,
+      description: [
+        "Al caer la noche aparecen cinco dibujos en la carta de Inés. El mismo astro asoma en cada uno.",
+        "",
+        "&6Escoge cualquier pista. Puedes cruzar los caminos y volver a este capítulo cuando quieras.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1100000000004",
+          type: "checkmark",
+          title: "Abrir la carta"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA1100000000005",
+          type: "item",
+          item: "minecraft:paper",
+          count: 4
+        }
+      ],
+      icon: "minecraft:spyglass"
+    },
+    {
+      id: "5BA1100000000006",
+      title: "La rueda del año",
+      x: -1.0d,
+      y: -4.0d,
+      description: [
+        "En el observatorio, Inés marcaba la primera nevada con una campanada.",
+        "",
+        "&6Consigue un calendario de Serene Seasons y consulta la estación.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1100000000007",
+          type: "item",
+          item: "sereneseasons:calendar"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA1100000000008",
+          type: "item",
+          item: "minecraft:lantern",
+          count: 2
+        }
+      ],
+      dependencies: [
+        "5BA1100000000002"
+      ]
+    },
+    {
+      id: "5BA1100000000009",
+      title: "Luz en la nieve",
+      x: 2.0d,
+      y: -4.0d,
+      description: [
+        "En el margen hay una cinta de color verde. La tinta todavía se mueve.",
+        "",
+        "&6Visita un bioma frío al anochecer y busca una aurora. Si el cielo sigue cerrado, anota lo que viste. Esta tarea se confirma a mano.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA110000000000B",
+          type: "checkmark",
+          title: "Registrar la noche en el diario"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA110000000000C",
+          type: "item",
+          item: "minecraft:glow_ink_sac",
+          count: 4
+        }
+      ],
+      icon: "minecraft:glow_ink_sac",
+      dependencies: [
+        "5BA1100000000006"
+      ]
+    },
+    {
+      id: "5BA110000000000D",
+      title: "La calle de los faroles",
+      x: -1.0d,
+      y: -2.0d,
+      description: [
+        "Los faroles señalan un taller cerrado por dentro. Bajo la puerta se escapa una hebra azul.",
+        "",
+        "&6Fabrica el farol de madera arcana de Ars Additions. Consulta la receta en JEI.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA110000000000E",
+          type: "item",
+          item: "ars_additions:archwood_lantern"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA110000000000F",
+          type: "item",
+          item: "minecraft:lapis_lazuli",
+          count: 4
+        }
+      ],
+      dependencies: [
+        "5BA1100000000002"
+      ]
+    },
+    {
+      id: "5BA1100000000010",
+      title: "El telar de conjuros",
+      x: 2.0d,
+      y: -2.0d,
+      description: [
+        "Los dibujos del telar son los glifos de tu libro. Inés descubrió cómo unir dos alfabetos.",
+        "",
+        "&6Construye el telar de Ars ’n Spells con obsidiana, lapislázuli, un libro y oro. Experimenta con una fórmula de Ars y un grimorio de Iron’s.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1100000000011",
+          type: "item",
+          item: "ars_n_spells:spell_loom"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA1100000000012",
+          type: "item",
+          item: "irons_spellbooks:common_ink",
+          count: 2
+        }
+      ],
+      dependencies: [
+        "5BA110000000000D"
+      ]
+    },
+    {
+      id: "5BA1100000000013",
+      title: "Un huésped en el alero",
+      x: -1.0d,
+      y: 0.0d,
+      description: [
+        "Una criatura imita la melodía de la campana. Se acerca al frasco que llevas.",
+        "",
+        "&6Consigue esencia arcana. Reserva un poco para entablar amistad con un familiar de Alshanex.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1100000000014",
+          type: "item",
+          item: "irons_spellbooks:arcane_essence"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA1100000000015",
+          type: "item",
+          item: "minecraft:note_block",
+          count: 4
+        }
+      ],
+      dependencies: [
+        "5BA1100000000002"
+      ]
+    },
+    {
+      id: "5BA1100000000016",
+      title: "La octava nota",
+      x: 2.0d,
+      y: 0.0d,
+      description: [
+        "La melodía por fin termina. Una nota nueva se oye incluso con las ventanas cerradas.",
+        "",
+        "&6Rodea una runa en blanco de Iron’s con ocho bloques musicales. Busca después el libro de sonido en JEI.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1100000000017",
+          type: "item",
+          item: "alshanex_familiars:sound_rune"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA1100000000018",
+          type: "item",
+          item: "minecraft:amethyst_shard",
+          count: 8
+        }
+      ],
+      dependencies: [
+        "5BA1100000000013"
+      ]
+    },
+    {
+      id: "5BA1100000000019",
+      title: "Cartografía sin sol",
+      x: -1.0d,
+      y: 2.0d,
+      description: [
+        "Los cimientos de la torre bajan hasta un mar oculto. Hay dibujos de conchas en todos los escalones.",
+        "",
+        "&6Consigue el libro de las cavernas de Alex’s Caves. Investiga las cuevas abisales y sus perlas.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA110000000001A",
+          type: "item",
+          item: "alexscaves:cave_book"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA110000000001B",
+          type: "item",
+          item: "minecraft:prismarine_crystals",
+          count: 5
+        }
+      ],
+      dependencies: [
+        "5BA1100000000002"
+      ]
+    },
+    {
+      id: "5BA110000000001C",
+      title: "La voz de la marea",
+      x: 2.0d,
+      y: 2.0d,
+      description: [
+        "Las ocho perlas vibran cuando la marea llena la gruta. El sonido hace temblar el observatorio.",
+        "",
+        "&6Combina ocho perlas de Alex’s Caves con una runa en blanco de Iron’s. Explora la magia acuática de T.O Magic en JEI.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA110000000001D",
+          type: "item",
+          item: "traveloptics:aqua_rune"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA110000000001E",
+          type: "item",
+          item: "irons_spellbooks:rare_ink",
+          count: 1
+        }
+      ],
+      dependencies: [
+        "5BA1100000000019"
+      ]
+    },
+    {
+      id: "5BA110000000001F",
+      title: "Los vigías del tejado",
+      x: -1.0d,
+      y: 4.0d,
+      description: [
+        "Las gárgolas del observatorio mudaban de piel. Inés guardaba un hueso para demostrarlo.",
+        "",
+        "&6Recupera un hueso de dragón y busca la receta del bastón de sacerdote dragón.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1100000000020",
+          type: "item",
+          item: "iceandfire:dragonbone"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA1100000000021",
+          type: "item",
+          item: "minecraft:gold_ingot",
+          count: 3
+        }
+      ],
+      dependencies: [
+        "5BA1100000000002"
+      ]
+    },
+    {
+      id: "5BA1100000000022",
+      title: "Custodio de la torre",
+      x: 2.0d,
+      y: 4.0d,
+      description: [
+        "El bastón abre la cúpula. Arriba te espera el mismo cielo que veía Inés en sus cinco dibujos.",
+        "",
+        "&6Forja el bastón de Ice and Fire Spellbooks. Puedes mejorarlo en una forja de dragón.&r"
+      ],
+      tasks: [
+        {
+          id: "5BA1100000000023",
+          type: "item",
+          item: "ice_and_fire_spellbooks:dragon_priest_staff"
+        }
+      ],
+      rewards: [
+        {
+          id: "5BA1100000000024",
+          type: "item",
+          item: "minecraft:diamond",
+          count: 3
+        }
+      ],
+      dependencies: [
+        "5BA110000000001F"
+      ]
+    }
+  ],
+  quest_links: []
+}

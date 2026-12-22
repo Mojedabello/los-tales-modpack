@@ -1,0 +1,18 @@
+﻿{
+  "parry": {
+    "mainhand": [-1.0, -0.2, 1.4],
+    "offhand": [-1.2, 0.2, -0.6],
+    "mainhand_weapon_position": [0.0, 0.0, 0.0],
+    "mainhand_weapon_rotation": [0.0, 0.0, 0.0],
+    "offhand_weapon_position": [0.0, 0.0, 0.0],
+    "offhand_weapon_rotation": [0.0, 0.0, 0.0]
+  },
+  "block": {
+    "mainhand": [-1.0, -0.2, 1.4],
+    "offhand": [-1.2, 0.2, -0.6],
+    "mainhand_weapon_position": [0.0, 0.0, 0.0],
+    "mainhand_weapon_rotation": [0.0, 0.0, 0.0],
+    "offhand_weapon_position": [0.0, 0.0, 0.0],
+    "offhand_weapon_rotation": [0.0, 0.0, 0.0]
+  }
+}
