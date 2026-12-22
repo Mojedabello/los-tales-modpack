@@ -4,10 +4,22 @@ Modpack del servidor **Los tales** · Minecraft **1.20.1** · Forge **47.4.32** 
 
 Se actualiza con un botón: baja solo lo que cambió y **no toca tus teclas, waypoints, mundos ni configs**.
 
+- [Novedades](#novedades)
 - [Ya tengo el modpack](#ya-tengo-el-modpack)
 - [Instalar desde cero](#instalar-desde-cero)
 - [Actualizar](#actualizar)
 - [Si algo falla](#si-algo-falla)
+
+## Novedades
+
+**1.2.6** · Obligatoria: sin ella no se puede entrar al servidor.
+
+- **Singularidad**, el hechizo de Danzor. Si estás a menos de 24 bloques cuando lo lance, vives la cinemática con él. En las partes de cine estás protegido y no controlas a tu personaje; en la isla sí te toca pelear.
+  - Si te va lento: `/singularidad calidad media` o `/singularidad calidad baja`.
+  - Si te molestan los destellos: `/singularidad destello suave`.
+- **8 mods de optimización**: BadOptimizations, Flerovium, Cull Less Leaves, Particle Core, Embeddium Extra, Ixeris, GPUTape y Gnetum.
+  - Embeddium Extra añade opciones en **Opciones → Gráficos** para apagar animaciones, partículas y niebla.
+  - Lo que más FPS da sigue siendo bajar la distancia de renderizado o apagar los shaders.
 
 ## Ya tengo el modpack
 

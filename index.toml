@@ -3871,6 +3871,11 @@ hash = "6b7f992f6794c8154b41fc1a335618f116e445d1fc1009eff73694b82c1400a9"
 metafile = true
 
 [[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "3a98a859fa740b1d49301cfedd1a951a77cd75ea65062c99f3f3d0c365f837e6"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "cc17fd6e85be435f0141ff78ce81233e0645414f6ec5bc1db112a26a79204822"
 metafile = true
@@ -3966,6 +3971,11 @@ hash = "fe9f67ccf7e7c715403f2ed0d745297d2edea35338cd1104c96f3d37d2270997"
 metafile = true
 
 [[files]]
+file = "mods/cull-less-leaves-reforged.pw.toml"
+hash = "df9ee07891e8347da9c0eef226a2043ab9299fdc8b2350c93a78af9c37455ee7"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "acae62cd167053648dceb8bd25aae16c712a5376981df3f0f8d847a52410e098"
 metafile = true
@@ -4056,6 +4066,11 @@ hash = "9322626b6a165cf2e28fcb0b5a2a41be652820552896eb9bb53c7b7f074fb7a7"
 metafile = true
 
 [[files]]
+file = "mods/flerovium.pw.toml"
+hash = "7e26a34d801aec5b79cfeda3a998660739caae6f2fd3ddf1ea845e19cf7902fb"
+metafile = true
+
+[[files]]
 file = "mods/forbidden-arcanus.pw.toml"
 hash = "427b4a9cd0ffd898b4f75d0238b9cb376c8878d896d5642b1ee25cfbe3900733"
 metafile = true
@@ -4093,6 +4108,16 @@ metafile = true
 [[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "c46659c3e873e0ca121f5215991ae8bc989132a3fea0c2da9eed0f22a947b2b9"
+metafile = true
+
+[[files]]
+file = "mods/gnetum.pw.toml"
+hash = "27d876ca41c5e8dd9f4a2867e4d31de5be01b7cd34386c14fc452a0d1e9a6556"
+metafile = true
+
+[[files]]
+file = "mods/gputape.pw.toml"
+hash = "5e9d7c8fe15e7342aee0070e7e6dbf24659fe6d44fdc06c161f39830a98dce50"
 metafile = true
 
 [[files]]
@@ -4148,6 +4173,11 @@ metafile = true
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "d817a46f001fae6ee55a9e4141fdf847caa9416ab6612e2f2598c38923fde690"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "c3a9a3422f793073fca9736d72e276ab7df06b39c70e7f4470c889d82433ee15"
 metafile = true
 
 [[files]]
@@ -4266,6 +4296,11 @@ hash = "a70220f87e1412041dbcc6d2ce0db81fba975bbca6d39e2a30d051a09fd335ed"
 metafile = true
 
 [[files]]
+file = "mods/particle-core.pw.toml"
+hash = "cc71ab4296fffdfca0a373adba4c7721ccad228f305fda8566507063de65e40e"
+metafile = true
+
+[[files]]
 file = "mods/particular-reforged.pw.toml"
 hash = "d68a0e21955d8085a533f6dd3d082d5d5e68a73797ca11c87621765cef16323e"
 metafile = true
@@ -4326,6 +4361,11 @@ hash = "e101d55555e18e92deab93d861a0e647bfd7625496e1f18c24ac00d821bbf4a6"
 metafile = true
 
 [[files]]
+file = "mods/rubidium-extra.pw.toml"
+hash = "817b4a47826bd99c69957fe07131d5704984f89fec96287cdc20c6fbe46100cf"
+metafile = true
+
+[[files]]
 file = "mods/ryoamiclights.pw.toml"
 hash = "c656c57a7a5c4116778fbe1432717d2d03d00382aac35ef368f842cdef4fc092"
 metafile = true
@@ -4354,6 +4394,10 @@ metafile = true
 file = "mods/simply-tooltips.pw.toml"
 hash = "dfb90b7c0d461567cde9ae094cc6b0998ca38d4e221bc58138b3a6ea98cdda9d"
 metafile = true
+
+[[files]]
+file = "mods/singularidad-los-tales-0.1.0.jar"
+hash = "f2b60bc7c265d84f06597ae32b8fab04feecb7a3db1ed28adead36dacc7e55b1"
 
 [[files]]
 file = "mods/skills.pw.toml"
