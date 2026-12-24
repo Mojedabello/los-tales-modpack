@@ -12,7 +12,19 @@ Se actualiza con un botón: baja solo lo que cambió y **no toca tus teclas, way
 
 ## Novedades
 
-**1.2.6** · Obligatoria: sin ella no se puede entrar al servidor.
+**1.2.7** · Obligatoria: sin ella no se puede entrar al servidor.
+
+- **Raid de Frostmaw** (grado II). Escribe `/frostmaw` con una legendaria de grado I en el inventario. Son cuatro salas: la ventisca, el lago helado, la cripta y la cima. Tus cosas se guardan y te esperan al volver.
+  - Frostmaw ataca a todos por turnos, así que mejor en grupo.
+  - Hay enemigos propios de hielo que sí se pueden tumbar.
+- **Frío en el mundo.** Cuando alguien venza a Frostmaw, los biomas fríos empezarán a congelar y las noches serán más frías para todo el servidor. Te proteges con fuego, techo, una antorcha en la mano o el **Amuleto de la última brasa** que da Frostmaw.
+- **Tormentas de nieve.** Después de eso, cada 2 o 3 noches cae una tormenta con enemigos de hielo.
+- **Parry.** Bloquear corta tu propio ataque, un parry devuelve los proyectiles y cinco seguidos sueltan una onda.
+- **Destello Negro.** Cada golpe cuerpo a cuerpo tiene un 0,2 % de probabilidad de hacer x10 de daño.
+  - Si te molestan los destellos: `/destellovista suave`.
+- **Pukeko** responde más rápido y encuentra más cosas. Ya sabe de todo lo nuevo: escribe `pukeko, ¿cómo entro a la raid de Frostmaw?`.
+
+**1.2.6**
 
 - **Singularidad**, el hechizo de Danzor. Si estás a menos de 24 bloques cuando lo lance, vives la cinemática con él. En las partes de cine estás protegido y no controlas a tu personaje; en la isla sí te toca pelear.
   - Si te va lento: `/singularidad calidad media` o `/singularidad calidad baja`.

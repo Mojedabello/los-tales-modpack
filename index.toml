@@ -3981,6 +3981,10 @@ hash = "acae62cd167053648dceb8bd25aae16c712a5376981df3f0f8d847a52410e098"
 metafile = true
 
 [[files]]
+file = "mods/destello-los-tales-0.1.0.jar"
+hash = "505726eee8f542ceab713e7b69005ab36f99d259b7a37c4a4b7764a7b5ac4ed5"
+
+[[files]]
 file = "mods/dragons-of-berk.pw.toml"
 hash = "c958cfa6e17318bd0bd0b526aca9b020b83ad4af46ba2c38cca247a94610155d"
 metafile = true
@@ -4296,6 +4300,10 @@ hash = "a70220f87e1412041dbcc6d2ce0db81fba975bbca6d39e2a30d051a09fd335ed"
 metafile = true
 
 [[files]]
+file = "mods/parry-los-tales-1.1.1.jar"
+hash = "98f3350cc121e3d1f7701e57b3b41e72fdc15d0e5e9b1aa41f19abde9555c425"
+
+[[files]]
 file = "mods/particle-core.pw.toml"
 hash = "cc71ab4296fffdfca0a373adba4c7721ccad228f305fda8566507063de65e40e"
 metafile = true
@@ -4468,6 +4476,10 @@ metafile = true
 file = "mods/valhelsia-core.pw.toml"
 hash = "c84eb5cb6209593829ac1d1e139a5d95f2fdbd15b97bc2ec7b3ba9a20e76c33c"
 metafile = true
+
+[[files]]
+file = "mods/ventisca-los-tales-0.1.0.jar"
+hash = "abf8ef47d52e9654892456c0be8a1f36ba55d2589dfb5935a0eba3188aa54ff6"
 
 [[files]]
 file = "mods/visuality-forge.pw.toml"
