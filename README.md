@@ -12,16 +12,21 @@ Se actualiza con un botón: baja solo lo que cambió y **no toca tus teclas, way
 
 ## Novedades
 
-**1.2.7** · Obligatoria: sin ella no se puede entrar al servidor.
+**1.2.8** · Obligatoria: sin ella no se puede entrar al servidor.
+
+- **El tablón de la posada.** Tres encargos nuevos cada día. Están en el libro de misiones, o escribe `/tablon`.
+- **Sellos.** Los ganas con los encargos y los cambias en el libro por recompensas.
+- **La posada.** Escribe `/posada` para ir y otra vez para volver.
+- **Raid de Ferrous.** Ahora tiene voces, y Ferrous reparte sus ataques entre todos. Se entra con `/trigger raid`.
+- **Panel de novedades.** Se abre solo cuando hay algo nuevo. Para verlo otra vez: `/novedades`.
+- El volumen de las voces está en **Opciones → Música y sonidos → Voces**.
+
+**1.2.7**
 
 - **Raid de Frostmaw** (grado II). Escribe `/frostmaw` con una legendaria de grado I en el inventario. Son cuatro salas: la ventisca, el lago helado, la cripta y la cima. Tus cosas se guardan y te esperan al volver.
   - Frostmaw ataca a todos por turnos, así que mejor en grupo.
   - Hay enemigos propios de hielo que sí se pueden tumbar.
-- **Frío en el mundo.** Cuando alguien venza a Frostmaw, los biomas fríos empezarán a congelar y las noches serán más frías para todo el servidor. Te proteges con fuego, techo, una antorcha en la mano o el **Amuleto de la última brasa** que da Frostmaw.
-- **Tormentas de nieve.** Después de eso, cada 2 o 3 noches cae una tormenta con enemigos de hielo.
 - **Parry.** Bloquear corta tu propio ataque, un parry devuelve los proyectiles y cinco seguidos sueltan una onda.
-- **Destello Negro.** Cada golpe cuerpo a cuerpo tiene un 0,2 % de probabilidad de hacer x10 de daño.
-  - Si te molestan los destellos: `/destellovista suave`.
 - **Pukeko** responde más rápido y encuentra más cosas. Ya sabe de todo lo nuevo: escribe `pukeko, ¿cómo entro a la raid de Frostmaw?`.
 
 **1.2.6**
@@ -85,3 +90,4 @@ Cuando se avise de una actualización:
 | "Algo fallo al actualizar" | Revisa tu internet y repite. Si sigue, manda una captura de la ventana |
 | El juego no abre y habla de mods duplicados | Repite los pasos 4 y 5 de [Ya tengo el modpack](#ya-tengo-el-modpack) |
 | Ves cristales de amatista en vez de modelos | Activa `Raid Los Tales` en **Opciones → Paquetes de recursos** |
+| Te molestan los destellos de luz | Escribe `/destellovista suave` y `/singularidad destello suave` |

@@ -3366,6 +3366,10 @@ hash = "8608b427ee774c20c04cdcd9044269bacd87d74c28497ca6c784a25286d4200f"
 preserve = true
 
 [[files]]
+file = "config/los_tales_version.txt"
+hash = "d2d31534641da01801512a3ec793bc8d57132d4cefa19a5fb503e8995f39eb8f"
+
+[[files]]
 file = "config/mezz_config/client/default/settings.ini"
 hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
 preserve = true
@@ -4334,6 +4338,10 @@ hash = "d14c971eb8eb231f5aea3de8a4bd9bdcd452427f5a4149a0bd31a144abb2ab81"
 metafile = true
 
 [[files]]
+file = "mods/posada-los-tales-0.1.0.jar"
+hash = "4109fb0d5f37ffbe052547993bb62784832cf0df6137064589d6877ec72d4b4f"
+
+[[files]]
 file = "mods/presence-footsteps-forge.pw.toml"
 hash = "fc6fbe4edaef15637092d30600743dec1bc9bf6055f71a5ff026df108fa2b532"
 metafile = true
@@ -4448,6 +4456,10 @@ hash = "1e93647cdb4f87b885157c9d061e56e5f156807fff27066c72dce99da487b2ac"
 metafile = true
 
 [[files]]
+file = "mods/tablon-los-tales-0.1.0.jar"
+hash = "f42b7d55a21800273d35f2a9faecce27862094539464bc437912140041098a4f"
+
+[[files]]
 file = "mods/terralith.pw.toml"
 hash = "ce7d8d47154f29145073ff006fbb52247981e4fe2e475a10f1a779714eb6fab1"
 metafile = true
@@ -4479,7 +4491,7 @@ metafile = true
 
 [[files]]
 file = "mods/ventisca-los-tales-0.1.0.jar"
-hash = "abf8ef47d52e9654892456c0be8a1f36ba55d2589dfb5935a0eba3188aa54ff6"
+hash = "e33ad78bb73d432a2e31d963ea178b9fb57a3c45ab9b9660e143a7664100ce37"
 
 [[files]]
 file = "mods/visuality-forge.pw.toml"
