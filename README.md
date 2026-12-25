@@ -12,7 +12,13 @@ Se actualiza con un botón: baja solo lo que cambió y **no toca tus teclas, way
 
 ## Novedades
 
-**1.2.8** · Obligatoria: sin ella no se puede entrar al servidor.
+**1.2.9** · Obligatoria: sin ella no se puede entrar al servidor.
+
+- **Raid de Frostmaw.** Ahora cada persona tiene 3 intentos.
+- **Tu skin se ve en el servidor.** Escribe `/skin` y elige tu imagen (un PNG de 64x64).
+- Arreglos al entrar al servidor con la raid o la posada de por medio.
+
+**1.2.8**
 
 - **El tablón de la posada.** Tres encargos nuevos cada día. Están en el libro de misiones, o escribe `/tablon`.
 - **Sellos.** Los ganas con los encargos y los cambias en el libro por recompensas.

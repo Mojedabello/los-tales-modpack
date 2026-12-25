@@ -3367,7 +3367,7 @@ preserve = true
 
 [[files]]
 file = "config/los_tales_version.txt"
-hash = "d2d31534641da01801512a3ec793bc8d57132d4cefa19a5fb503e8995f39eb8f"
+hash = "c8d83c2672c5e397ce16a2ee275ac45917002b9b36765f77d99f31bdf81ee828"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -3830,6 +3830,10 @@ hash = "73f77caec1ae50222c56b79771a52c6742a6eab84d29f4c8b3deb8e8a9fb4ff4"
 metafile = true
 
 [[files]]
+file = "mods/apariencia-los-tales-0.1.0.jar"
+hash = "a340b770deb94cb6b3e15f80dbbfbd2efe399d7ffae880ee51cf6649234d167c"
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "1c84ae8f35925133f7a8704367be519afc40f5afedae1f4f323a40506081248d"
 metafile = true
@@ -4249,6 +4253,10 @@ hash = "e0fe7f81d1d9e2897f3b9af813f5866a9f9cef5c26efecb68ed26cf4626fe18a"
 metafile = true
 
 [[files]]
+file = "mods/mision-los-tales-0.1.0.jar"
+hash = "0c37015ccb446a4d3cced4974e40d3170e7e455ec616cd210b547b28868e44bc"
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "5486f341247f8ac936b84ae29c3638921df2a79bc8f2be9373b198acd5efacde"
 metafile = true
@@ -4339,7 +4347,7 @@ metafile = true
 
 [[files]]
 file = "mods/posada-los-tales-0.1.0.jar"
-hash = "4109fb0d5f37ffbe052547993bb62784832cf0df6137064589d6877ec72d4b4f"
+hash = "7714645f82a7ce7c7aff0417e86311e9e84d45fe9e53e06a79111072b7e998d3"
 
 [[files]]
 file = "mods/presence-footsteps-forge.pw.toml"
@@ -4413,7 +4421,7 @@ metafile = true
 
 [[files]]
 file = "mods/singularidad-los-tales-0.1.0.jar"
-hash = "f2b60bc7c265d84f06597ae32b8fab04feecb7a3db1ed28adead36dacc7e55b1"
+hash = "927a527132a7194672d1d60abb3ddcfb6d0d4aa3c042d4e6720ebb88b3f0f84e"
 
 [[files]]
 file = "mods/skills.pw.toml"
@@ -4457,7 +4465,7 @@ metafile = true
 
 [[files]]
 file = "mods/tablon-los-tales-0.1.0.jar"
-hash = "f42b7d55a21800273d35f2a9faecce27862094539464bc437912140041098a4f"
+hash = "53fb618aa2f34681ca8b9f911be749d76ca104c9a8b8525e9cdf7cf135b8e3c5"
 
 [[files]]
 file = "mods/terralith.pw.toml"
@@ -4491,7 +4499,7 @@ metafile = true
 
 [[files]]
 file = "mods/ventisca-los-tales-0.1.0.jar"
-hash = "e33ad78bb73d432a2e31d963ea178b9fb57a3c45ab9b9660e143a7664100ce37"
+hash = "c6f6d6bf67e0968259063cf6b409a8224f9554375abcee06bafe696c1813f35c"
 
 [[files]]
 file = "mods/visuality-forge.pw.toml"
