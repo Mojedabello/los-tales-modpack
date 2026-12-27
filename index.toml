@@ -3367,7 +3367,7 @@ preserve = true
 
 [[files]]
 file = "config/los_tales_version.txt"
-hash = "c8d83c2672c5e397ce16a2ee275ac45917002b9b36765f77d99f31bdf81ee828"
+hash = "4304275f30e076c76abdc0f280f0fdd5537f1ac700953ba1908e29a64d531919"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -4254,7 +4254,7 @@ metafile = true
 
 [[files]]
 file = "mods/mision-los-tales-0.1.0.jar"
-hash = "0c37015ccb446a4d3cced4974e40d3170e7e455ec616cd210b547b28868e44bc"
+hash = "0498ec3e51886b843385f9f2e379c6efc45ca50cb3655a1382c7aebdf73665e9"
 
 [[files]]
 file = "mods/modernfix.pw.toml"

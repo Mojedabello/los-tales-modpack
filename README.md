@@ -12,6 +12,11 @@ Se actualiza con un botón: baja solo lo que cambió y **no toca tus teclas, way
 
 ## Novedades
 
+**1.2.10**
+
+- Mejoras de imagen y de sonido.
+- Más voces. El volumen está en **Opciones → Música y sonidos → Voces**.
+
 **1.2.9** · Obligatoria: sin ella no se puede entrar al servidor.
 
 - **Raid de Frostmaw.** Ahora cada persona tiene 3 intentos.
