@@ -3367,7 +3367,7 @@ preserve = true
 
 [[files]]
 file = "config/los_tales_version.txt"
-hash = "4304275f30e076c76abdc0f280f0fdd5537f1ac700953ba1908e29a64d531919"
+hash = "37310c7f348165122ccb9f4a854c29485395bb3af0659ba5a77be066c1511679"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -4246,6 +4246,10 @@ metafile = true
 file = "mods/lootr.pw.toml"
 hash = "fd3a9612f9c45fd7115cc5e973cd5f0182a05c89eaa6ac839589a62be657d104"
 metafile = true
+
+[[files]]
+file = "mods/maga-los-tales-0.1.0.jar"
+hash = "864df83d05f2d4466253cd3e783902d3bae51092a338a7e2cf29a0ff2fd43fe2"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"

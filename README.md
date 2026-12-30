@@ -12,6 +12,10 @@ Se actualiza con un botón: baja solo lo que cambió y **no toca tus teclas, way
 
 ## Novedades
 
+**1.2.11**
+
+- Danzor tiene un personaje nuevo. Para verlo hay que actualizar; si no, lo ves con su skin de siempre.
+
 **1.2.10**
 
 - Mejoras de imagen y de sonido.
