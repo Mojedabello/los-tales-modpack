@@ -3367,7 +3367,7 @@ preserve = true
 
 [[files]]
 file = "config/los_tales_version.txt"
-hash = "37310c7f348165122ccb9f4a854c29485395bb3af0659ba5a77be066c1511679"
+hash = "c808fbaccc0ce69f91e3a684328fc872f2212b4233fbd81c40a076e8032e1236"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -3831,7 +3831,7 @@ metafile = true
 
 [[files]]
 file = "mods/apariencia-los-tales-0.1.0.jar"
-hash = "a340b770deb94cb6b3e15f80dbbfbd2efe399d7ffae880ee51cf6649234d167c"
+hash = "128d0e9dea95e6d388c9869587cb678bf99a55f404eee15cc931549460af2df5"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -4108,6 +4108,14 @@ hash = "95b3a27eadc2854462de996ddce5ff2468771e13ac97c46ed96d41a6edaa056e"
 metafile = true
 
 [[files]]
+file = "mods/funcion-cine-los-tales-0.1.0.jar"
+hash = "183e119a5f0432d2605118872e0012475f42172177c2a07433a50806ed72cdce"
+
+[[files]]
+file = "mods/funcion-los-tales-0.1.0.jar"
+hash = "77a8f9ce51c2f2122d128be9994270e32602c1dbcf05338b67bdb6c7e023454e"
+
+[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "92abd0b3e12e5ad380261e33c2f7e8ce66e89327b0aaa3c463c1a977dc732e5a"
 metafile = true
@@ -4218,6 +4226,10 @@ hash = "9b883e7b12f0cdf8b8f48225f11a94e019a7e0225318b3fc12939c24e316fc3a"
 metafile = true
 
 [[files]]
+file = "mods/lago-los-tales-0.1.0.jar"
+hash = "aef838a60ed6222b6ae370c89e508cbaf7c6beedd961559d32e2dec0c53a43be"
+
+[[files]]
 file = "mods/leave-my-bars-alone.pw.toml"
 hash = "bac7e918d5517b7814260d24e9cc39f03bda47186ad70ba35901fd35f4d5ff2e"
 metafile = true
@@ -4249,7 +4261,11 @@ metafile = true
 
 [[files]]
 file = "mods/maga-los-tales-0.1.0.jar"
-hash = "864df83d05f2d4466253cd3e783902d3bae51092a338a7e2cf29a0ff2fd43fe2"
+hash = "9e0b275ba2928d2dc72814f7c4b3c167645dd20a290fe507f859cd6de17069d8"
+
+[[files]]
+file = "mods/mayokozz-los-tales-0.1.0.jar"
+hash = "b992f044df7dec8c7e79f50a9841512b9d3ded4233255e621a0137f6d02e44e1"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
@@ -4351,7 +4367,7 @@ metafile = true
 
 [[files]]
 file = "mods/posada-los-tales-0.1.0.jar"
-hash = "7714645f82a7ce7c7aff0417e86311e9e84d45fe9e53e06a79111072b7e998d3"
+hash = "6cbb820ceb9750bab9f82dd85da2ff518cdd93133d8a9a8431bb8f1c7858503e"
 
 [[files]]
 file = "mods/presence-footsteps-forge.pw.toml"
