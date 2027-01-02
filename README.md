@@ -12,6 +12,12 @@ Se actualiza con un botón: baja solo lo que cambió y **no toca tus teclas, way
 
 ## Novedades
 
+**1.2.13**
+
+- **La maga es para todos.** Escribe `/skin` y elígela.
+- Danzor tiene un personaje nuevo. Para verlo hay que actualizar.
+- Mejoras de imagen.
+
 **1.2.12** · Obligatoria: sin ella no se puede entrar al servidor.
 
 - **Menú de personajes.** Escribe `/skin` para verlos o cambiar tu imagen. También está en el menú de pausa.

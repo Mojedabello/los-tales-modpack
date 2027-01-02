@@ -3367,7 +3367,7 @@ preserve = true
 
 [[files]]
 file = "config/los_tales_version.txt"
-hash = "c808fbaccc0ce69f91e3a684328fc872f2212b4233fbd81c40a076e8032e1236"
+hash = "c21698334b1e2308b8556ac1d10402342b8d3e837f65fa1c431eb23392824b1d"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -3831,7 +3831,7 @@ metafile = true
 
 [[files]]
 file = "mods/apariencia-los-tales-0.1.0.jar"
-hash = "128d0e9dea95e6d388c9869587cb678bf99a55f404eee15cc931549460af2df5"
+hash = "de76b85c44eb71433d0600450b8332a1a16abe0bc75d37b4e751cc5fc919c0e9"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -3987,6 +3987,10 @@ metafile = true
 file = "mods/curios.pw.toml"
 hash = "acae62cd167053648dceb8bd25aae16c712a5376981df3f0f8d847a52410e098"
 metafile = true
+
+[[files]]
+file = "mods/danzor-los-tales-0.1.0.jar"
+hash = "71b6ae237300e79fe6a54f403a0fa7d7df34b5b66ea6c4881474b93b0a738724"
 
 [[files]]
 file = "mods/destello-los-tales-0.1.0.jar"
@@ -4261,11 +4265,11 @@ metafile = true
 
 [[files]]
 file = "mods/maga-los-tales-0.1.0.jar"
-hash = "9e0b275ba2928d2dc72814f7c4b3c167645dd20a290fe507f859cd6de17069d8"
+hash = "ab664ac0149cb57169f8eb3e2beacfb3de9c4150b5881cf6b786222b99730816"
 
 [[files]]
 file = "mods/mayokozz-los-tales-0.1.0.jar"
-hash = "b992f044df7dec8c7e79f50a9841512b9d3ded4233255e621a0137f6d02e44e1"
+hash = "77c9d4f16aa521e491c58e77569b4f857ac99d18fccf4062f798066e6ad0d5f8"
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
@@ -4441,7 +4445,7 @@ metafile = true
 
 [[files]]
 file = "mods/singularidad-los-tales-0.1.0.jar"
-hash = "927a527132a7194672d1d60abb3ddcfb6d0d4aa3c042d4e6720ebb88b3f0f84e"
+hash = "1502a3f6a09b5ddfb2c42a4d7ced1852852b6ff69e72588d4024388660e08e52"
 
 [[files]]
 file = "mods/skills.pw.toml"

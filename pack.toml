@@ -1,12 +1,12 @@
 name = "Arcanos de la Bruma"
 author = "Mojedabello"
-version = "1.2.12"
+version = "1.2.13"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "64177ca13f2fc64b3b01bd00b78a20d7be543a4e5ffb1c3a7f535c49d9496082"
+hash = "737a6858c8aa9687196a8c6a0a4c3d14c71d171b60ca19c959eb41918d107a49"
 
 [versions]
 forge = "47.4.32"
