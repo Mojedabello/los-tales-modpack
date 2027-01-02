@@ -3367,7 +3367,7 @@ preserve = true
 
 [[files]]
 file = "config/los_tales_version.txt"
-hash = "c21698334b1e2308b8556ac1d10402342b8d3e837f65fa1c431eb23392824b1d"
+hash = "22e988bfb2127d8584cc829f76868c2c85e138af32fe0989b29f7580b88a00a5"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -4336,8 +4336,8 @@ hash = "a70220f87e1412041dbcc6d2ce0db81fba975bbca6d39e2a30d051a09fd335ed"
 metafile = true
 
 [[files]]
-file = "mods/parry-los-tales-1.1.1.jar"
-hash = "98f3350cc121e3d1f7701e57b3b41e72fdc15d0e5e9b1aa41f19abde9555c425"
+file = "mods/parry-los-tales-1.2.0.jar"
+hash = "74c9b15313de1b7373f95c77c1c0498df2b841bd9694b57e971a28c44b30d76f"
 
 [[files]]
 file = "mods/particle-core.pw.toml"

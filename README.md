@@ -12,6 +12,11 @@ Se actualiza con un botón: baja solo lo que cambió y **no toca tus teclas, way
 
 ## Novedades
 
+**1.2.14**
+
+- **Mejor combate en tercera persona.** La cámara ya no se mueve sola al pegar y tu personaje gira hacia donde miras.
+- Al fijar un enemigo, la cámara lo sigue.
+
 **1.2.13**
 
 - **La maga es para todos.** Escribe `/skin` y elígela.
